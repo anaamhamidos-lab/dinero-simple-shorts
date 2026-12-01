@@ -1,0 +1,39 @@
+"""YouTube Data API v3 upload with OAuth refresh token."""
+import os, time
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+from googleapiclient.http import MediaFileUpload
+
+
+def service():
+    creds = Credentials(None, refresh_token=os.environ["YOUTUBE_REFRESH_TOKEN"],
+                        token_uri="https://oauth2.googleapis.com/token",
+                        client_id=os.environ["YOUTUBE_CLIENT_ID"], client_secret=os.environ["YOUTUBE_CLIENT_SECRET"],
+                        scopes=["https://www.googleapis.com/auth/youtube.upload"])
+    return build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+
+def upload(video, thumb, meta, privacy=None):
+    privacy = privacy or os.getenv("PRIVACY", "private")
+    yt = service()
+    title = meta["title"][:90]
+    if "#shorts" not in title.lower():
+        title = (title[:80] + " #shorts").strip()
+    tags = list(dict.fromkeys(meta.get("tags", []) + ["finanzas personales", "ahorro", "dinero", "habitos de dinero", "educacion financiera", "shorts"]))
+    desc = (f"{meta['description_line']}\nSigue el canal para m\u00e1s h\u00e1bitos de dinero simples.\n\n"
+            "#dinero #finanzaspersonales #ahorro #habitosdedinero #shorts")
+    body = {"snippet": {"title": title, "description": desc, "tags": tags, "categoryId": "27",
+                        "defaultLanguage": "es", "defaultAudioLanguage": "es"},
+            "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}}
+    req = yt.videos().insert(part="snippet,status", body=body,
+                             media_body=MediaFileUpload(video, mimetype="video/mp4", resumable=True, chunksize=-1))
+    resp = None
+    while resp is None:
+        _, resp = req.next_chunk()
+    vid = resp["id"]
+    try:  # custom thumbnails need a verified channel; Shorts mostly ignore them, so best effort
+        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(thumb)).execute()
+    except Exception as e:
+        print("thumbnail skipped:", e)
+    return vid
+
