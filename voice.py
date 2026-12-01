@@ -58,9 +58,9 @@ def _gemini(text, out):
     key = os.environ["GEMINI_API_KEY"]
     last = None
     for model in ("gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"):
-        for attempt in range(3):
+        for attempt in range(2):
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                              headers={"x-goog-api-key": key}, timeout=120,
+                              headers={"x-goog-api-key": key}, timeout=45,
                               json={"contents": [{"parts": [{"text": STYLE + " " + text}]}],
                                     "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": "Charon"}}}}})
             if r.ok:
@@ -74,7 +74,7 @@ def _gemini(text, out):
                 return _est_timings(text, duration(out))
             last = f"{model} {r.status_code} {r.text[:150]}"
             print("gemini tts retry:", last, flush=True)
-            import time; time.sleep(20)
+            import time; time.sleep(5)
     raise RuntimeError(last)
 
 
