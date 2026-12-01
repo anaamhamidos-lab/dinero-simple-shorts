@@ -1,5 +1,6 @@
 """YouTube Data API v3 upload with OAuth refresh token."""
-import os, time
+import os, time, socket
+socket.setdefaulttimeout(300)  # no upload may hang longer than 5 min
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
@@ -25,6 +26,7 @@ def upload(video, thumb, meta, privacy=None):
     body = {"snippet": {"title": title, "description": desc, "tags": tags, "categoryId": "27",
                         "defaultLanguage": "es", "defaultAudioLanguage": "es"},
             "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+    print("upload: starting resumable insert", flush=True)
     def _insert(b):
         r = yt.videos().insert(part="snippet,status", body=b,
                                media_body=MediaFileUpload(video, mimetype="video/mp4", resumable=True, chunksize=-1))
@@ -42,6 +44,7 @@ def upload(video, thumb, meta, privacy=None):
         else:
             raise
     vid = resp["id"]
+    print("upload: done", vid, flush=True)
     try:  # custom thumbnails need a verified channel; Shorts mostly ignore them, so best effort
         yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(thumb)).execute()
     except Exception as e:

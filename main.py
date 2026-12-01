@@ -42,7 +42,7 @@ def main():
             except Exception as e:
                 msg = f"{datetime.datetime.utcnow().isoformat()} upload attempt {attempt+1} failed: {e}\n"
                 print(msg); open("errors.log", "a").write(msg)
-                if attempt < 2: time.sleep(1800)
+                if attempt < 2: time.sleep(120)
         if not vid:
             return 1
         log.append({"idea": idea["id"], "style": style["id"], "hook": idea["hook"], "title": s["title"], "video_id": vid, "url": f"https://youtube.com/shorts/{vid}",
