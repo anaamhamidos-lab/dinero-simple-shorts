@@ -40,6 +40,57 @@ def pexels_clips(queries, need, workdir):
     return got
 
 
+def mixkit_clips(queries, need, workdir):
+    """Keyless license-free stock clips from mixkit.co. Scrapes search/category pages for titled candidates."""
+    import urllib.parse
+    SLUGS = ["money", "finance", "coins", "saving", "shopping"]
+    BAD = ("crypto", "bitcoin", "casino", "forex", "stock-market", "gambling", "trading", "poker")
+    got, seen = [], set()
+    KW = ("money", "cash", "coin", "dollar", "peso", "bill", "bank", "budget", "saving", "wallet",
+          "price", "shopping", "shop", "store", "market", "card", "credit", "debt", "salary", "pay",
+          "financ", "account", "calculator", "expense", "income", "jar", "buy", "sell", "supermarket",
+          "receipt", "loan", "rich", "poor", "spend", "cost", "euro")
+    pages = []
+    for q in queries:
+        q = (q or "").strip()
+        if q:
+            pages.append(("https://mixkit.co/free-stock-video/?q=" + urllib.parse.quote(q), True))
+    pages += [(f"https://mixkit.co/free-stock-video/{s}/", False) for s in SLUGS]
+    for url, is_search in pages:
+        if len(got) >= need:
+            break
+        try:
+            html = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=25).text
+        except Exception as e:
+            print("mixkit page error:", url, e)
+            continue
+        cands = []
+        for m in re.finditer(r'href="/free-stock-video/([a-z0-9-]+)-(\d+)/"', html):
+            title, vid = m.group(1), m.group(2)
+            if vid in seen or any(b in title for b in BAD):
+                continue
+            if is_search and not any(k in title for k in KW):
+                continue
+            seen.add(vid)
+            cands.append((title, vid))
+        random.shuffle(cands)
+        for title, vid in cands:
+            if len(got) >= need:
+                break
+            for res in ("720", "360"):
+                try:
+                    r = requests.get(f"https://assets.mixkit.co/videos/{vid}/{vid}-{res}.mp4", timeout=90)
+                    if r.ok and len(r.content) > 500000:
+                        p = os.path.join(workdir, f"mk{len(got)}.mp4")
+                        open(p, "wb").write(r.content)
+                        got.append(p)
+                        print(f"mixkit clip: {title} ({res})", flush=True)
+                        break
+                except Exception as e:
+                    print("mixkit dl error:", vid, res, e)
+    return got
+
+
 def ai_images(queries, n, workdir, style=None):
     """Keyless AI images (pollinations.ai). Returns whatever downloaded OK."""
     import urllib.parse
@@ -150,7 +201,8 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
     os.makedirs(workdir, exist_ok=True)
     voice_len = duration("voice.mp3")
     total = voice_len + 0.6
-    clips = pexels_clips(list(script.get("visual_queries") or ["money", "saving coins", "city street"]), 5, workdir)
+    queries = list(script.get("visual_queries") or ["money", "saving coins", "city street"])
+    clips = pexels_clips(queries, 5, workdir) or mixkit_clips(queries, 5, workdir)
     images = []
     if not clips:
         images = ai_images(list(script.get("visual_queries") or ["money", "saving coins"]), 5, workdir, script.get("style")) or fallback_images(5, workdir, script["title"])
@@ -186,4 +238,5 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
          "-vf", f"drawtext=fontfile={FONT}:text='{esc(script['hook'].strip()[:26].rsplit(' ',1)[0].upper() if len(script['hook'].strip())>26 else script['hook'].strip().upper())}':fontsize=64:fontcolor=yellow:borderw=6:bordercolor=black:x=(w-text_w)/2:y=h/2",
          thumb])
     return out, thumb
+
 
