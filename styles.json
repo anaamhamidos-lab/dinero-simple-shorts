@@ -1,0 +1,77 @@
+[
+ {
+  "id": "saturday_hero",
+  "name": "Saturday Hero",
+  "prompt": "1980s Saturday-morning action cartoon illustration, bold heroic poses, saturated primary colors, clean cel shading"
+ },
+ {
+  "id": "newspaper_strip",
+  "name": "Newspaper Strip",
+  "prompt": "vintage newspaper comic strip art, simple inked characters, halftone print texture on aged newsprint"
+ },
+ {
+  "id": "soviet_toon",
+  "name": "Soviet Toon",
+  "prompt": "mid-century Eastern European hand-painted animation look, muted earthy palette, gouache textures, simple expressive characters"
+ },
+ {
+  "id": "atomic_age",
+  "name": "Atomic Age",
+  "prompt": "1950s atomic age retro-futurist illustration, boomerang shapes, teal and orange palette, optimistic mid-century design"
+ },
+ {
+  "id": "flat_shapes",
+  "name": "Flat Shapes",
+  "prompt": "flat vector illustration, simple geometric shapes, solid colors, clean minimal design"
+ },
+ {
+  "id": "classic_manga",
+  "name": "Classic Manga",
+  "prompt": "black and white manga illustration, screentone shading, dramatic expressive faces, ink linework"
+ },
+ {
+  "id": "rainbow_toon",
+  "name": "Rainbow Toon",
+  "prompt": "bright rainbow-colored cartoon illustration, playful rounded characters, vivid gradients, cheerful energy"
+ },
+ {
+  "id": "flash_cartoon",
+  "name": "Flash Cartoon",
+  "prompt": "2000s web flash cartoon style, smooth vector shapes, bold outlines, simple gradient shading"
+ },
+ {
+  "id": "vintage_storybook",
+  "name": "Vintage Storybook",
+  "prompt": "vintage children's storybook illustration, soft gouache and colored pencil, warm paper texture, gentle whimsical scene"
+ },
+ {
+  "id": "pastel_indie",
+  "name": "Pastel Indie",
+  "prompt": "pastel indie illustration, soft muted pinks and mint, hand-drawn quirky shapes, grainy texture, cozy mood"
+ },
+ {
+  "id": "city_pop_anime",
+  "name": "City Pop Anime",
+  "prompt": "1980s city pop anime style illustration, glowing sunset and neon city, pastel gradients, nostalgic mood"
+ },
+ {
+  "id": "retro_anime",
+  "name": "Retro Anime",
+  "prompt": "1990s retro anime cel illustration, large expressive eyes, soft film grain, painted backgrounds"
+ },
+ {
+  "id": "slacker_toon",
+  "name": "Slacker Toon",
+  "prompt": "deadpan casual cartoon style, wobbly hand-drawn lines, flat muted colors, relaxed offbeat characters"
+ },
+ {
+  "id": "thick_line",
+  "name": "Thick Line",
+  "prompt": "bold thick outline illustration, heavy black linework, bright flat fill colors"
+ },
+ {
+  "id": "sakuga",
+  "name": "Sakuga",
+  "prompt": "dynamic hand-animated action frame, dramatic motion smears and speed lines, fluid exaggerated pose, painterly effects"
+ }
+]

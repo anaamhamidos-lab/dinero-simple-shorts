@@ -1,0 +1,122 @@
+[
+ {
+  "id": 1,
+  "hook": "Si ganas poco y no ahorras nada, probablemente cometes este error.",
+  "topic": "Págate primero: apartar un porcentaje fijo el día que cobras, con ejemplo numérico"
+ },
+ {
+  "id": 2,
+  "hook": "Tu dinero pierde valor cada año y casi nadie te lo explica.",
+  "topic": "Qué es la inflación con un ejemplo de una compra cotidiana que sube de precio"
+ },
+ {
+  "id": 3,
+  "hook": "El gasto hormiga te cuesta más que un lujo.",
+  "topic": "Gastos pequeños diarios (café, snacks, propinas digitales) sumados al mes y al año"
+ },
+ {
+  "id": 4,
+  "hook": "Antes de comprar a meses sin intereses, haz esta cuenta.",
+  "topic": "Cómo calcular el costo total de comprar a plazos y qué mirar en las condiciones"
+ },
+ {
+  "id": 5,
+  "hook": "Nadie te enseñó esto sobre las tarjetas de crédito.",
+  "topic": "Pago mínimo vs pago total: por qué el pago mínimo alarga la deuda, ejemplo sencillo"
+ },
+ {
+  "id": 6,
+  "hook": "Este es el fondo que debería existir antes de invertir un peso.",
+  "topic": "Fondo de emergencia: qué es, por qué 3 a 6 meses de gastos básicos, cómo empezar pequeño"
+ },
+ {
+  "id": 7,
+  "hook": "La regla 50/30/20 en 30 segundos.",
+  "topic": "Presupuesto 50/30/20 con ingreso de ejemplo, y aviso de que se adapta a cada persona"
+ },
+ {
+  "id": 8,
+  "hook": "Si te llega este mensaje del banco, no contestes.",
+  "topic": "Fraudes comunes por mensaje o llamada: señales de alerta, qué hacer, sin inventar datos de bancos"
+ },
+ {
+  "id": 9,
+  "hook": "Por qué los ricos no tienen todo en una sola cuenta.",
+  "topic": "Separar el dinero en cuentas: gastos, ahorro, metas; beneficios psicológicos"
+ },
+ {
+  "id": 10,
+  "hook": "Pagar tus deudas en este orden te ahorra dinero.",
+  "topic": "Método avalancha vs bola de nieve explicado con dos deudas de ejemplo"
+ },
+ {
+  "id": 11,
+  "hook": "Lo que cuesta de verdad un café diario durante diez años.",
+  "topic": "Ejemplo de gasto recurrente acumulado, sin promesa de rendimientos"
+ },
+ {
+  "id": 12,
+  "hook": "Tres preguntas antes de cualquier compra impulsiva.",
+  "topic": "Regla de las 24 horas y preguntas para frenar compras impulsivas"
+ },
+ {
+  "id": 13,
+  "hook": "Qué es el interés compuesto, sin matemáticas difíciles.",
+  "topic": "Interés compuesto con ejemplo ilustrativo y aviso de que es un ejemplo, no una promesa"
+ },
+ {
+  "id": 14,
+  "hook": "Por qué tu sueldo no alcanza aunque ganes más que antes.",
+  "topic": "Inflación de estilo de vida: cuando los gastos suben con el ingreso"
+ },
+ {
+  "id": 15,
+  "hook": "Ahorrar mil pesos al mes: cuánto serían en un año.",
+  "topic": "Reto de ahorro sencillo, cuentas claras, sin inversión ni rendimientos"
+ },
+ {
+  "id": 16,
+  "hook": "Esta app no es gratis: tú eres el que paga.",
+  "topic": "Suscripciones olvidadas: cómo revisar y cancelar las que no usas"
+ },
+ {
+  "id": 17,
+  "hook": "Lo que nadie dice de pedir prestado a un amigo.",
+  "topic": "Préstamos entre conocidos: acordar monto y fecha por escrito, cuidar la relación"
+ },
+ {
+  "id": 18,
+  "hook": "Cuánto deberías gastar en renta, según una regla común.",
+  "topic": "Regla del 30% como referencia general, depende de cada caso"
+ },
+ {
+  "id": 19,
+  "hook": "Un hábito de cinco minutos que ordena tus finanzas.",
+  "topic": "Revisión semanal de gastos: qué mirar y cómo registrar"
+ },
+ {
+  "id": 20,
+  "hook": "Por qué es mala idea hacer inversiones que no entiendes.",
+  "topic": "Educación financiera: preguntar riesgo, plazo y comisiones; sin recomendar productos"
+ },
+ {
+  "id": 21,
+  "hook": "Comparar precios no es ser tacaño, es ser listo.",
+  "topic": "Costo por unidad, marcas propias y comparar antes de comprar"
+ },
+ {
+  "id": 22,
+  "hook": "El error de gastar el aguinaldo el mismo día.",
+  "topic": "Aguinaldo o bono extra: dividir en deudas, ahorro y disfrute; ejemplo numérico"
+ },
+ {
+  "id": 23,
+  "hook": "Tu dinero también necesita metas con fecha.",
+  "topic": "Metas SMART de ahorro con ejemplo: monto, plazo y aporte mensual"
+ },
+ {
+  "id": 24,
+  "hook": "Esto pasa cuando solo pagas el mínimo de una deuda.",
+  "topic": "Intereses acumulados con ejemplo simple y aviso de ilustración"
+ }
+]
