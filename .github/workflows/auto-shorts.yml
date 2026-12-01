@@ -9,6 +9,9 @@ on:
         default: "false"
 permissions:
   contents: write
+concurrency:
+  group: auto-shorts
+  cancel-in-progress: false
 jobs:
   make-and-upload:
     runs-on: ubuntu-latest
@@ -54,3 +57,4 @@ jobs:
           [ -f style_results.csv ] && git add -f style_results.csv || true
           [ -f errors.log ] && git add -f errors.log || true
           git diff --cached --quiet || (git commit -m "log: update uploaded videos" && git pull --rebase && git push)
+
