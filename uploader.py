@@ -24,12 +24,23 @@ def upload(video, thumb, meta, privacy=None):
             "#dinero #finanzaspersonales #ahorro #habitosdedinero #shorts")
     body = {"snippet": {"title": title, "description": desc, "tags": tags, "categoryId": "27",
                         "defaultLanguage": "es", "defaultAudioLanguage": "es"},
-            "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}}
-    req = yt.videos().insert(part="snippet,status", body=body,
-                             media_body=MediaFileUpload(video, mimetype="video/mp4", resumable=True, chunksize=-1))
-    resp = None
-    while resp is None:
-        _, resp = req.next_chunk()
+            "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+    def _insert(b):
+        r = yt.videos().insert(part="snippet,status", body=b,
+                               media_body=MediaFileUpload(video, mimetype="video/mp4", resumable=True, chunksize=-1))
+        rp = None
+        while rp is None:
+            _, rp = r.next_chunk()
+        return rp
+    try:
+        resp = _insert(body)
+    except Exception as e:
+        if "containsSyntheticMedia" in str(e) or "Unknown" in str(e):
+            print("containsSyntheticMedia rejected, retrying without it:", str(e)[:200])
+            body["status"].pop("containsSyntheticMedia", None)
+            resp = _insert(body)
+        else:
+            raise
     vid = resp["id"]
     try:  # custom thumbnails need a verified channel; Shorts mostly ignore them, so best effort
         yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(thumb)).execute()
