@@ -118,5 +118,485 @@
   "id": 24,
   "hook": "Esto pasa cuando solo pagas el mínimo de una deuda.",
   "topic": "Intereses acumulados con ejemplo simple y aviso de ilustración"
+ },
+ {
+  "id": 25,
+  "hook": "El primer gasto del mes debería ser para tu futuro.",
+  "topic": "Ahorro automático el día de cobro: transferir primero, gastar después"
+ },
+ {
+  "id": 26,
+  "hook": "Si tu presupuesto falla siempre, quizá lo hiciste al revés.",
+  "topic": "Presupuesto empezando por ahorro y gastos fijos, no por los gustos"
+ },
+ {
+  "id": 27,
+  "hook": "Hay un día del mes en que tu dinero desaparece sin que lo notes.",
+  "topic": "Rastrear la primera semana después de cobro, donde se concentra el gasto"
+ },
+ {
+  "id": 28,
+  "hook": "Tres sobres pueden ordenar tu dinero mejor que una app.",
+  "topic": "Método de sobres con efectivo o categorías: necesidades, gustos, ahorro"
+ },
+ {
+  "id": 29,
+  "hook": "Este error con las suscripciones te cuesta un sueldo al año.",
+  "topic": "Auditoría de suscripciones: listar todas, cancelar las que no se usan, ejemplo anual"
+ },
+ {
+  "id": 30,
+  "hook": "Revisar este recibo una vez al mes cambia todo.",
+  "topic": "Revisar estados y recibos para cachar cobros duplicados y errores"
+ },
+ {
+  "id": 31,
+  "hook": "Tu carrito de compras necesita un tiempo de espera.",
+  "topic": "Regla de 24-48 horas antes de comprar en línea, con ejemplo"
+ },
+ {
+  "id": 32,
+  "hook": "Comprar con hambre tiene un precio oculto.",
+  "topic": "Cómo el estado de ánimo y el hambre inflan el supermercado; ir con lista y después de comer"
+ },
+ {
+  "id": 33,
+  "hook": "La lista de compras no es para acordarte, es para protegerte.",
+  "topic": "Lista cerrada y ceñirse a ella; truco de no pasar por pasillos innecesarios"
+ },
+ {
+  "id": 34,
+  "hook": "El precio grande no es el precio que importa.",
+  "topic": "Comparar precio por kilo/litro/unidad en lugar del precio del paquete"
+ },
+ {
+  "id": 35,
+  "hook": "Pagas más por el mismo producto solo por el empaque.",
+  "topic": "Marcas propias/genéricas vs marcas famosas: mismo contenido, distinto precio"
+ },
+ {
+  "id": 36,
+  "hook": "Hay una pregunta de dos segundos que frena casi cualquier compra.",
+  "topic": "Preguntarse '¿lo compraría si nadie lo viera?' antes de pagar"
+ },
+ {
+  "id": 37,
+  "hook": "Comprar algo en oferta que no necesitas no es ahorrar.",
+  "topic": "El descuento como gasto disfrazado; ejemplo de oferta que sale más cara"
+ },
+ {
+  "id": 38,
+  "hook": "Tu teléfono tiene un botón que te hace gastar sin pensar.",
+  "topic": "Quitar tarjetas guardadas y compra en un clic para añadir fricción"
+ },
+ {
+  "id": 39,
+  "hook": "Las notificaciones de tiendas son vendedores en tu bolsillo.",
+  "topic": "Apagar notificaciones y darse de baja de correos de tiendas"
+ },
+ {
+  "id": 40,
+  "hook": "Una noche al mes puede salvar tu presupuesto.",
+  "topic": "Noche de finanzas: revisar gastos, pagos próximos y meta del mes"
+ },
+ {
+  "id": 41,
+  "hook": "El plan más barato es el que haces antes de salir de casa.",
+  "topic": "Planear comidas de la semana para evitar pedir comida a domicilio"
+ },
+ {
+  "id": 42,
+  "hook": "Tirar comida es tirar billetes.",
+  "topic": "Desperdicio de comida: inventario del refrigerador antes de comprar, ejemplo semanal"
+ },
+ {
+  "id": 43,
+  "hook": "El café de todos los días explica por qué no alcanza.",
+  "topic": "Gasto hormiga del café/snacks sumado al año, con ejemplo numérico ilustrativo"
+ },
+ {
+  "id": 44,
+  "hook": "Un reto de 7 días te muestra de qué eres capaz de ahorrar.",
+  "topic": "Reto de una semana sin gastos no esenciales; qué hacer con lo ahorrado"
+ },
+ {
+  "id": 45,
+  "hook": "El día sin gasto es el gimnasio de tu dinero.",
+  "topic": "Un día a la semana sin gastar nada; cómo se vuelve hábito"
+ },
+ {
+  "id": 46,
+  "hook": "Hay un número que deberías conocer antes de fin de mes.",
+  "topic": "Conocer tu gasto fijo mensual total: renta, servicios, deudas, transporte"
+ },
+ {
+  "id": 47,
+  "hook": "Si no sabes cuánto gastas, gastas de más.",
+  "topic": "Registrar todo gasto durante 30 días; el efecto de solo medir"
+ },
+ {
+  "id": 48,
+  "hook": "Tu sueldo tiene tres trabajos y solo le das uno.",
+  "topic": "Dividir el ingreso en vivir, disfrutar y crecer (50/30/20 con ejemplo)"
+ },
+ {
+  "id": 49,
+  "hook": "La regla del 1% mejora tus finanzas sin dolor.",
+  "topic": "Aumentar el ahorro 1% del ingreso cada mes; efecto en un año"
+ },
+ {
+  "id": 50,
+  "hook": "Ahorrar el cambio funciona mejor de lo que crees.",
+  "topic": "Redondear compras y guardar la diferencia; ejemplo semanal"
+ },
+ {
+  "id": 51,
+  "hook": "Un sobre con tu meta ahorra más que tu fuerza de voluntad.",
+  "topic": "Ahorro con nombre propio: 'fondo viaje' se cuida más que 'ahorro'"
+ },
+ {
+  "id": 52,
+  "hook": "La meta sin fecha es solo un deseo.",
+  "topic": "Metas de dinero con cantidad y fecha; dividir entre semanas"
+ },
+ {
+  "id": 53,
+  "hook": "Antes de ahorrar para lo que quieres, ahorra para lo que no esperas.",
+  "topic": "Fondo de emergencia: qué es, meta inicial de un mes de gastos"
+ },
+ {
+  "id": 54,
+  "hook": "El fondo de emergencia no se toca ni en ofertas.",
+  "topic": "Qué cuenta como emergencia real y qué no; regla personal clara"
+ },
+ {
+  "id": 55,
+  "hook": "Una llanta ponchada no debería arruinar tu mes.",
+  "topic": "Cómo un pequeño colchón de 1000 a 3000 pesos evita deudas caras"
+ },
+ {
+  "id": 56,
+  "hook": "La tarjeta no es el problema, el plan es el problema.",
+  "topic": "Uso consciente de la tarjeta: solo lo que ya está en el presupuesto"
+ },
+ {
+  "id": 57,
+  "hook": "Pagar el mínimo es la forma más lenta de seguir debiendo.",
+  "topic": "Por qué el pago mínimo estira la deuda; ejemplo ilustrativo simple"
+ },
+ {
+  "id": 58,
+  "hook": "Hay dos formas de ordenar tus deudas y una te conviene más.",
+  "topic": "Bola de nieve vs avalancha explicado simple, sin consejo personalizado"
+ },
+ {
+  "id": 59,
+  "hook": "La deuda que no anotas es la que crece.",
+  "topic": "Listar todas las deudas con cantidad y pago mensual en una hoja"
+ },
+ {
+  "id": 60,
+  "hook": "Antes de pagar extra, revisa este detalle de tu deuda.",
+  "topic": "Revisar condiciones y comisiones de forma general; priorizar la deuda más cara"
+ },
+ {
+  "id": 61,
+  "hook": "Un gasto de 200 al mes decide si llegas a fin de año tranquilo.",
+  "topic": "Pequeños pagos recurrentes sumados; cómo reasignarlos al ahorro"
+ },
+ {
+  "id": 62,
+  "hook": "El envío gratis te está costando dinero.",
+  "topic": "Comprar de más para alcanzar el envío gratis; comparar con pagar el envío"
+ },
+ {
+  "id": 63,
+  "hook": "Las cuotas pequeñas esconden compras grandes.",
+  "topic": "Pagos a meses: sumar el total antes de aceptar, ejemplo ilustrativo"
+ },
+ {
+  "id": 64,
+  "hook": "Cómo saber si una compra a plazos te conviene, en 10 segundos.",
+  "topic": "Pregunta clave: ¿lo pagaría de contado hoy? Educación general, sin consejo financiero"
+ },
+ {
+  "id": 65,
+  "hook": "Hay compras que se pagan dos veces.",
+  "topic": "Costo total: accesorios, mantenimiento y tiempo, no solo el precio inicial"
+ },
+ {
+  "id": 66,
+  "hook": "Lo barato que se rompe sale caro.",
+  "topic": "Costo por uso: pagar más por algo duradero que usas a diario"
+ },
+ {
+  "id": 67,
+  "hook": "Esta cuenta te dice si puedes permitirte ese gusto.",
+  "topic": "Regla: si no puedes comprarlo dos veces sin ahogarte, espera"
+ },
+ {
+  "id": 68,
+  "hook": "El traje nuevo más barato es el que ya tienes.",
+  "topic": "Revisar el armario antes de comprar; costo por puesta"
+ },
+ {
+  "id": 69,
+  "hook": "La segunda mano es el descuento que nadie presume.",
+  "topic": "Comprar usado en buen estado: muebles, libros, herramientas"
+ },
+ {
+  "id": 70,
+  "hook": "Reparar primero, reemplazar después.",
+  "topic": "Cuándo reparar sale mejor; regla del 50% del precio de uno nuevo"
+ },
+ {
+  "id": 71,
+  "hook": "Tu garantía es dinero guardado que casi nadie usa.",
+  "topic": "Guardar facturas y usar garantías antes de pagar reparaciones"
+ },
+ {
+  "id": 72,
+  "hook": "El mejor momento para comprar todo es cuando nadie compra.",
+  "topic": "Comprar fuera de temporada: ropa, decoración, regalos"
+ },
+ {
+  "id": 73,
+  "hook": "Los regalos de diciembre se pagan desde enero.",
+  "topic": "Fondo anual de regalos y fiestas: dividir entre 12 meses"
+ },
+ {
+  "id": 74,
+  "hook": "Cumpleaños, bodas y fiestas no son emergencias.",
+  "topic": "Categoría fija para eventos sociales en el presupuesto mensual"
+ },
+ {
+  "id": 75,
+  "hook": "Unas vacaciones sin deuda empiezan con este sobre.",
+  "topic": "Fondo de vacaciones con aportación mensual automática; ejemplo"
+ },
+ {
+  "id": 76,
+  "hook": "El antojo más caro es el que se pide a domicilio.",
+  "topic": "Costo real del delivery: comisiones, propina y precios inflados"
+ },
+ {
+  "id": 77,
+  "hook": "Cocinar una vez más a la semana paga tu meta del año.",
+  "topic": "Sustituir una comida fuera por una en casa; ahorro anual ilustrativo"
+ },
+ {
+  "id": 78,
+  "hook": "El termo que no compras te cuesta todos los días.",
+  "topic": "Llevar agua/café de casa vs comprar fuera; ejemplo mensual"
+ },
+ {
+  "id": 79,
+  "hook": "Tu recibo del supermercado esconde un mapa de tus hábitos.",
+  "topic": "Analizar el ticket: 3 categorías donde recortar 10%"
+ },
+ {
+  "id": 80,
+  "hook": "Comprar a granel solo ahorra en estos casos.",
+  "topic": "Cuándo el paquete grande conviene y cuándo es desperdicio"
+ },
+ {
+  "id": 81,
+  "hook": "El congelador es una cuenta de ahorro con puerta.",
+  "topic": "Congelar sobras y compras en oferta; menos desperdicio"
+ },
+ {
+  "id": 82,
+  "hook": "Hay una app en tu teléfono que reemplaza al cajero de antojos.",
+  "topic": "Categorías de gasto en una hoja de cálculo o app genérica; revisión semanal"
+ },
+ {
+  "id": 83,
+  "hook": "Tu bolsillo tiene fugas de 20 en 20.",
+  "topic": "Pequeños retiros de efectivo sin registro; método del sobre semanal"
+ },
+ {
+  "id": 84,
+  "hook": "El dinero en efectivo enseña lo que la tarjeta esconde.",
+  "topic": "Pagar gustos en efectivo una semana para sentir el gasto real"
+ },
+ {
+  "id": 85,
+  "hook": "Una llamada de 10 minutos puede bajar tus recibos.",
+  "topic": "Negociar o cambiar planes de teléfono e internet una vez al año"
+ },
+ {
+  "id": 86,
+  "hook": "Los servicios suben precio y nadie te avisa dos veces.",
+  "topic": "Revisión anual de servicios: comparar planes actuales vs nuevos"
+ },
+ {
+  "id": 87,
+  "hook": "Apagar esto cuando sales baja tu recibo de luz.",
+  "topic": "Consumo fantasma: aparatos en espera y focos; hábitos de ahorro de energía"
+ },
+ {
+  "id": 88,
+  "hook": "El recibo de luz premia a quien madruga.",
+  "topic": "Usar aparatos grandes en horarios de menor costo donde aplique; hábitos simples"
+ },
+ {
+  "id": 89,
+  "hook": "Tu transporte diario tiene un precio anual sorprendente.",
+  "topic": "Costo anual del transporte: caminar, bici o transporte público algunos días"
+ },
+ {
+  "id": 90,
+  "hook": "Compartir el viaje corta el gasto a la mitad.",
+  "topic": "Compartir transporte o turnos de coche con compañeros; ejemplo semanal"
+ },
+ {
+  "id": 91,
+  "hook": "El coche estacionado también gasta.",
+  "topic": "Costos ocultos del auto: seguro, mantenimiento, estacionamiento; revisar si compensa"
+ },
+ {
+  "id": 92,
+  "hook": "Una tarde de venta en casa puede financiar tu fondo.",
+  "topic": "Vender lo que no usas: ropa, aparatos, muebles; regla del año sin uso"
+ },
+ {
+  "id": 93,
+  "hook": "Tienes una habilidad que alguien pagaría por aprender.",
+  "topic": "Ingreso extra con habilidades propias: clases, arreglos, diseño; sin promesas de riqueza"
+ },
+ {
+  "id": 94,
+  "hook": "El dinero extra tiene una regla: primero la meta, después el gusto.",
+  "topic": "Qué hacer con bonos, regalos o ingresos inesperados; reparto 80/20"
+ },
+ {
+  "id": 95,
+  "hook": "Cobrar y gastar el mismo día tiene cura.",
+  "topic": "Separar el dinero en cuentas o sobres el mismo día de cobro"
+ },
+ {
+  "id": 96,
+  "hook": "Tu yo de diciembre te agradece lo que guardes hoy.",
+  "topic": "Gastos anuales predecibles: dividirlos entre 12 y apartarlos cada mes"
+ },
+ {
+  "id": 97,
+  "hook": "Este hábito de 5 minutos al despertar protege tu quincena.",
+  "topic": "Revisar saldo y gastos del día anterior cada mañana"
+ },
+ {
+  "id": 98,
+  "hook": "Hablar de dinero en casa evita peleas de dinero.",
+  "topic": "Reunión de pareja/familia de 15 minutos sobre gastos y metas"
+ },
+ {
+  "id": 99,
+  "hook": "Los niños aprenden de dinero viendo, no escuchando.",
+  "topic": "Enseñar con el ejemplo: mesa de compras, alcancía con tres apartados"
+ },
+ {
+  "id": 100,
+  "hook": "La mesada enseña más que cualquier discurso.",
+  "topic": "Mesada con reglas simples: parte para gastar, parte para ahorrar, parte para compartir"
+ },
+ {
+  "id": 101,
+  "hook": "Hay una frase que enfría cualquier discusión de gastos.",
+  "topic": "Acordar un límite: compras mayores a X se hablan antes"
+ },
+ {
+  "id": 102,
+  "hook": "El amigo que siempre propone planes caros no paga tus recibos.",
+  "topic": "Decir no a planes que rompen el presupuesto; proponer alternativas baratas"
+ },
+ {
+  "id": 103,
+  "hook": "Las redes venden una vida que no muestra los recibos.",
+  "topic": "Comparación social y gasto por apariencia; curar el feed"
+ },
+ {
+  "id": 104,
+  "hook": "El influencer no paga tu renta.",
+  "topic": "Compras por recomendación: esperar 48 horas y buscar opiniones reales"
+ },
+ {
+  "id": 105,
+  "hook": "Lo que presume no es lo que ahorra.",
+  "topic": "Diferencia entre parecer próspero y serlo; patrimonio silencioso"
+ },
+ {
+  "id": 106,
+  "hook": "Tu futuro yo es la persona más importante en tu presupuesto.",
+  "topic": "Pensar compras como decisiones de tu yo del futuro; ejercicio de 10 años"
+ },
+ {
+  "id": 107,
+  "hook": "Una pregunta antes de cada gusto: ¿esto me acerca o me aleja?",
+  "topic": "Alinear gastos con metas escritas; tener las metas visibles"
+ },
+ {
+  "id": 108,
+  "hook": "El presupuesto perfecto no existe, existe el que revisas.",
+  "topic": "Ajuste mensual del presupuesto: qué falló y por qué, sin culpa"
+ },
+ {
+  "id": 109,
+  "hook": "Fallar una semana no arruina el plan, abandonarlo sí.",
+  "topic": "Recuperarse de un mes malo: reiniciar simple, sin castigos"
+ },
+ {
+  "id": 110,
+  "hook": "El gasto de consuelo se siente bien 10 minutos y pesa 30 días.",
+  "topic": "Compras emocionales: detectar el detonante y cambiar la respuesta"
+ },
+ {
+  "id": 111,
+  "hook": "El aburrimiento es el vendedor mejor pagado.",
+  "topic": "Gasto por aburrimiento: lista de actividades gratis para esos momentos"
+ },
+ {
+  "id": 112,
+  "hook": "Un día de limpieza puede pagar tu mes de antojos.",
+  "topic": "Ordenar la casa para descubrir lo que ya tienes y no recomprar"
+ },
+ {
+  "id": 113,
+  "hook": "Tu despensa esconde una semana de comidas ya pagadas.",
+  "topic": "Semana de 'vaciar la despensa' una vez por trimestre"
+ },
+ {
+  "id": 114,
+  "hook": "Los cupones sirven solo para lo que ya ibas a comprar.",
+  "topic": "Uso sano de cupones y promociones: regla del 'ya estaba en la lista'"
+ },
+ {
+  "id": 115,
+  "hook": "El precio más alto se paga con tiempo, no con dinero.",
+  "topic": "Compras grandes: comparar en 3 lugares antes de decidir"
+ },
+ {
+  "id": 116,
+  "hook": "Leer la letra pequeña una vez ahorra años de reclamos.",
+  "topic": "Comisiones y condiciones generales: qué buscar antes de firmar algo"
+ },
+ {
+  "id": 117,
+  "hook": "Un 'sí' rápido en la tienda es un 'no' a tu meta.",
+  "topic": "Técnica de pausar: respirar y revisar la meta antes de pagar"
+ },
+ {
+  "id": 118,
+  "hook": "Tu dinero necesita juntas semanales, como tu trabajo.",
+  "topic": "Cita fija de 20 minutos por semana con tus números"
+ },
+ {
+  "id": 119,
+  "hook": "El ahorro que no automatizas compite contra tu antojo.",
+  "topic": "Automatizar el ahorro para quitar la decisión diaria; ejemplo de constancia"
+ },
+ {
+  "id": 120,
+  "hook": "Guardar primero aunque sean 50 pesos cambia tu identidad.",
+  "topic": "La identidad de ahorrador importa más que la cantidad inicial"
  }
 ]
