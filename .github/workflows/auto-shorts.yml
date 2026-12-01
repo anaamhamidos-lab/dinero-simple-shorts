@@ -1,0 +1,56 @@
+name: auto-shorts
+on:
+  schedule:
+    - cron: "0 5,12,18,21 * * *"   # 05:00, 12:00, 18:00 and 21:00 UTC = 4 Shorts per day
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Build the video but do not upload (true/false)"
+        default: "false"
+permissions:
+  contents: write
+jobs:
+  make-and-upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install ffmpeg and fonts
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - name: Make and upload one Short
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          CHANNEL_HANDLE: ${{ vars.CHANNEL_HANDLE || '@DineroSimple-l6h' }}
+          CHANNEL_ID: ${{ vars.CHANNEL_ID }}
+          PRIVACY: ${{ vars.PRIVACY || 'private' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: python main.py
+      - name: Keep the video (artifact)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: short
+          path: |
+            final.mp4
+            thumb.jpg
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Save log (uploaded.json, used ideas)
+        if: always()
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          python stats.py || true
+          git add -f uploaded.json
+          [ -f style_results.csv ] && git add -f style_results.csv || true
+          [ -f errors.log ] && git add -f errors.log || true
+          git diff --cached --quiet || (git commit -m "log: update uploaded videos" && git pull --rebase && git push)
