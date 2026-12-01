@@ -1,0 +1,189 @@
+"""Builds a 1080x1920 Short with ffmpeg: stock clips (Pexels) or Pillow fallback, word-by-word captions,
+hook text, progress bar, watermark, synthesized royalty-free music + whoosh."""
+import os, re, random, subprocess, time, requests
+from voice import duration
+
+W, H = 1080, 1920
+FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+
+
+def run(cmd):
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+
+
+def pexels_clips(queries, need, workdir):
+    key = os.getenv("PEXELS_API_KEY")
+    if not key:
+        return []
+    got = []
+    random.shuffle(queries)
+    for q in queries:
+        if len(got) >= need:
+            break
+        try:
+            r = requests.get("https://api.pexels.com/videos/search", headers={"Authorization": key},
+                             params={"query": q, "orientation": "portrait", "per_page": 8}, timeout=30)
+            vids = r.json().get("videos", [])
+            random.shuffle(vids)
+            for v in vids[:2]:
+                files = [f for f in v["video_files"] if f.get("width") and 700 <= f["width"] <= 1300]
+                if not files:
+                    continue
+                f = sorted(files, key=lambda x: x["width"])[-1]
+                p = os.path.join(workdir, f"src{len(got)}.mp4")
+                open(p, "wb").write(requests.get(f["link"], timeout=120).content)
+                got.append(p)
+                if len(got) >= need:
+                    break
+        except Exception as e:
+            print("pexels error:", q, e)
+    return got
+
+
+def ai_images(queries, n, workdir, style=None):
+    """Keyless AI images (pollinations.ai). Returns whatever downloaded OK."""
+    import urllib.parse
+    out = []
+    for i, q in enumerate((queries * 3)[:n]):
+        look = (style or {}).get("prompt") or "cinematic photograph, dramatic rim lighting, shallow depth of field, teal and orange grade"
+        prompt = (f"{q}, {look}, emotional and expressive, evocative scene, ultra detailed, consistent style, 9:16 vertical composition, "
+                  "main subject in the upper-middle of the frame, calm empty space in the lower third, no text, no letters, no logos")
+        url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt) +
+               f"?width=1080&height=1920&model=flux&enhance=true&nologo=true&seed={random.randint(1, 10**6)}")
+        for attempt in range(3):
+            try:
+                r = requests.get(url, timeout=120)
+                if r.ok and r.headers.get("content-type", "").startswith("image"):
+                    p = os.path.join(workdir, f"ai{i}.jpg")
+                    open(p, "wb").write(r.content)
+                    out.append(p)
+                    time.sleep(46)  # free tier: 1 image per 45 s per IP
+                    break
+                print("ai image status", r.status_code)
+                time.sleep(46)
+            except Exception as e:
+                print("ai image failed:", e)
+                time.sleep(10)
+    return out
+
+
+def fallback_images(n, workdir, title):
+    from PIL import Image, ImageDraw
+    paths = []
+    for i in range(n):
+        img = Image.new("RGB", (W, H))
+        d = ImageDraw.Draw(img)
+        c1 = (random.randint(5, 40), random.randint(5, 30), random.randint(30, 90))
+        c2 = (random.randint(0, 20), 0, random.randint(10, 40))
+        for y in range(H):
+            t = y / H
+            d.line([(0, y), (W, y)], fill=tuple(int(c1[k] * (1 - t) + c2[k] * t) for k in range(3)))
+        for _ in range(random.randint(6, 12)):
+            x, y, r = random.randint(0, W), random.randint(0, H), random.randint(80, 360)
+            d.ellipse([x - r, y - r, x + r, y + r], outline=(90, 110, 220), width=3)
+        p = os.path.join(workdir, f"img{i}.png")
+        img.save(p)
+        paths.append(p)
+    return paths
+
+
+def make_segments(clips, images, total, workdir):
+    segs = []
+    n = 5
+    seg_len = total / n + 0.15
+    for i in range(n):
+        out = os.path.join(workdir, f"seg{i}.mp4")
+        if clips:
+            c = clips[i % len(clips)]
+            vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},eq=brightness=-0.08:saturation=0.85,fps=30"
+            run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", c, "-t", f"{seg_len:.2f}",
+                 "-vf", vf, "-an", "-pix_fmt", "yuv420p", "-c:v", "libx264", "-preset", "veryfast", out])
+        else:
+            im = images[i % len(images)]
+            frames = int(seg_len * 30)
+            if i % 2 == 0:
+                z = "min(zoom+0.00045,1.22)"
+            else:
+                z = "if(eq(on,1),1.20,max(zoom-0.00045,1.0))"
+            vf = (f"crop=iw:ih*0.94:0:0,scale=2160:3840:flags=lanczos,zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps=30,fade=t=in:st=0:d=0.25,format=yuv420p")
+            run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", im, "-vf", vf,
+                 "-frames:v", str(frames), "-c:v", "libx264", "-preset", "veryfast", out])
+        segs.append(out)
+    return segs
+
+
+def ass_time(t):
+    h, m, s = int(t // 3600), int(t % 3600 // 60), t % 60
+    return f"{h}:{m:02d}:{s:05.2f}"
+
+
+def write_ass(timings, path):
+    head = (f"[Script Info]\nScriptType: v4.00+\nPlayResX: {W}\nPlayResY: {H}\n\n[V4+ Styles]\n"
+            "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
+            "Style: Main,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,1,0,1,8,3,2,90,150,520,1\n"
+            "Style: Hi,DejaVu Sans,78,&H0000E0FF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,1,0,1,8,3,2,90,150,520,1\n\n"
+            "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n")
+    # group words into short phrases (3-4 words, break after punctuation)
+    chunks, cur = [], []
+    for w in timings:
+        cur.append(w)
+        if len(cur) >= 4 or re.search(r"[.,?!:;]$", w["w"]):
+            if len(cur) >= 2 or re.search(r"[.?!]$", w["w"]):
+                chunks.append(cur); cur = []
+    if cur:
+        chunks.append(cur)
+    lines = []
+    for i, c in enumerate(chunks):
+        s = c[0]["s"]
+        e = chunks[i + 1][0]["s"] if i + 1 < len(chunks) else c[-1]["e"] + 0.3
+        txt = " ".join(x["w"] for x in c).replace("{", "").replace("}", "")
+        fade = "{\\fad(60,0)\\fscx92\\fscy92\\t(0,110,\\fscx100\\fscy100)}"
+        lines.append(f"Dialogue: 0,{ass_time(s)},{ass_time(e)},Main,,0,0,0,,{fade}{txt}")
+    open(path, "w").write(head + "\n".join(lines) + "\n")
+
+
+def esc(s):
+    return s.replace("\\", "\\\\").replace(":", "\\:").replace("'", "\u2019").replace("%", "\\%")
+
+
+def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@DineroSimple-l6h"):
+    os.makedirs(workdir, exist_ok=True)
+    voice_len = duration("voice.mp3")
+    total = voice_len + 0.6
+    clips = pexels_clips(list(script.get("visual_queries") or ["money", "saving coins", "city street"]), 5, workdir)
+    images = []
+    if not clips:
+        images = ai_images(list(script.get("visual_queries") or ["money", "saving coins"]), 5, workdir, script.get("style")) or fallback_images(5, workdir, script["title"])
+    segs = make_segments(clips, images, total, workdir)
+    with open(os.path.join(workdir, "list.txt"), "w") as f:
+        f.writelines(f"file '{os.path.abspath(s)}'\n" for s in segs)
+    base = os.path.join(workdir, "base.mp4")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(workdir, "list.txt"),
+         "-t", f"{total:.2f}", "-c", "copy", base])
+    ass = os.path.join(workdir, "subs.ass")
+    write_ass(timings, ass)
+    hook = esc(script["hook"].strip()[:60])
+    vf = (f"[0:v]eq=contrast=1.08:saturation=1.12,vignette=PI/5,noise=alls=6:allf=t,subtitles={ass},"
+          f"drawtext=fontfile={FONT}:text='{esc(handle)}':fontsize=40:fontcolor=white@0.75:borderw=3:bordercolor=black@0.6:x=60:y=230,"
+          f"drawbox=x=0:y=0:w=iw*t/{total:.2f}:h=10:color=yellow@0.9:t=fill[v]")
+    # audio: voice + soft pad (synth, royalty-free) + whoosh at start
+    af = ("[1:a]volume=1.0[vo];"
+          "[2:a]volume=0.5[a1];[3:a]volume=0.4[a2];[4:a]volume=0.3[a3];[a1][a2][a3]amix=inputs=3:normalize=0,lowpass=f=900,volume=0.10,"
+          f"afade=t=in:d=1,afade=t=out:st={total-1.2:.2f}:d=1.2[pad];"
+          "[5:a]afade=t=out:st=0.3:d=0.3,volume=0.5[wh];"
+          "[vo][pad][wh]amix=inputs=3:normalize=0:duration=longest[a]")
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", base, "-i", "voice.mp3"]
+    for fq in (110, 164.81, 220):
+        cmd += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", f"sine=frequency={fq}"]
+    cmd += ["-f", "lavfi", "-t", "0.6", "-i", "anoisesrc=color=pink:amplitude=0.3",
+            "-filter_complex", vf + ";" + af, "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out]
+    run(cmd)
+    # thumbnail: frame at 1.0s with big text
+    thumb = "thumb.jpg"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1.0", "-i", out, "-frames:v", "1",
+         "-vf", f"drawtext=fontfile={FONT}:text='{esc(script['hook'].strip()[:26].rsplit(' ',1)[0].upper() if len(script['hook'].strip())>26 else script['hook'].strip().upper())}':fontsize=64:fontcolor=yellow:borderw=6:bordercolor=black:x=(w-text_w)/2:y=h/2",
+         thumb])
+    return out, thumb
+
