@@ -14,15 +14,20 @@ def service():
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 
-def upload(video, thumb, meta, privacy=None):
+def upload(video, thumb, meta, privacy=None, shorts=True):
     privacy = privacy or os.getenv("PRIVACY", "private")
     yt = service()
     title = meta["title"][:90]
-    if "#shorts" not in title.lower():
+    if shorts and "#shorts" not in title.lower():
         title = (title[:80] + " #shorts").strip()
-    tags = list(dict.fromkeys(meta.get("tags", []) + ["finanzas personales", "ahorro", "dinero", "habitos de dinero", "educacion financiera", "shorts"]))
-    desc = (f"{meta['description_line']}\nSigue el canal para m\u00e1s h\u00e1bitos de dinero simples.\n\n"
-            "#dinero #finanzaspersonales #ahorro #habitosdedinero #shorts")
+    if shorts:
+        tags = list(dict.fromkeys(meta.get("tags", []) + ["finanzas personales", "ahorro", "dinero", "habitos de dinero", "educacion financiera", "shorts"]))
+        desc = (f"{meta['description_line']}\nSigue el canal para m\u00e1s h\u00e1bitos de dinero simples.\n\n"
+                "#dinero #finanzaspersonales #ahorro #habitosdedinero #shorts")
+    else:
+        tags = list(dict.fromkeys(meta.get("tags", []) + ["finanzas personales", "ahorro", "dinero", "habitos de dinero", "educacion financiera"]))
+        desc = (f"{meta['description_line']}\nSigue el canal para m\u00e1s h\u00e1bitos de dinero simples.\n\n"
+                "#dinero #finanzaspersonales #ahorro #habitosdedinero")
     body = {"snippet": {"title": title, "description": desc, "tags": tags, "categoryId": "27",
                         "defaultLanguage": "es", "defaultAudioLanguage": "es"},
             "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
@@ -50,4 +55,5 @@ def upload(video, thumb, meta, privacy=None):
     except Exception as e:
         print("thumbnail skipped:", e)
     return vid
+
 
