@@ -3,7 +3,7 @@
     "idea": 1,
     "style": "stock_footage",
     "hook": "Si ganas poco y no ahorras nada, probablemente cometes este error.",
-    "title": "P\u00e1gate primero, aunque empieces con poco",
+    "title": "Págate primero, aunque empieces con poco",
     "video_id": "xbRx3voY5JA",
     "url": "https://youtube.com/shorts/xbRx3voY5JA",
     "format": "un conteo: 'tres cosas que pasan cuando...' con 3 ideas numeradas",
@@ -14,23 +14,12 @@
   {
     "idea": 2,
     "style": "newspaper_strip",
-    "hook": "Tu dinero pierde valor cada a\u00f1o y casi nadie te lo explica.",
-    "title": "Inflaci\u00f3n: por qu\u00e9 tu dinero compra menos",
+    "hook": "Tu dinero pierde valor cada año y casi nadie te lo explica.",
+    "title": "Inflación: por qué tu dinero compra menos",
     "video_id": "YxP5PvwhQxg",
     "url": "https://youtube.com/shorts/YxP5PvwhQxg",
-    "format": "pregunta y respuesta: haz una pregunta curiosa sobre dinero y resp\u00f3ndela en 3 pasos",
+    "format": "pregunta y respuesta: haz una pregunta curiosa sobre dinero y respóndela en 3 pasos",
     "script_hash": "6f7edc693d336f47",
     "at": "2026-12-01T18:53:58.981107"
-  },
-  {
-    "idea": 3,
-    "style": "soviet_toon",
-    "hook": "El gasto hormiga te cuesta m\u00e1s que un lujo.",
-    "title": "El costo anual de tus gastos peque\u00f1os",
-    "video_id": "k3jy014I4Io",
-    "url": "https://youtube.com/shorts/k3jy014I4Io",
-    "format": "un escenario 't\u00fa': pon al espectador en un momento cotidiano de gasto y explica qu\u00e9 pasa con su dinero, en 3 ideas",
-    "script_hash": "087a5b67027b3c72",
-    "at": "2026-12-01T21:43:28.212902"
   }
 ]

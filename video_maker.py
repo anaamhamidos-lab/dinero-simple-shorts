@@ -59,10 +59,18 @@ def mixkit_clips(queries, need, workdir):
     for url, is_search in pages:
         if len(got) >= need:
             break
-        try:
-            html = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=25).text
-        except Exception as e:
-            print("mixkit page error:", url, e)
+        html = None
+        for attempt in range(3):
+            try:
+                html = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"}, timeout=25).text
+                if "free-stock-video" in html:
+                    break
+                print("mixkit page suspicious (no video links), retrying:", url, flush=True)
+                html = None
+            except Exception as e:
+                print("mixkit page error:", url, e, flush=True)
+            time.sleep(8)
+        if html is None:
             continue
         cands = []
         for m in re.finditer(r'href="/free-stock-video/([a-z0-9-]+)-(\d+)/"', html):
@@ -78,16 +86,22 @@ def mixkit_clips(queries, need, workdir):
             if len(got) >= need:
                 break
             for res in ("720", "360"):
-                try:
-                    r = requests.get(f"https://assets.mixkit.co/videos/{vid}/{vid}-{res}.mp4", timeout=90)
-                    if r.ok and len(r.content) > 500000:
-                        p = os.path.join(workdir, f"mk{len(got)}.mp4")
-                        open(p, "wb").write(r.content)
-                        got.append(p)
-                        print(f"mixkit clip: {title} ({res})", flush=True)
-                        break
-                except Exception as e:
-                    print("mixkit dl error:", vid, res, e)
+                ok = False
+                for attempt in range(2):
+                    try:
+                        r = requests.get(f"https://assets.mixkit.co/videos/{vid}/{vid}-{res}.mp4", timeout=90)
+                        if r.ok and len(r.content) > 500000:
+                            p = os.path.join(workdir, f"mk{len(got)}.mp4")
+                            open(p, "wb").write(r.content)
+                            got.append(p)
+                            print(f"mixkit clip: {title} ({res})", flush=True)
+                            ok = True
+                            break
+                    except Exception as e:
+                        print("mixkit dl error:", vid, res, e, flush=True)
+                        time.sleep(5)
+                if ok:
+                    break
     return got
 
 
@@ -205,7 +219,7 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
     clips = pexels_clips(queries, 5, workdir) or mixkit_clips(queries, 5, workdir)
     images = []
     if not clips:
-        images = ai_images(list(script.get("visual_queries") or ["money", "saving coins"]), 5, workdir, script.get("style")) or fallback_images(5, workdir, script["title"])
+        raise SystemExit("FATAL: no stock clips from Pexels or Mixkit; AI-image fallback is disabled by user directive (real stock footage only)")
     segs = make_segments(clips, images, total, workdir)
     with open(os.path.join(workdir, "list.txt"), "w") as f:
         f.writelines(f"file '{os.path.abspath(s)}'\n" for s in segs)
