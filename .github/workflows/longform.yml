@@ -1,0 +1,54 @@
+name: weekly-longform
+on:
+  schedule:
+    - cron: "0 17 * * 0"   # Sundays 17:00 UTC = 1 long-form video per week
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Build the video but do not upload (true/false)"
+        default: "false"
+permissions:
+  contents: write
+jobs:
+  make-and-upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install ffmpeg and fonts
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - name: Make and upload one long-form video
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          CHANNEL_HANDLE: ${{ vars.CHANNEL_HANDLE || '@DineroSimple-l6h' }}
+          CHANNEL_ID: ${{ vars.CHANNEL_ID }}
+          PRIVACY: ${{ vars.PRIVACY || 'private' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: python longform.py
+      - name: Keep the video (artifact)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: longform
+          path: |
+            final.mp4
+            thumb.jpg
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Save log (longform_uploaded.json)
+        if: always()
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          git add -f longform_uploaded.json
+          [ -f errors.log ] && git add -f errors.log || true
+          git diff --cached --quiet || (git commit -m "log: update longform uploads" && git pull --rebase && git push)
