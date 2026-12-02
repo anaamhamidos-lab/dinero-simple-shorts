@@ -11,13 +11,16 @@ FORMATS = [
 ]
 RULES = """Eres guionista de YouTube Shorts en español neutro latinoamericano (entendible en México, Colombia, Argentina y España). Guiones 100% originales, factuales y aptos para anunciantes.
 Reglas duras:
-- Español neutro, palabras simples, 85 a 115 palabras en total, estilo hablado, sin intro aburrida.
+- Español neutro, palabras simples, 70 a 95 palabras en total, estilo hablado, sin intro aburrida.
 - Estructura: GANCHO (te lo doy, úsalo EXACTO como primera frase), CUERPO (3 ideas con un ejemplo con números fáciles), CIERRE (última frase exacta: "Sigue el canal para más hábitos de dinero simples.").
 - Solo educación financiera general. NO des consejo de inversión, no nombres productos, bancos, criptomonedas, brokers ni apps de apuestas. No prometas rendimientos ni "hazte rico". No cites estudios, cifras de mercado ni leyes de un país si no estás seguro. Los ejemplos numéricos se dicen como ejemplos ("por ejemplo, si ganas 15 mil pesos...").
 - Cada guion debe tener un ángulo, ejemplo y números distintos a los videos anteriores (se te pasan los títulos previos). Nada de plantillas repetidas.
 - Sin política, sin insultos, sin medicina, sin juegos de azar.
 - Si el gancho exagera, mantenlo palabra por palabra y matiza en el cuerpo.
-Devuelve SOLO JSON con: hook, body, cta, title (máx 70 caracteres, en español, sin hashtags), description_line, tags (6 en español), visual_queries (6 frases cortas en inglés para clips stock: dinero, ahorro, ciudad, familia, compras, sin marcas)."""
+- Retención: nada de relleno ni preparación; entra directo al punto desde la primera idea. La última idea antes del cierre debe reconectar con el gancho para que el video se repita bien en bucle.
+- Título: promesa directa o número + beneficio para el espectador (el estilo que nos funciona: "Págate primero, aunque empieces con poco"), nunca etiquetas abstractas de tema.
+- Nunca contenido sobre pornografía, religión, política, Israel, ni sobre minorías religiosas, ideológicas o sexuales.
+Devuelve SOLO JSON con: hook, body, cta, title (máx 70 caracteres, en español, sin hashtags), description_line, tags (6 en español), visual_queries (6 frases cortas en inglés para clips stock: la PRIMERA debe mostrar la imagen central del gancho; dinero, ahorro, ciudad, familia, compras, sin marcas)."""
 
 
 def _gemini(prompt: str) -> str:
