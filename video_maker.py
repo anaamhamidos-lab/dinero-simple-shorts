@@ -43,19 +43,24 @@ def pexels_clips(queries, need, workdir):
 def mixkit_clips(queries, need, workdir):
     """Keyless license-free stock clips from mixkit.co. Scrapes search/category pages for titled candidates."""
     import urllib.parse
-    SLUGS = ["money", "finance", "coins", "saving", "shopping"]
     BAD = ("crypto", "bitcoin", "casino", "forex", "stock-market", "gambling", "trading", "poker")
     got, seen = [], set()
     KW = ("money", "cash", "coin", "dollar", "peso", "bill", "bank", "budget", "saving", "wallet",
           "price", "shopping", "shop", "store", "market", "card", "credit", "debt", "salary", "pay",
           "financ", "account", "calculator", "expense", "income", "jar", "buy", "sell", "supermarket",
           "receipt", "loan", "rich", "poor", "spend", "cost", "euro")
-    pages = []
+    # Topical tag pages built from this video's own queries (Mixkit ignores ?q=; unknown tags return nothing).
+    # NO generic category fallback: unrelated footage is never used (user rule: footage must match the topic).
+    pages, tried = [], set()
     for q in queries:
-        q = (q or "").strip()
-        if q:
-            pages.append(("https://mixkit.co/free-stock-video/?q=" + urllib.parse.quote(q), True))
-    pages += [(f"https://mixkit.co/free-stock-video/{s}/", False) for s in SLUGS]
+        q = (q or "").strip().lower()
+        if not q:
+            continue
+        ws = [w for w in re.split(r"[^a-z]+", q) if w]
+        for sl in ["-".join(ws)] + [w for w in ws if len(w) >= 4]:
+            if sl and sl not in tried:
+                tried.add(sl)
+                pages.append((f"https://mixkit.co/free-stock-video/{sl}/", False))
     for url, is_search in pages:
         if len(got) >= need:
             break
@@ -132,26 +137,6 @@ def ai_images(queries, n, workdir, style=None):
     return out
 
 
-def fallback_images(n, workdir, title):
-    from PIL import Image, ImageDraw
-    paths = []
-    for i in range(n):
-        img = Image.new("RGB", (W, H))
-        d = ImageDraw.Draw(img)
-        c1 = (random.randint(5, 40), random.randint(5, 30), random.randint(30, 90))
-        c2 = (random.randint(0, 20), 0, random.randint(10, 40))
-        for y in range(H):
-            t = y / H
-            d.line([(0, y), (W, y)], fill=tuple(int(c1[k] * (1 - t) + c2[k] * t) for k in range(3)))
-        for _ in range(random.randint(6, 12)):
-            x, y, r = random.randint(0, W), random.randint(0, H), random.randint(80, 360)
-            d.ellipse([x - r, y - r, x + r, y + r], outline=(90, 110, 220), width=3)
-        p = os.path.join(workdir, f"img{i}.png")
-        img.save(p)
-        paths.append(p)
-    return paths
-
-
 def make_segments(clips, images, total, workdir):
     segs = []
     n = 5
@@ -217,6 +202,8 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
     total = voice_len + 0.6
     queries = list(script.get("visual_queries") or ["money", "saving coins", "city street"])
     clips = pexels_clips(queries, 5, workdir) or mixkit_clips(queries, 5, workdir)
+    if len(clips) < 3:
+        raise SystemExit("FATAL: fewer than 3 on-topic clips; refusing unrelated footage (user rule: footage must match topic)")
     images = []
     if not clips:
         raise SystemExit("FATAL: no stock clips from Pexels or Mixkit; AI-image fallback is disabled by user directive (real stock footage only)")
@@ -252,5 +239,6 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
          "-vf", f"drawtext=fontfile={FONT}:text='{esc(script['hook'].strip()[:26].rsplit(' ',1)[0].upper() if len(script['hook'].strip())>26 else script['hook'].strip().upper())}':fontsize=64:fontcolor=yellow:borderw=6:bordercolor=black:x=(w-text_w)/2:y=h/2",
          thumb])
     return out, thumb
+
 
 
