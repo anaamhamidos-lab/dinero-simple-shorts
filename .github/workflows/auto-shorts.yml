@@ -37,6 +37,16 @@ jobs:
           PRIVACY: ${{ vars.PRIVACY || 'private' }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
         run: python main.py
+      - name: Publish reel package (release asset)
+        if: success() && github.event.inputs.dry_run != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VID=$(python3 -c "import json;d=json.load(open('uploaded.json'));print(d[-1]['video_id'] if d else '')")
+          if [ -n "$VID" ] && [ -f final.mp4 ]; then
+            cp final.mp4 "$VID.mp4"
+            gh release create "v-$VID" "$VID.mp4" caption.json --title "$VID" --notes "Auto-published video package (mp4 + caption.json)" || true
+          fi
       - name: Keep the video (artifact)
         if: always()
         uses: actions/upload-artifact@v4
