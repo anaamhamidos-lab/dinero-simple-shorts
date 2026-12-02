@@ -50,6 +50,14 @@ def upload(video, thumb, meta, privacy=None, shorts=True):
             raise
     vid = resp["id"]
     print("upload: done", vid, flush=True)
+    try:
+        import json as _json, datetime as _dt
+        _json.dump({"video_id": vid, "title": title, "description": desc, "tags": tags,
+                    "url": f"https://youtube.com/shorts/{vid}",
+                    "published_at": _dt.datetime.utcnow().isoformat()},
+                   open("caption.json", "w"), indent=2)
+    except Exception as e:
+        print("caption.json skipped:", e)
     try:  # custom thumbnails need a verified channel; Shorts mostly ignore them, so best effort
         yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(thumb)).execute()
     except Exception as e:
