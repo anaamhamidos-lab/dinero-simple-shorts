@@ -8,7 +8,7 @@ FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
 
 def run(cmd):
-    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=150)
 
 
 def pexels_clips(queries, need, workdir):
@@ -145,8 +145,8 @@ def make_segments(clips, images, total, workdir):
         out = os.path.join(workdir, f"seg{i}.mp4")
         if clips:
             c = clips[i % len(clips)]
-            vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},eq=brightness=-0.08:saturation=0.85,fps=30"
-            run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", c, "-t", f"{seg_len:.2f}",
+            vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},eq=brightness=-0.08:saturation=0.85,fps=30,tpad=stop_mode=clone:stop_duration=30"
+            run(["ffmpeg", "-y", "-loglevel", "error", "-i", c, "-t", f"{seg_len:.2f}",
                  "-vf", vf, "-an", "-pix_fmt", "yuv420p", "-c:v", "libx264", "-preset", "veryfast", out])
         else:
             im = images[i % len(images)]
@@ -202,6 +202,12 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
     total = voice_len + 0.6
     queries = list(script.get("visual_queries") or ["money", "saving coins", "city street"])
     clips = pexels_clips(queries, 5, workdir) or mixkit_clips(queries, 5, workdir)
+    def _ok(p):
+        try:
+            return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=nw=1:nk=1',p], text=True, timeout=30).strip()) > 0.5
+        except Exception:
+            return False
+    clips = [c for c in clips if _ok(c)]
     if len(clips) < 3:
         raise SystemExit("FATAL: fewer than 3 on-topic clips; refusing unrelated footage (user rule: footage must match topic)")
     images = []
