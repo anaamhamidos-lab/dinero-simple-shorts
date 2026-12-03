@@ -76,5 +76,16 @@
     "format": "un escenario 't\u00fa': pon al espectador en un momento cotidiano de gasto y explica qu\u00e9 pasa con su dinero, en 3 ideas",
     "script_hash": "7482645c56ccccd1",
     "at": "2026-12-03T11:02:48.272754"
+  },
+  {
+    "idea": 8,
+    "style": "flash_cartoon",
+    "hook": "Si te llega este mensaje del banco, no contestes.",
+    "title": "Tres pasos para detectar mensajes sospechosos",
+    "video_id": "-L-OVa8nl7U",
+    "url": "https://youtube.com/shorts/-L-OVa8nl7U",
+    "format": "pregunta y respuesta: haz una pregunta curiosa sobre dinero y resp\u00f3ndela en 3 pasos",
+    "script_hash": "9cda81acbc204e53",
+    "at": "2026-12-03T20:54:04.747581"
   }
 ]
