@@ -8,6 +8,7 @@ on:
         description: "Build the video but do not upload (true/false)"
         default: "false"
 permissions:
+  models: read
   contents: write
 concurrency:
   group: auto-shorts
@@ -15,7 +16,7 @@ concurrency:
 jobs:
   make-and-upload:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,7 +37,7 @@ jobs:
           CHANNEL_ID: ${{ vars.CHANNEL_ID }}
           PRIVACY: ${{ vars.PRIVACY || 'private' }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
-        run: python main.py
+        run: python -u main.py
       - name: Publish reel package (release asset)
         if: success() && github.event.inputs.dry_run != 'true'
         env:
