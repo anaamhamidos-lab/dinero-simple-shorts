@@ -63,6 +63,8 @@ def _llm(prompt: str) -> str:
         tries.append(lambda: _gemini(prompt))
     if os.getenv("GROQ_API_KEY"):
         tries.append(lambda: _openai_style("https://api.groq.com/openai/v1/chat/completions", os.environ["GROQ_API_KEY"], "llama-3.3-70b-versatile", prompt))
+    if os.getenv("GITHUB_TOKEN"):
+        tries.append(lambda: _openai_style("https://models.github.ai/inference/chat/completions", os.environ["GITHUB_TOKEN"], "openai/gpt-4.1-mini", prompt))
     if os.getenv("OPENAI_API_KEY"):
         tries.append(lambda: _openai_style("https://api.openai.com/v1/chat/completions", os.environ["OPENAI_API_KEY"], "gpt-4o-mini", prompt))
     tries.append(lambda: _openai_style("https://text.pollinations.ai/openai", "none", "openai", prompt))
