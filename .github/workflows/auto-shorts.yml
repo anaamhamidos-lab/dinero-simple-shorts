@@ -45,8 +45,8 @@ jobs:
         run: |
           VID=$(python3 -c "import json;d=json.load(open('uploaded.json'));print(d[-1]['video_id'] if d else '')")
           if [ -n "$VID" ] && [ -f final.mp4 ]; then
-            cp final.mp4 "$VID.mp4"
-            gh release create "v-$VID" "$VID.mp4" caption.json --title "$VID" --notes "Auto-published video package (mp4 + caption.json)" || true
+            cp final.mp4 "pkg-$VID.mp4"
+            gh release create "v-$VID" "pkg-$VID.mp4" --title "$VID" --notes "Auto-published video package (mp4 + caption.json)" || true
           fi
       - name: Keep the video (artifact)
         if: always()
