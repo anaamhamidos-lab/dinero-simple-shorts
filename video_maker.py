@@ -61,6 +61,10 @@ def mixkit_clips(queries, need, workdir):
             if sl and sl not in tried:
                 tried.add(sl)
                 pages.append((f"https://mixkit.co/free-stock-video/{sl}/", False))
+    import random as _r
+    _fin = ['money', 'cash', 'calculator', 'coins', 'credit-card', 'wallet', 'shopping', 'bank', 'supermarket']
+    _r.shuffle(_fin)
+    pages = [('https://mixkit.co/free-stock-video/' + s + '/', True) for s in _fin[:4]] + pages
     for url, is_search in pages:
         if len(got) >= need:
             break
