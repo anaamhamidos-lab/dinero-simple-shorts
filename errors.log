@@ -65,3 +65,23 @@ subprocess.TimeoutExpired: Command '['ffmpeg', '-y', '-loglevel', 'error', '-i',
     raise TimeoutExpired(
 subprocess.TimeoutExpired: Command '['ffmpeg', '-y', '-loglevel', 'error', '-i', 'work/base.mp4', '-i', 'voice.mp3', '-f', 'lavfi', '-t', '43.94', '-i', 'sine=frequency=110', '-f', 'lavfi', '-t', '43.94', '-i', 'sine=frequency=164.81', '-f', 'lavfi', '-t', '43.94', '-i', 'sine=frequency=220', '-f', 'lavfi', '-t', '0.6', '-i', 'anoisesrc=color=pink:amplitude=0.3', '-filter_complex', "[0:v]eq=contrast=1.08:saturation=1.12,vignette=PI/5,subtitles=work/subs.ass,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='@DineroSimple-l6h':fontsize=40:fontcolor=white@0.75:borderw=3:bordercolor=black@0.6:x=60:y=230,drawbox=x=0:y=0:w=iw*t/43.94:h=10:color=yellow@0.9:t=fill[v];[1:a]volume=1.0[vo];[2:a]volume=0.5[a1];[3:a]volume=0.4[a2];[4:a]volume=0.3[a3];[a1][a2][a3]amix=inputs=3:normalize=0,lowpass=f=900,volume=0.10,afade=t=in:d=1,afade=t=out:st=42.74:d=1.2[pad];[5:a]afade=t=out:st=0.3:d=0.3,volume=0.5[wh];[vo][pad][wh]amix=inputs=3:normalize=0:duration=longest[a]", '-map', '[v]', '-map', '[a]', '-t', '43.94', '-c:v', 'libx264', '-preset', 'ultrafast', '-crf', '22', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', 'final.mp4']' timed out after 420 seconds
 
+2026-12-04T20:32:50.013861 11: Traceback (most recent call last):
+  File "/home/runner/work/dinero-simple-shorts/dinero-simple-shorts/main.py", line 35, in main
+    out, thumb = video_maker.make(s, timings, handle=os.getenv("CHANNEL_HANDLE", "@MindLoop"))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/dinero-simple-shorts/dinero-simple-shorts/video_maker.py", line 245, in make
+    run(cmd)
+  File "/home/runner/work/dinero-simple-shorts/dinero-simple-shorts/video_maker.py", line 11, in run
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=420)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['ffmpeg', '-y', '-loglevel', 'error', '-i', 'work/base.mp4', '-i', 'voice.mp3', '-f', 'lavfi', '-t', '38.79', '-i', 'sine=frequency=110', '-f', 'lavfi', '-t', '38.79', '-i', 'sine=frequency=164.81', '-f', 'lavfi', '-t', '38.79', '-i', 'sine=frequency=220', '-f', 'lavfi', '-t', '0.6', '-i', 'anoisesrc=color=pink:amplitude=0.3', '-filter_complex', "[0:v]eq=contrast=1.08:saturation=1.12,vignette=PI/5,subtitles=work/subs.ass,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='@DineroSimple-l6h':fontsize=40:fontcolor=white@0.75:borderw=3:bordercolor=black@0.6:x=60:y=230,drawbox=x=0:y=0:w=iw*t/38.79:h=10:color=yellow@0.9:t=fill[v];[1:a]volume=1.0[vo];[2:a]volume=0.5[a1];[3:a]volume=0.4[a2];[4:a]volume=0.3[a3];[a1][a2][a3]amix=inputs=3:normalize=0,lowpass=f=900,volume=0.10,afade=t=in:d=1,afade=t=out:st=37.59:d=1.2[pad];[5:a]afade=t=out:st=0.3:d=0.3,volume=0.5[wh];[vo][pad][wh]amix=inputs=3:normalize=0:duration=longest[a]", '-map', '[v]', '-map', '[a]', '-t', '38.79', '-c:v', 'libx264', '-preset', 'ultrafast', '-crf', '22', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', 'final.mp4']' timed out after 420 seconds
+
