@@ -147,7 +147,7 @@ def make_segments(clips, images, total, workdir):
             c = clips[i % len(clips)]
             vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},eq=brightness=-0.08:saturation=0.85,fps=30,tpad=stop_mode=clone:stop_duration=30"
             run(["ffmpeg", "-y", "-loglevel", "error", "-i", c, "-t", f"{seg_len:.2f}",
-                 "-vf", vf, "-an", "-pix_fmt", "yuv420p", "-c:v", "libx264", "-preset", "veryfast", out])
+                 "-vf", vf, "-an", "-pix_fmt", "yuv420p", "-c:v", "libx264", "-preset", "ultrafast", out])
         else:
             im = images[i % len(images)]
             frames = int(seg_len * 30)
@@ -157,7 +157,7 @@ def make_segments(clips, images, total, workdir):
                 z = "if(eq(on,1),1.20,max(zoom-0.00045,1.0))"
             vf = (f"crop=iw:ih*0.94:0:0,scale=2160:3840:flags=lanczos,zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps=30,fade=t=in:st=0:d=0.25,format=yuv420p")
             run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", im, "-vf", vf,
-                 "-frames:v", str(frames), "-c:v", "libx264", "-preset", "veryfast", out])
+                 "-frames:v", str(frames), "-c:v", "libx264", "-preset", "ultrafast", out])
         segs.append(out)
     return segs
 
@@ -222,7 +222,7 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
     ass = os.path.join(workdir, "subs.ass")
     write_ass(timings, ass)
     hook = esc(script["hook"].strip()[:60])
-    vf = (f"[0:v]eq=contrast=1.08:saturation=1.12,vignette=PI/5,noise=alls=6:allf=t,subtitles={ass},"
+    vf = (f"[0:v]eq=contrast=1.08:saturation=1.12,vignette=PI/5,subtitles={ass},"
           f"drawtext=fontfile={FONT}:text='{esc(handle)}':fontsize=40:fontcolor=white@0.75:borderw=3:bordercolor=black@0.6:x=60:y=230,"
           f"drawbox=x=0:y=0:w=iw*t/{total:.2f}:h=10:color=yellow@0.9:t=fill[v]")
     # audio: voice + soft pad (synth, royalty-free) + whoosh at start
@@ -236,7 +236,7 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
         cmd += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", f"sine=frequency={fq}"]
     cmd += ["-f", "lavfi", "-t", "0.6", "-i", "anoisesrc=color=pink:amplitude=0.3",
             "-filter_complex", vf + ";" + af, "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p",
+            "-c:v", "libx264", "-preset", "ultrafast", "-crf", "22", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out]
     run(cmd)
     # thumbnail: frame at 1.0s with big text
