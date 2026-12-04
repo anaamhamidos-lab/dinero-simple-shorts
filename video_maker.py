@@ -242,7 +242,15 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
             "-filter_complex", vf + ";" + af, "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
             "-c:v", "libx264", "-preset", "ultrafast", "-crf", "22", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out]
-    run(cmd)
+    try:
+        subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=150)
+    except subprocess.TimeoutExpired:
+        print("final render timed out; retrying lite chain", flush=True)
+        vf2 = f"[0:v]subtitles={ass},drawbox=x=0:y=0:w=iw*t/{total:.2f}:h=10:color=yellow@0.9:t=fill[v]"
+        cmd2 = ["ffmpeg", "-y", "-loglevel", "error", "-i", base, "-i", "voice.mp3", "-filter_complex", vf2 + ";[1:a]volume=1.0[a]",
+                "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "ultrafast", "-crf", "24",
+                "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out]
+        run(cmd2)
     # thumbnail: frame at 1.0s with big text
     thumb = "thumb.jpg"
     run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1.0", "-i", out, "-frames:v", "1",
