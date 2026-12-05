@@ -55,6 +55,11 @@
   "topic": "Ejemplo de gasto recurrente acumulado, sin promesa de rendimientos"
  },
  {
+  "id": 73,
+  "hook": "Los regalos de diciembre se pagan desde enero.",
+  "topic": "Fondo anual de regalos y fiestas: dividir entre 12 meses"
+ },
+ {
   "id": 12,
   "hook": "Tres preguntas antes de cualquier compra impulsiva.",
   "topic": "Regla de las 24 horas y preguntas para frenar compras impulsivas"
@@ -358,11 +363,6 @@
   "id": 72,
   "hook": "El mejor momento para comprar todo es cuando nadie compra.",
   "topic": "Comprar fuera de temporada: ropa, decoración, regalos"
- },
- {
-  "id": 73,
-  "hook": "Los regalos de diciembre se pagan desde enero.",
-  "topic": "Fondo anual de regalos y fiestas: dividir entre 12 meses"
  },
  {
   "id": 74,
