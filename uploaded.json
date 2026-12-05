@@ -142,5 +142,16 @@
     "format": "pregunta y respuesta: haz una pregunta curiosa sobre dinero y resp\u00f3ndela en 3 pasos",
     "script_hash": "f0f3d87db0153ea0",
     "at": "2026-12-05T13:52:52.687110"
+  },
+  {
+    "idea": 13,
+    "style": "thick_line",
+    "hook": "Qu\u00e9 es el inter\u00e9s compuesto, sin matem\u00e1ticas dif\u00edciles.",
+    "title": "Entiende c\u00f3mo el inter\u00e9s compuesto puede hacer crecer un saldo",
+    "video_id": "obepPjNukAI",
+    "url": "https://youtube.com/shorts/obepPjNukAI",
+    "format": "un conteo: 'tres cosas que pasan cuando...' con 3 ideas numeradas",
+    "script_hash": "827975d68b098526",
+    "at": "2026-12-05T14:07:03.936106"
   }
 ]
