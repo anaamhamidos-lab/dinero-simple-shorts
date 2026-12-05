@@ -31,6 +31,9 @@ def main():
         if s["title"].lower() in (t.lower() for t in titles) or any(x.get("script_hash") == h(s["text"]) for x in log):
             raise RuntimeError("duplicate script/title")
         s["style"] = style
+        if all(k in s for k in ("hook", "body", "cta")) and any(k in (s["title"] + " " + idea.get("hook", "")).lower() for k in ("navidad", "regalo", "presupuesto")):
+            s["cta"] = s["cta"].rstrip() + " Si quieres una plantilla, hay un enlace en el perfil del canal."
+            s["text"] = " ".join([s["hook"], s["body"], s["cta"]])
         timings = voice.make(s["text"], len(log))
         out, thumb = video_maker.make(s, timings, handle=os.getenv("CHANNEL_HANDLE", "@MindLoop"))
         if dry:
