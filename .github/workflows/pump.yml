@@ -1,0 +1,49 @@
+name: pump
+# Owns the upload timing for this channel. GitHub drops and delays its own scheduled runs,
+# so this workflow wakes hourly, counts the videos that actually published today, and
+# dispatches auto-shorts when a slot is due and today is behind. At most one dispatch per
+# wake, never while another run is queued or running, and never sooner than an hour after
+# the last attempt.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: pump
+  cancel-in-progress: false
+jobs:
+  ensure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dispatch auto-shorts if today is behind its slots
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TARGET: "4"
+          SLOTS: "5 12 18 21"
+        run: |
+          set -u
+          if [ ! -f uploaded.json ]; then echo "no uploaded.json yet"; exit 0; fi
+          have=$(python3 -c "import json,datetime;log=json.load(open('uploaded.json'));today=datetime.datetime.utcnow().strftime('%Y-%m-%d');print(sum(1 for e in log if str(e.get('at',''))[:10]==today))")
+          now_h=$(date -u +%H)
+          passed=0
+          for s in $SLOTS; do
+            if [ "$now_h" -ge "$s" ]; then passed=$((passed + 1)); fi
+          done
+          echo "published today: $have | daily target: $TARGET | slots due by now: $passed"
+          if [ "$have" -ge "$TARGET" ]; then echo "daily target already met"; exit 0; fi
+          if [ "$have" -ge "$passed" ]; then echo "on pace, nothing to fill"; exit 0; fi
+          active=$(gh run list --workflow=auto-shorts.yml --limit 10 --json status --jq '[.[] | select(.status == "in_progress" or .status == "queued")] | length')
+          if [ "$active" -gt 0 ]; then echo "auto-shorts already running or queued"; exit 0; fi
+          last=$(gh run list --workflow=auto-shorts.yml --limit 1 --json createdAt --jq '.[0].createdAt // empty')
+          if [ -n "$last" ]; then
+            mins=$(( ( $(date -u +%s) - $(date -u -d "$last" +%s) ) / 60 ))
+            echo "last auto-shorts run started ${mins} min ago"
+            if [ "$mins" -lt 60 ]; then echo "too soon after the last attempt"; exit 0; fi
+          fi
+          gh workflow run auto-shorts.yml
+          echo "dispatched auto-shorts"
