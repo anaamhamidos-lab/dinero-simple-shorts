@@ -85,3 +85,11 @@ subprocess.TimeoutExpired: Command '['ffmpeg', '-y', '-loglevel', 'error', '-i',
     raise TimeoutExpired(
 subprocess.TimeoutExpired: Command '['ffmpeg', '-y', '-loglevel', 'error', '-i', 'work/base.mp4', '-i', 'voice.mp3', '-f', 'lavfi', '-t', '38.79', '-i', 'sine=frequency=110', '-f', 'lavfi', '-t', '38.79', '-i', 'sine=frequency=164.81', '-f', 'lavfi', '-t', '38.79', '-i', 'sine=frequency=220', '-f', 'lavfi', '-t', '0.6', '-i', 'anoisesrc=color=pink:amplitude=0.3', '-filter_complex', "[0:v]eq=contrast=1.08:saturation=1.12,vignette=PI/5,subtitles=work/subs.ass,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='@DineroSimple-l6h':fontsize=40:fontcolor=white@0.75:borderw=3:bordercolor=black@0.6:x=60:y=230,drawbox=x=0:y=0:w=iw*t/38.79:h=10:color=yellow@0.9:t=fill[v];[1:a]volume=1.0[vo];[2:a]volume=0.5[a1];[3:a]volume=0.4[a2];[4:a]volume=0.3[a3];[a1][a2][a3]amix=inputs=3:normalize=0,lowpass=f=900,volume=0.10,afade=t=in:d=1,afade=t=out:st=37.59:d=1.2[pad];[5:a]afade=t=out:st=0.3:d=0.3,volume=0.5[wh];[vo][pad][wh]amix=inputs=3:normalize=0:duration=longest[a]", '-map', '[v]', '-map', '[a]', '-t', '38.79', '-c:v', 'libx264', '-preset', 'ultrafast', '-crf', '22', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', 'final.mp4']' timed out after 420 seconds
 
+2026-12-10T09:13:41.410065 23: Traceback (most recent call last):
+  File "/home/runner/work/dinero-simple-shorts/dinero-simple-shorts/main.py", line 29, in main
+    s = dict(SAMPLE, text=" ".join([SAMPLE["hook"], SAMPLE["body"], SAMPLE["cta"]])) if sample else script_generator.generate(idea, titles)
+                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/dinero-simple-shorts/dinero-simple-shorts/script_generator.py", line 106, in generate
+    raise RuntimeError("Could not produce a valid script")
+RuntimeError: Could not produce a valid script
+
