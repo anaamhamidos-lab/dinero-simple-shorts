@@ -245,9 +245,12 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
     LOOP_TAIL = 0.35
     body = max(total - LOOP_TAIL, 1.0)
     segs = make_segments(clips, images, body, workdir)
+    # the loop tail is a freeze of the opening frame, so the last frame IS the first frame
+    still = os.path.join(workdir, "loopframe.png")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", segs[0], "-frames:v", "1", still])
     tail = os.path.join(workdir, "loop.mp4")
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", segs[0], "-t", f"{LOOP_TAIL:.2f}",
-         "-an", "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", tail])
+    run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", still, "-t", f"{LOOP_TAIL:.2f}", "-r", "30",
+         "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", tail])
     with open(os.path.join(workdir, "list.txt"), "w") as f:
         f.writelines(f"file '{os.path.abspath(s)}'\n" for s in segs + [tail])
     base = os.path.join(workdir, "base.mp4")
