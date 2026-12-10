@@ -274,5 +274,18 @@
     "format": "una mini-historia: una an\u00e9cdota corta y cotidiana sobre dinero, luego 2 ideas que conectan con ella",
     "script_hash": "65763f1f040b8fcc",
     "at": "2026-12-10T21:55:08.029148"
+  },
+  {
+    "idea": 25,
+    "style": "city_pop_anime",
+    "hook": "El primer gasto del mes deber\u00eda ser para tu futuro.",
+    "title": "Separa tu ahorro al cobrar y gasta tranquilo",
+    "video_id": "1UA_lOPlcLQ",
+    "url": "https://youtube.com/shorts/1UA_lOPlcLQ",
+    "format": "un mito derribado: abre nombrando una creencia popular sobre el dinero, luego corr\u00edgela con 3 ideas",
+    "script_hash": "a79308b080439ce8",
+    "at": "2026-12-10T22:32:36.228029",
+    "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-1UA_lOPlcLQ/1UA_lOPlcLQ.mp4",
+    "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-1UA_lOPlcLQ/caption.json"
   }
 ]
