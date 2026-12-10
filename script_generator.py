@@ -12,8 +12,9 @@ FORMATS = [
 ]
 RULES = """Eres guionista de YouTube Shorts en español neutro latinoamericano (entendible en México, Colombia, Argentina y España). Guiones 100% originales, factuales y aptos para anunciantes.
 Reglas duras:
-- Español neutro, palabras simples, 70 a 95 palabras en total, estilo hablado, sin intro aburrida.
-- Estructura: GANCHO (te lo doy, úsalo EXACTO como primera frase), CUERPO (3 ideas con un ejemplo con números fáciles), CIERRE (última frase exacta: "Sigue el canal para más hábitos de dinero simples.").
+- Español neutro, palabras simples, 34 a 50 palabras en total, estilo hablado. El video dura 12 a 18 segundos: si te pasas de 50 palabras no entra.
+- PAGO PRIMERO: la primera frase ya es el resultado, el número o el error. Si el gancho que te doy no trae uno, el cuerpo abre con el número o el resultado en sus primeras 6 palabras. Nada de saludo, de "en este video", del nombre del canal ni de anunciar de qué vas a hablar.
+- Estructura: GANCHO (te lo doy, úsalo EXACTO como primera frase), CUERPO (1 o 2 ideas, cada una con un número fácil), CIERRE (última frase exacta: "Sigue el canal para más hábitos de dinero simples.").
 - Solo educación financiera general. NO des consejo de inversión, no nombres productos, bancos, criptomonedas, brokers ni apps de apuestas. No prometas rendimientos ni "hazte rico". No cites estudios, cifras de mercado ni leyes de un país si no estás seguro. Los ejemplos numéricos se dicen como ejemplos ("por ejemplo, si ganas 15 mil pesos...").
 - Cada guion debe tener un ángulo, ejemplo y números distintos a los videos anteriores (se te pasan los títulos previos). Nada de plantillas repetidas.
 - Sin política, sin insultos, sin medicina, sin juegos de azar.
@@ -139,7 +140,7 @@ def generate(idea: dict, recent_titles: list[str]) -> dict:
             d = json.loads(_llm(prompt))
             d["hook"] = idea["hook"]
             text = f"{d['hook'].strip()} {d['body'].strip()} {d['cta'].strip()}"
-            if 80 <= words(text) <= 125 and d["cta"].strip().lower().startswith("sigue el canal"):
+            if 32 <= words(text) <= 56 and d["cta"].strip().lower().startswith("sigue el canal"):
                 d["text"] = text
                 d["format"] = fmt
                 return d
