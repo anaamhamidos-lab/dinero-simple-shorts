@@ -1,0 +1,56 @@
+name: hide
+# Unlist a published video. Never deletes: the video and its stats stay on the channel,
+# it just stops being public. Used to retire a duplicate upload.
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: "YouTube video id to unlist"
+        required: true
+      privacy:
+        description: "privacyStatus to set (unlisted or private)"
+        default: "unlisted"
+permissions:
+  contents: read
+jobs:
+  hide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Set visibility
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          VIDEO_ID: ${{ inputs.video_id }}
+          PRIVACY: ${{ inputs.privacy }}
+        run: |
+          python - <<'PY'
+          import os
+          from uploader import service
+
+          vid = os.environ["VIDEO_ID"].strip()
+          want = (os.environ.get("PRIVACY") or "unlisted").strip()
+          if want not in ("unlisted", "private"):
+              raise SystemExit(f"FATAL: refusing privacy {want}")
+
+          svc = service()
+          before = svc.videos().list(part="status,snippet", id=vid).execute()
+          if not before.get("items"):
+              raise SystemExit(f"FATAL: video {vid} is not on this channel")
+          item = before["items"][0]
+          print("before:", vid, item["status"]["privacyStatus"], "|", item["snippet"]["title"], flush=True)
+
+          svc.videos().update(part="status", body={"id": vid, "status": {"privacyStatus": want}}).execute()
+          after = svc.videos().list(part="status", id=vid).execute()["items"][0]["status"]["privacyStatus"]
+          print("after:", vid, after, flush=True)
+          if after != want:
+              raise SystemExit(f"FATAL: privacy is {after}, expected {want}")
+          print("done: video kept, now", after, flush=True)
+          PY
