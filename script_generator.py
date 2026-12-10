@@ -42,6 +42,36 @@ def _gemini(prompt: str) -> str:
     raise RuntimeError(f"gemini unavailable: {last}")
 
 
+def _openai_payload(raw: str) -> str:
+    """Assistant text from a plain JSON body, or from a streamed SSE / NDJSON body."""
+    try:
+        d = json.loads(raw)
+        return (d["choices"][0]["message"].get("content") or "").strip()
+    except Exception:
+        pass
+    parts, last = [], None
+    for line in raw.splitlines():
+        line = line.strip()
+        if line.startswith("data:"):
+            line = line[5:].strip()
+        if not line or line == "[DONE]":
+            continue
+        try:
+            d = json.loads(line)
+        except Exception:
+            continue
+        ch = (d.get("choices") or [{}])[0]
+        msg = ch.get("message") or {}
+        if isinstance(msg, dict) and msg.get("content"):
+            last = msg["content"]
+        delta = ch.get("delta") or {}
+        if isinstance(delta, dict) and delta.get("content"):
+            parts.append(delta["content"])
+    if last:
+        return last.strip()
+    return "".join(parts).strip()
+
+
 def _openai_style(u, k, m, prompt):
     msgs = [{"role": "system", "content": RULES}, {"role": "user", "content": prompt}]
     body = {"model": m, "temperature": 0.9, "messages": msgs}
@@ -52,7 +82,10 @@ def _openai_style(u, k, m, prompt):
     r = requests.post(u, headers={"Authorization": f"Bearer {k}"}, timeout=90, json=body)
     print("LLM", u.split("/")[2], r.status_code, flush=True)
     r.raise_for_status()
-    return (r.json()["choices"][0]["message"].get("content") or "").strip()
+    txt = _openai_payload(r.text)
+    if not txt:
+        raise RuntimeError("empty completion")
+    return txt
 
 
 def _llm(prompt: str) -> str:
