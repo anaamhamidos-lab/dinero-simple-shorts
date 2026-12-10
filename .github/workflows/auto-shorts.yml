@@ -1,7 +1,8 @@
 name: auto-shorts
 on:
-  schedule:
-    - cron: "7 5,12,18,21 * * *"   # 05:07, 12:07, 18:07 and 21:07 UTC = 4 Shorts per day (off the top of the hour, GitHub delays :00 crons)
+  # Timing is owned by pump.yml, which dispatches this workflow when a slot is due and
+  # today is behind. GitHub drops and delays its own scheduled runs, so the schedule
+  # block is intentionally gone: only one thing may decide when a video is published.
   workflow_dispatch:
     inputs:
       dry_run:
@@ -16,7 +17,7 @@ concurrency:
 jobs:
   make-and-upload:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
