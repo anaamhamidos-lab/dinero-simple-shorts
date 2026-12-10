@@ -152,11 +152,14 @@ def ai_images(queries, n, workdir, style=None):
 def make_segments(clips, images, total, workdir):
     segs = []
     n = 5
-    seg_len = total / n + 0.15
+    seg_len = total / n + 0.12
+    # the last shot reuses the opening clip, so the final frame flows back into frame 1
+    # and a rewatch loops cleanly
+    order = [0, 1, 2, 3, 0] if len(clips) >= 4 else [i % len(clips) for i in range(n - 1)] + [0]
     for i in range(n):
         out = os.path.join(workdir, f"seg{i}.mp4")
         if clips:
-            c = clips[i % len(clips)]
+            c = clips[order[i] % len(clips)]
             vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},eq=brightness=-0.08:saturation=0.85,fps=30,tpad=stop_mode=clone:stop_duration=30"
             run(["ffmpeg", "-y", "-loglevel", "error", "-i", c, "-t", f"{seg_len:.2f}",
                  "-vf", vf, "-an", "-pix_fmt", "yuv420p", "-c:v", "libx264", "-preset", "ultrafast", out])
@@ -189,7 +192,7 @@ def write_ass(timings, path):
     chunks, cur = [], []
     for w in timings:
         cur.append(w)
-        if len(cur) >= 4 or re.search(r"[.,?!:;]$", w["w"]):
+        if len(cur) >= 3 or re.search(r"[.,?!:;]$", w["w"]):
             if len(cur) >= 2 or re.search(r"[.?!]$", w["w"]):
                 chunks.append(cur); cur = []
     if cur:
@@ -211,7 +214,19 @@ def esc(s):
 def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@DineroSimple-l6h"):
     os.makedirs(workdir, exist_ok=True)
     voice_len = duration("voice.mp3")
-    total = voice_len + 0.6
+    # HARD 12-18 s band. 5.8 s average view time on 18-24 s videos is the retention
+    # defect, so the whole video must land inside 12-18 s. A script that runs long is
+    # tightened with atempo (speech is never cut); a short one holds its last frame.
+    TOTAL_MIN, TOTAL_MAX, TAIL = 12.0, 18.0, 0.35
+    if voice_len > TOTAL_MAX - TAIL:
+        tempo = min(1.35, voice_len / (TOTAL_MAX - TAIL))   # tighten the read, never cut speech
+    elif voice_len < TOTAL_MIN - TAIL:
+        tempo = max(0.90, voice_len / (TOTAL_MIN - TAIL))   # a very short read gets a touch slower
+    else:
+        tempo = 1.0
+    speech = voice_len / tempo
+    total = min(TOTAL_MAX, max(TOTAL_MIN, speech + TAIL))
+    print(f"duration: voice {voice_len:.2f}s tempo {tempo:.3f} speech {speech:.2f}s total {total:.2f}s", flush=True)
     queries = list(script.get("visual_queries") or ["money", "saving coins", "city street"])
     clips = pexels_clips(queries, 5, workdir) or mixkit_clips(queries, 5, workdir)
     def _ok(p):
@@ -232,13 +247,13 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(workdir, "list.txt"),
          "-t", f"{total:.2f}", "-c", "copy", base])
     ass = os.path.join(workdir, "subs.ass")
-    write_ass(timings, ass)
+    write_ass([{"w": w["w"], "s": w["s"] / tempo, "e": w["e"] / tempo} for w in timings], ass)
     hook = esc(script["hook"].strip()[:60])
     vf = (f"[0:v]eq=contrast=1.08:saturation=1.12,vignette=PI/5,subtitles={ass},"
           f"drawtext=fontfile={FONT}:text='{esc(handle)}':fontsize=40:fontcolor=white@0.75:borderw=3:bordercolor=black@0.6:x=60:y=230,"
           f"drawbox=x=0:y=0:w=iw*t/{total:.2f}:h=10:color=yellow@0.9:t=fill[v]")
     # audio: voice + soft pad (synth, royalty-free) + whoosh at start
-    af = ("[1:a]volume=1.0[vo];"
+    af = (f"[1:a]atempo={tempo:.4f},volume=1.0[vo];"
           "[2:a]volume=0.5[a1];[3:a]volume=0.4[a2];[4:a]volume=0.3[a3];[a1][a2][a3]amix=inputs=3:normalize=0,lowpass=f=900,volume=0.10,"
           f"afade=t=in:d=1,afade=t=out:st={total-1.2:.2f}:d=1.2[pad];"
           "[5:a]afade=t=out:st=0.3:d=0.3,volume=0.5[wh];"
@@ -255,10 +270,23 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
     except subprocess.TimeoutExpired:
         print("final render timed out; retrying lite chain", flush=True)
         vf2 = f"[0:v]subtitles={ass},drawbox=x=0:y=0:w=iw*t/{total:.2f}:h=10:color=yellow@0.9:t=fill[v]"
-        cmd2 = ["ffmpeg", "-y", "-loglevel", "error", "-i", base, "-i", "voice.mp3", "-filter_complex", vf2 + ";[1:a]volume=1.0[a]",
+        cmd2 = ["ffmpeg", "-y", "-loglevel", "error", "-i", base, "-i", "voice.mp3", "-filter_complex", vf2 + f";[1:a]atempo={tempo:.4f},volume=1.0[a]",
                 "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "ultrafast", "-crf", "24",
                 "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out]
         run(cmd2)
+    try:
+        got = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
+                                             '-of', 'default=nw=1:nk=1', out], text=True, timeout=30).strip())
+        wh = subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
+                                      'stream=width,height', '-of', 'csv=p=0', out], text=True, timeout=30).strip()
+        print(f"output size {wh} (must be {W}x{H})", flush=True)
+        if wh.replace(' ', '') not in (f"{W},{H}", f"{W}x{H}"):
+            raise SystemExit(f"FATAL: output {wh} is not vertical {W}x{H}; refusing to publish")
+        print(f"final duration {got:.2f}s (target 12-18s)", flush=True)
+        if not (11.5 <= got <= 18.5):
+            print(f"WARNING: final duration {got:.2f}s is outside the 12-18s band", flush=True)
+    except Exception as e:
+        print("duration probe failed:", e, flush=True)
     # thumbnail: frame at 1.0s with big text
     thumb = "thumb.jpg"
     run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1.0", "-i", out, "-frames:v", "1",
