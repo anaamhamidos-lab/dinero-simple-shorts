@@ -1,7 +1,7 @@
 name: auto-shorts
 on:
   schedule:
-    - cron: "0 5,12,18,21 * * *"   # 05:00, 12:00, 18:00 and 21:00 UTC = 4 Shorts per day
+    - cron: "7 5,12,18,21 * * *"   # 05:07, 12:07, 18:07 and 21:07 UTC = 4 Shorts per day (off the top of the hour, GitHub delays :00 crons)
   workflow_dispatch:
     inputs:
       dry_run:
