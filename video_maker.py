@@ -152,7 +152,7 @@ def ai_images(queries, n, workdir, style=None):
 def make_segments(clips, images, total, workdir):
     segs = []
     n = 5
-    seg_len = total / n + 0.12
+    seg_len = total / n  # exact, so the loop tail that follows is never trimmed away
     # the last shot reuses the opening clip, so the final frame flows back into frame 1
     # and a rewatch loops cleanly
     order = [0, 1, 2, 3, 0] if len(clips) >= 4 else [i % len(clips) for i in range(n - 1)] + [0]
