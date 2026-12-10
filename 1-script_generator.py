@@ -1,0 +1,141 @@
+"""Writes one original script with an LLM (Groq free tier, or OpenAI)."""
+import json, os, random, re, requests
+
+FORMATS = [
+    "un mito derribado: abre nombrando una creencia popular sobre el dinero, luego corrígela con 3 ideas",
+    "un escenario 'tú': pon al espectador en un momento cotidiano de gasto y explica qué pasa con su dinero, en 3 ideas",
+    "una mini-historia: una anécdota corta y cotidiana sobre dinero, luego 2 ideas que conectan con ella",
+    "un conteo: 'tres cosas que pasan cuando...' con 3 ideas numeradas",
+    "pregunta y respuesta: haz una pregunta curiosa sobre dinero y respóndela en 3 pasos",
+    "un mini-reto: una acción pequeña que el espectador puede hacer hoy, con 3 ideas de por qué funciona",
+]
+RULES = """Eres guionista de YouTube Shorts en español neutro latinoamericano (entendible en México, Colombia, Argentina y España). Guiones 100% originales, factuales y aptos para anunciantes.
+Reglas duras:
+- Español neutro, palabras simples, 70 a 95 palabras en total, estilo hablado, sin intro aburrida.
+- Estructura: GANCHO (te lo doy, úsalo EXACTO como primera frase), CUERPO (3 ideas con un ejemplo con números fáciles), CIERRE (última frase exacta: "Sigue el canal para más hábitos de dinero simples.").
+- Solo educación financiera general. NO des consejo de inversión, no nombres productos, bancos, criptomonedas, brokers ni apps de apuestas. No prometas rendimientos ni "hazte rico". No cites estudios, cifras de mercado ni leyes de un país si no estás seguro. Los ejemplos numéricos se dicen como ejemplos ("por ejemplo, si ganas 15 mil pesos...").
+- Cada guion debe tener un ángulo, ejemplo y números distintos a los videos anteriores (se te pasan los títulos previos). Nada de plantillas repetidas.
+- Sin política, sin insultos, sin medicina, sin juegos de azar.
+- Si el gancho exagera, mantenlo palabra por palabra y matiza en el cuerpo.
+- Retención: nada de relleno ni preparación; entra directo al punto desde la primera idea. La última idea antes del cierre debe reconectar con el gancho para que el video se repita bien en bucle.
+- Título: promesa directa o número + beneficio para el espectador (el estilo que nos funciona: "Págate primero, aunque empieces con poco"), nunca etiquetas abstractas de tema.
+- Nunca contenido sobre pornografía, religión, política, Israel, ni sobre minorías religiosas, ideológicas o sexuales.
+Devuelve SOLO JSON con: hook, body, cta, title (máx 70 caracteres, en español, sin hashtags), description_line, tags (6 en español), visual_queries (6 frases cortas en inglés para clips stock: la PRIMERA debe mostrar la imagen central del gancho; dinero, ahorro, ciudad, familia, compras, sin marcas)."""
+
+
+def _gemini(prompt: str) -> str:
+    key = os.environ["GEMINI_API_KEY"]
+    last = None
+    for m in ("gemini-3.8-flash", "gemini-flash-latest"):
+        try:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                              headers={"x-goog-api-key": key}, timeout=60,
+                              json={"systemInstruction": {"parts": [{"text": RULES}]},
+                                    "contents": [{"parts": [{"text": prompt}]}],
+                                    "generationConfig": {"responseMimeType": "application/json", "temperature": 0.9}})
+            print("LLM gemini", m, r.status_code, flush=True)
+            r.raise_for_status()
+            return r.json()["candidates"][0]["content"]["parts"][0]["text"]
+        except Exception as e:
+            last = e
+            print("gemini failed:", m, str(e)[:150], flush=True)
+    raise RuntimeError(f"gemini unavailable: {last}")
+
+
+def _openai_payload(raw: str) -> str:
+    """Assistant text from a plain JSON body, or from a streamed SSE / NDJSON body."""
+    try:
+        d = json.loads(raw)
+        return (d["choices"][0]["message"].get("content") or "").strip()
+    except Exception:
+        pass
+    parts, last = [], None
+    for line in raw.splitlines():
+        line = line.strip()
+        if line.startswith("data:"):
+            line = line[5:].strip()
+        if not line or line == "[DONE]":
+            continue
+        try:
+            d = json.loads(line)
+        except Exception:
+            continue
+        ch = (d.get("choices") or [{}])[0]
+        msg = ch.get("message") or {}
+        if isinstance(msg, dict) and msg.get("content"):
+            last = msg["content"]
+        delta = ch.get("delta") or {}
+        if isinstance(delta, dict) and delta.get("content"):
+            parts.append(delta["content"])
+    if last:
+        return last.strip()
+    return "".join(parts).strip()
+
+
+def _openai_style(u, k, m, prompt):
+    msgs = [{"role": "system", "content": RULES}, {"role": "user", "content": prompt}]
+    body = {"model": m, "temperature": 0.9, "messages": msgs}
+    if "pollinations" not in u:
+        body["response_format"] = {"type": "json_object"}
+    else:
+        body["seed"] = random.randint(1, 10**9)
+    r = requests.post(u, headers={"Authorization": f"Bearer {k}"}, timeout=90, json=body)
+    print("LLM", u.split("/")[2], r.status_code, flush=True)
+    r.raise_for_status()
+    txt = _openai_payload(r.text)
+    if not txt:
+        raise RuntimeError("empty completion")
+    return txt
+
+
+def _llm(prompt: str) -> str:
+    """Try every available backend until one returns parseable JSON."""
+    prompt = prompt + f"\n(variation id {random.randint(1, 10**6)})"
+    tries = []
+    if os.getenv("GEMINI_API_KEY"):
+        tries.append(lambda: _gemini(prompt))
+    if os.getenv("GROQ_API_KEY"):
+        tries.append(lambda: _openai_style("https://api.groq.com/openai/v1/chat/completions", os.environ["GROQ_API_KEY"], "llama-3.3-70b-versatile", prompt))
+    if os.getenv("GITHUB_TOKEN"):
+        tries.append(lambda: _openai_style("https://models.github.ai/inference/chat/completions", os.environ["GITHUB_TOKEN"], "openai/gpt-4.1-mini", prompt))
+    if os.getenv("OPENAI_API_KEY"):
+        tries.append(lambda: _openai_style("https://api.openai.com/v1/chat/completions", os.environ["OPENAI_API_KEY"], "gpt-4o-mini", prompt))
+    tries.append(lambda: _openai_style("https://text.pollinations.ai/openai", "none", "openai", prompt))
+    tries.append(lambda: _openai_style("https://text.pollinations.ai/openai", "none", "openai", prompt))
+    last = None
+    for f in tries:
+        try:
+            txt = f()
+            i, j = txt.find("{"), txt.rfind("}")
+            if i >= 0 and j > i:
+                cand = txt[i:j + 1]
+                json.loads(cand)  # must parse
+                return cand
+        except Exception as e:
+            last = e
+            print("LLM backend failed:", str(e)[:150], flush=True)
+    raise RuntimeError(f"LLM unavailable: {last}")
+
+
+def words(s): return len(re.findall(r"\b[\w']+\b", s))
+
+
+def generate(idea: dict, recent_titles: list[str]) -> dict:
+    fmt = random.choice(FORMATS)
+    prompt = (f"Topic: {idea['topic']}\nExact hook (first sentence): {idea['hook']}\nFormat for the body: {fmt}\n"
+              f"Accuracy note: {idea.get('caution', 'none')}\n"
+              f"Do not reuse the wording of these recent titles: {recent_titles[-15:]}")
+    for _ in range(4):
+        try:
+            d = json.loads(_llm(prompt))
+            d["hook"] = idea["hook"]
+            text = f"{d['hook'].strip()} {d['body'].strip()} {d['cta'].strip()}"
+            if 80 <= words(text) <= 125 and d["cta"].strip().lower().startswith("sigue el canal"):
+                d["text"] = text
+                d["format"] = fmt
+                return d
+        except Exception as e:  # retry on bad JSON / API hiccup
+            print("script retry:", e)
+    raise RuntimeError("Could not produce a valid script")
+
+
