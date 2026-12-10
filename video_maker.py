@@ -8,7 +8,15 @@ FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
 
 def run(cmd):
-    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=420)
+    try:
+        subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=420)
+        return
+    except subprocess.TimeoutExpired:
+        print("::warning::ffmpeg hit the 420s limit, retrying once with a faster preset and a 600s limit", flush=True)
+    cmd2 = list(cmd)
+    if "-preset" in cmd2 and "libx264" in cmd2:
+        cmd2[cmd2.index("-preset") + 1] = "ultrafast"
+    subprocess.run(cmd2, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=600)
 
 
 def pexels_clips(queries, need, workdir):
