@@ -240,9 +240,16 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
     images = []
     if not clips:
         raise SystemExit("FATAL: no stock clips from Pexels or Mixkit; AI-image fallback is disabled by user directive (real stock footage only)")
-    segs = make_segments(clips, images, total, workdir)
+    # loop: the last LOOP_TAIL seconds are the opening frames again, so the closing
+    # image hands back to the first image and the video restarts without a seam
+    LOOP_TAIL = 0.35
+    body = max(total - LOOP_TAIL, 1.0)
+    segs = make_segments(clips, images, body, workdir)
+    tail = os.path.join(workdir, "loop.mp4")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", segs[0], "-t", f"{LOOP_TAIL:.2f}",
+         "-an", "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", tail])
     with open(os.path.join(workdir, "list.txt"), "w") as f:
-        f.writelines(f"file '{os.path.abspath(s)}'\n" for s in segs)
+        f.writelines(f"file '{os.path.abspath(s)}'\n" for s in segs + [tail])
     base = os.path.join(workdir, "base.mp4")
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(workdir, "list.txt"),
          "-t", f"{total:.2f}", "-c", "copy", base])
@@ -255,7 +262,7 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
     # audio: voice + soft pad (synth, royalty-free) + whoosh at start
     af = (f"[1:a]atempo={tempo:.4f},volume=1.0[vo];"
           "[2:a]volume=0.5[a1];[3:a]volume=0.4[a2];[4:a]volume=0.3[a3];[a1][a2][a3]amix=inputs=3:normalize=0,lowpass=f=900,volume=0.10,"
-          f"afade=t=in:d=1,afade=t=out:st={total-1.2:.2f}:d=1.2[pad];"
+          f"afade=t=in:d=1,afade=t=out:st={max(total-LOOP_TAIL-0.8,0):.2f}:d=0.8[pad];"
           "[5:a]afade=t=out:st=0.3:d=0.3,volume=0.5[wh];"
           "[vo][pad][wh]amix=inputs=3:normalize=0:duration=longest[a]")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", base, "-i", "voice.mp3"]
@@ -287,6 +294,24 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
             print(f"WARNING: final duration {got:.2f}s is outside the 12-18s band", flush=True)
     except Exception as e:
         print("duration probe failed:", e, flush=True)
+    try:
+        def _frame(t, path):
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.3f}", "-i", out, "-frames:v", "1",
+                            "-vf", "scale=32:32,format=gray", "-f", "rawvideo", path], check=True, timeout=60)
+            return open(path, "rb").read()
+        f0 = _frame(0.0, "chk0.raw")
+        f1 = _frame(max(total - 0.04, 0.0), "chk1.raw")
+        if f0 and len(f0) == len(f1):
+            mad = sum(abs(a - b) for a, b in zip(f0, f1)) / len(f0)
+            print(f"loop check: first vs last frame mean abs diff {mad:.1f}/255", flush=True)
+            if mad > 25:
+                raise SystemExit(f"FATAL: last frame does not match the opening frame (diff {mad:.1f}); refusing to publish")
+        else:
+            print("loop check skipped: frame extraction returned nothing", flush=True)
+    except SystemExit:
+        raise
+    except Exception as e:
+        print("loop check error:", e, flush=True)
     # thumbnail: frame at 1.0s with big text
     thumb = "thumb.jpg"
     run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1.0", "-i", out, "-frames:v", "1",
