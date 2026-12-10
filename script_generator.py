@@ -1,5 +1,6 @@
 """Writes one original script with an LLM (Groq free tier, or OpenAI)."""
 import json, os, random, re, requests
+import time
 
 FORMATS = [
     "un mito derribado: abre nombrando una creencia popular sobre el dinero, luego corrígela con 3 ideas",
@@ -79,11 +80,15 @@ def _openai_style(u, k, m, prompt):
         body["response_format"] = {"type": "json_object"}
     else:
         body["seed"] = random.randint(1, 10**9)
+    if "models.github.ai" in u:
+        body.pop("response_format", None)
+        body["messages"][-1]["content"] += "\nReturn ONLY one JSON object, no markdown fences."
     r = requests.post(u, headers={"Authorization": f"Bearer {k}"}, timeout=90, json=body)
     print("LLM", u.split("/")[2], r.status_code, flush=True)
     r.raise_for_status()
     txt = _openai_payload(r.text)
     if not txt:
+        print("empty completion from", u.split("/")[2], "body len", len(r.text or ""), repr((r.text or "")[:200]), flush=True)
         raise RuntimeError("empty completion")
     return txt
 
@@ -104,16 +109,20 @@ def _llm(prompt: str) -> str:
     tries.append(lambda: _openai_style("https://text.pollinations.ai/openai", "none", "openai", prompt))
     last = None
     for f in tries:
-        try:
-            txt = f()
-            i, j = txt.find("{"), txt.rfind("}")
-            if i >= 0 and j > i:
-                cand = txt[i:j + 1]
-                json.loads(cand)  # must parse
-                return cand
-        except Exception as e:
-            last = e
-            print("LLM backend failed:", str(e)[:150], flush=True)
+        for _attempt in (1, 2):
+            try:
+                txt = f()
+                i, j = txt.find("{"), txt.rfind("}")
+                if i >= 0 and j > i:
+                    cand = txt[i:j + 1]
+                    json.loads(cand)
+                    return cand
+                last = RuntimeError("no JSON object in the response")
+                print("LLM backend returned no JSON object", flush=True)
+            except Exception as e:
+                last = e
+                print("LLM backend failed:", str(e)[:150], flush=True)
+            time.sleep(4)
     raise RuntimeError(f"LLM unavailable: {last}")
 
 
