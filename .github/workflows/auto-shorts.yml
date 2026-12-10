@@ -46,8 +46,24 @@ jobs:
         run: |
           VID=$(python3 -c "import json;d=json.load(open('uploaded.json'));print(d[-1]['video_id'] if d else '')")
           if [ -n "$VID" ] && [ -f final.mp4 ]; then
-            cp final.mp4 "pkg-$VID.mp4"
-            gh release create "v-$VID" "pkg-$VID.mp4" --title "$VID" --notes "Auto-published video package (mp4 + caption.json)" || true
+            cp final.mp4 "$VID.mp4"
+            if ! gh release create "v-$VID" "$VID.mp4" caption.json --title "$VID" --notes "Auto-published video package (mp4 + caption.json)"; then
+              echo "::warning::release package failed for $VID"
+            fi
+            python3 - "$VID" <<'PY'
+          import json, os, sys
+          vid = sys.argv[1]
+          repo = os.environ["GITHUB_REPOSITORY"]
+          log = json.load(open("uploaded.json"))
+          if log and log[-1].get("video_id") == vid:
+              base = f"https://github.com/{repo}/releases/download/v-{vid}"
+              log[-1]["package"] = f"{base}/{vid}.mp4"
+              log[-1]["caption"] = f"{base}/caption.json"
+              json.dump(log, open("uploaded.json", "w"), indent=2)
+              print("reel package url recorded for", vid)
+          PY
+          else
+            echo "::warning::no uploaded.json entry or no final.mp4; nothing packaged"
           fi
       - name: Keep the video (artifact)
         if: always()
@@ -69,4 +85,3 @@ jobs:
           [ -f style_results.csv ] && git add -f style_results.csv || true
           [ -f errors.log ] && git add -f errors.log || true
           git diff --cached --quiet || (git commit -m "log: update uploaded videos" && git pull --rebase && git push)
-
