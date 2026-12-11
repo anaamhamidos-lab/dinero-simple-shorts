@@ -1,0 +1,38 @@
+name: backfill-captions
+# One-off: the two reel releases from Dec 10 carry only pkg-<vid>.mp4. This adds the
+# caption.json the reels agent expects beside the render.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  captions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Add caption.json to the two earlier reel releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -u
+          for VID in OQsrYdY0kVg Bpumg1Derfs; do
+            python3 - "$VID" <<'PY'
+          import json,sys,urllib.request,datetime
+          vid=sys.argv[1]
+          try:
+              with urllib.request.urlopen(f"https://www.youtube.com/oembed?url=https://www.youtube.com/shorts/{vid}&format=json",timeout=20) as r:
+                  title=json.load(r).get("title","")
+          except Exception:
+              title=""
+          title=title or f"video {vid}"
+          tags=["finanzas personales","ahorro","dinero","habitos de dinero","shorts"]
+          desc=title+"\nSigue el canal para mas habitos de dinero simples.\n\n#dinero #finanzaspersonales #ahorro #shorts"
+          json.dump({"video_id":vid,"title":title,"description":desc,"tags":tags,
+                     "url":f"https://youtube.com/shorts/{vid}",
+                     "published_at":datetime.datetime.utcnow().isoformat()},
+                    open("caption.json","w"),indent=2)
+          print("caption for",vid,":",title)
+          PY
+            gh release upload "v-$VID" caption.json -R "$REPO" --clobber || echo "::warning::caption upload failed for $VID"
+          done
