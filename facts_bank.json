@@ -1,0 +1,130 @@
+{
+ "27": {
+  "hook": "Hay un día del mes en que tu dinero desaparece sin que lo notes.",
+  "points": [
+   "Después de cobrar el dinero se siente abundante y el gasto se dispara.",
+   "Ese primer pico marca el ritmo de las semanas siguientes.",
+   "Separar una parte el mismo día del cobro cambia el mes entero."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "El día que se va tu dinero sin darte cuenta",
+  "description_line": "La primera semana después del cobro decide el mes.",
+  "tags": [
+   "presupuesto",
+   "dinero"
+  ],
+  "source": "Contabilidad mental y presupuestos por categorías (Thaler, 1985; Heath & Soll, 1996)"
+ },
+ "28": {
+  "hook": "Tres sobres pueden ordenar tu dinero mejor que una app.",
+  "points": [
+   "Un presupuesto funciona cuando el dinero está separado por destino.",
+   "Ver el monto de cada categoría frena el gasto más que una cifra mental.",
+   "Los sobres hacen visible lo que queda antes de gastarlo."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "Por qué los sobres ordenan mejor que una app",
+  "description_line": "Separar por destino frena el gasto.",
+  "tags": [
+   "presupuesto",
+   "sobres"
+  ],
+  "source": "Presupuestos mentales y método de sobres (Heath & Soll, 1996)"
+ },
+ "29": {
+  "hook": "Este error con las suscripciones te cuesta un sueldo al año.",
+  "points": [
+   "Un cobro pequeño y automático deja de doler después del primer mes.",
+   "Por eso las suscripciones olvidadas sobreviven años.",
+   "Revisarlas una vez al mes recupera dinero que ya no usas."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "El costo invisible de las suscripciones",
+  "description_line": "Los cobros automáticos dejan de doler.",
+  "tags": [
+   "suscripciones",
+   "gastos"
+  ],
+  "source": "Depreciación del pago en cobros automáticos (Soman & Gourville, 2001)"
+ },
+ "30": {
+  "hook": "Revisar este recibo una vez al mes cambia todo.",
+  "points": [
+   "Los cobros duplicados y los errores de facturación pasan desapercibidos.",
+   "Sin revisión, el error se repite cada mes en silencio.",
+   "Diez minutos al mes bastan para encontrarlos."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "Diez minutos que encuentran cobros duplicados",
+  "description_line": "Revisar el recibo una vez al mes.",
+  "tags": [
+   "recibos",
+   "revisión"
+  ],
+  "source": "Revisión periódica de estados de cuenta; errores de facturación recurrentes"
+ },
+ "31": {
+  "hook": "Tu carrito de compras necesita un tiempo de espera.",
+  "points": [
+   "El impulso de comprar se enfría si dejas pasar un día.",
+   "Lo que sigue pareciendo necesario después de esperar suele serlo.",
+   "El carrito guardado separa el deseo del gasto."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "La regla de esperar antes de comprar",
+  "description_line": "Un día de espera enfría el impulso.",
+  "tags": [
+   "compras",
+   "impulso"
+  ],
+  "source": "Regla de espera de 24-48 horas; investigación sobre compras impulsivas"
+ },
+ "32": {
+  "hook": "Comprar con hambre tiene un precio oculto.",
+  "points": [
+   "El hambre cambia lo que compras, no solo cuánto.",
+   "Con hambre el carrito se llena de cosas que no estaban en la lista.",
+   "Comer antes y llevar lista cerrada baja el total."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "El precio oculto de comprar con hambre",
+  "description_line": "El hambre decide el carrito.",
+  "tags": [
+   "supermercado",
+   "hambre"
+  ],
+  "source": "Efecto del hambre en las decisiones de compra (Nisbett & Kanouse, 1969; Xu et al., 2015)"
+ },
+ "33": {
+  "hook": "La lista de compras no es para acordarte, es para protegerte.",
+  "points": [
+   "Una lista cerrada decide antes de entrar a la tienda.",
+   "Cada pasillo de más es una decisión más que puedes perder.",
+   "La lista protege el plan cuando el entorno empuja a comprar."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "La lista de compras como protección",
+  "description_line": "Decidir antes de entrar a la tienda.",
+  "tags": [
+   "lista",
+   "supermercado"
+  ],
+  "source": "Intenciones de implementación y planificación previa (Gollwitzer, 1999)"
+ },
+ "34": {
+  "hook": "El precio grande no es el precio que importa.",
+  "points": [
+   "Comparar precio por kilo o por litro muestra el costo real.",
+   "El paquete más grande no siempre sale más barato.",
+   "La etiqueta por unidad existe justo para eso."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "Mira el precio por kilo, no el del paquete",
+  "description_line": "El costo real está en la etiqueta por unidad.",
+  "tags": [
+   "precios",
+   "comparación"
+  ],
+  "source": "Investigación sobre precios unitarios y comparación de precios"
+ }
+}
