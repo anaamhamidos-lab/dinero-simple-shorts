@@ -37,6 +37,7 @@ jobs:
           CHANNEL_HANDLE: ${{ vars.CHANNEL_HANDLE || '@DineroSimple-l6h' }}
           CHANNEL_ID: ${{ vars.CHANNEL_ID }}
           PRIVACY: ${{ vars.PRIVACY || 'private' }}
+          SCRIPT_MODE: "template"
           DRY_RUN: ${{ github.event.inputs.dry_run }}
         run: python -u main.py
       - name: Publish reel package (release asset)
@@ -83,5 +84,6 @@ jobs:
           python stats.py || true
           git add -f uploaded.json
           [ -f style_results.csv ] && git add -f style_results.csv || true
-          [ -f errors.log ] && git add -f errors.log || true
+          # errors.log stays out of git: concurrent runs rebase-conflict on it. It is in the Actions log.
           git diff --cached --quiet || (git commit -m "log: update uploaded videos" && git pull --rebase && git push)
+
