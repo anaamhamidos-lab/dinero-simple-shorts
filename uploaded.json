@@ -300,5 +300,18 @@
     "at": "2026-12-11T08:22:03.180673",
     "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-lMTSogGzWW4/lMTSogGzWW4.mp4",
     "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-lMTSogGzWW4/caption.json"
+  },
+  {
+    "idea": 27,
+    "style": "slacker_toon",
+    "hook": "Hay un d\u00eda del mes en que tu dinero desaparece sin que lo notes.",
+    "title": "El d\u00eda que se va tu dinero sin darte cuenta",
+    "video_id": "vRIeuRj4wLk",
+    "url": "https://youtube.com/shorts/vRIeuRj4wLk",
+    "format": "tres puntos con fuente",
+    "script_hash": "a21542cdedd96e78",
+    "at": "2026-12-11T12:08:00.190141",
+    "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-vRIeuRj4wLk/vRIeuRj4wLk.mp4",
+    "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-vRIeuRj4wLk/caption.json"
   }
 ]
