@@ -6,7 +6,7 @@ name: pump
 # the last attempt.
 on:
   schedule:
-    - cron: "23 * * * *"
+    - cron: "*/10 * * * *"   # every 10 minutes: GitHub drops most scheduled runs on this account, so ask often and let the pace check decide
   workflow_dispatch:
 permissions:
   contents: read
