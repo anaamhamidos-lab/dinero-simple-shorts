@@ -126,5 +126,133 @@
    "comparación"
   ],
   "source": "Investigación sobre precios unitarios y comparación de precios"
+ },
+ "35": {
+  "hook": "Pagas más por el mismo producto solo por el empaque.",
+  "points": [
+   "Las marcas propias suelen salir del mismo tipo de planta que las famosas.",
+   "En pruebas a ciegas mucha gente no distingue una de otra.",
+   "Comparar el contenido y el precio por unidad decide mejor que la etiqueta."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "El empaque no cambia el producto",
+  "description_line": "Mismo contenido, distinto precio.",
+  "tags": [
+   "marcas",
+   "precios"
+  ],
+  "source": "Estudios de prueba a ciegas entre marca propia y marca líder; comparación por unidad"
+ },
+ "36": {
+  "hook": "Hay una pregunta de dos segundos que frena casi cualquier compra.",
+  "points": [
+   "Pregúntate si lo comprarías aunque nadie lo viera.",
+   "Cuando la compra busca aprobación ajena, la respuesta suele ser no.",
+   "Esa pausa separa el deseo de mostrar del deseo real."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "La pregunta que frena la compra",
+  "description_line": "Comprarías esto si nadie lo viera.",
+  "tags": [
+   "compras",
+   "impulso"
+  ],
+  "source": "Efecto de la visibilidad social en la elección (Ratner & Kahn, 2002)"
+ },
+ "37": {
+  "hook": "Comprar algo en oferta que no necesitas no es ahorrar.",
+  "points": [
+   "Un descuento sobre algo que no usabas es gasto, no ahorro.",
+   "El precio tachado hace que el cerebro lo lea como ganancia.",
+   "La pregunta útil es si lo comprarías al precio normal."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "La oferta que sale más cara",
+  "description_line": "El descuento como gasto disfrazado.",
+  "tags": [
+   "ofertas",
+   "gastos"
+  ],
+  "source": "Efecto de anclaje del precio de referencia en la percepción de oferta"
+ },
+ "38": {
+  "hook": "Tu teléfono tiene un botón que te hace gastar sin pensar.",
+  "points": [
+   "Una tarjeta guardada elimina la pausa entre querer y pagar.",
+   "Cada paso extra de fricción reduce la compra por impulso.",
+   "Borrar los datos guardados convierte una compra de un toque en una decisión."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "Añade fricción y gastas menos",
+  "description_line": "Un toque menos de fricción, un gasto más.",
+  "tags": [
+   "compras",
+   "fricción"
+  ],
+  "source": "Fricción en la decisión de compra y compra por impulso en línea"
+ },
+ "39": {
+  "hook": "Las notificaciones de tiendas son vendedores en tu bolsillo.",
+  "points": [
+   "Cada aviso crea una ocasión de compra que no tenías.",
+   "Apagar las notificaciones baja el gasto sin cambiar tus ingresos.",
+   "Darse de baja de los correos de tienda corta el mismo efecto por email."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "Apaga al vendedor de tu bolsillo",
+  "description_line": "Las notificaciones crean la ocasión de gastar.",
+  "tags": [
+   "notificaciones",
+   "gastos"
+  ],
+  "source": "Marketing por notificaciones y compra por impulso"
+ },
+ "40": {
+  "hook": "Una noche al mes puede salvar tu presupuesto.",
+  "points": [
+   "Revisar gastos una vez al mes encuentra lo que el día a día esconde.",
+   "Ver los pagos próximos evita el cargo que llega sin aviso.",
+   "Una meta escrita para el mes hace que el resto de decisiones sea más fácil."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "La noche de finanzas mensual",
+  "description_line": "Una revisión al mes ordena el resto.",
+  "tags": [
+   "presupuesto",
+   "revisión"
+  ],
+  "source": "Revisión periódica de presupuesto y metas escritas (Gollwitzer, 1999)"
+ },
+ "41": {
+  "hook": "El plan más barato es el que haces antes de salir de casa.",
+  "points": [
+   "Planear las comidas de la semana evita pedir a domicilio por hambre.",
+   "Decidir con hambre encarece el pedido y baja la calidad.",
+   "Una lista de la semana hace que la compra sea una sola y más barata."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "Planear la semana cuesta menos",
+  "description_line": "Decidir antes, no con hambre.",
+  "tags": [
+   "comida",
+   "planificación"
+  ],
+  "source": "Planificación de comidas y efecto del hambre en la compra (Nisbett & Kanouse, 1969)"
+ },
+ "42": {
+  "hook": "Tirar comida es tirar billetes.",
+  "points": [
+   "Revisar el refrigerador antes de comprar evita comprar dos veces lo mismo.",
+   "Lo que se tira se pagó igual y no se usó.",
+   "Una lista basada en lo que ya tienes baja el gasto semanal sin comer menos."
+  ],
+  "cta": "Sigue para más hábitos de dinero.",
+  "title": "El refrigerador antes que la lista",
+  "description_line": "Lo que se tira ya se pagó.",
+  "tags": [
+   "comida",
+   "desperdicio"
+  ],
+  "source": "Inventario previo a la compra y reducción de desperdicio alimentario"
  }
 }
