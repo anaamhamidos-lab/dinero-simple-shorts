@@ -6,7 +6,7 @@ from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
 
-GUIDE_URL = "https://adsnow.gumroad.com/l/7-income-streams-guide"  # first line of every description
+GUIDE_URL = "https://adsnow.gumroad.com/l/7-income-streams-guide?utm_source=youtube_dinero"  # first line of every description
 
 
 def service():
@@ -68,6 +68,7 @@ def upload(video, thumb, meta, privacy=None, shorts=True):
     except Exception as e:
         print("thumbnail skipped:", e)
     return vid
+
 
 
 
