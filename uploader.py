@@ -32,7 +32,7 @@ def upload(video, thumb, meta, privacy=None, shorts=True):
         desc = (f"{meta['description_line']}\nSigue el canal para m\u00e1s h\u00e1bitos de dinero simples.\n\n"
                 "#dinero #finanzaspersonales #ahorro #habitosdedinero")
     desc = desc.replace("\n\n#dinero", "\n\nPlantilla propia (producto nuestro, no afiliado): https://adsnow.gumroad.com/l/zmrlfr?utm_source=youtube_dinero\nContenido educativo, no es asesoria financiera.\n\n#dinero", 1)
-    desc = GUIDE_URL + "\n\n" + desc
+    desc = "Guía en inglés:\n" + GUIDE_URL + "\n\n" + desc
     body = {"snippet": {"title": title, "description": desc, "tags": tags, "categoryId": "27",
                         "defaultLanguage": "es", "defaultAudioLanguage": "es"},
             "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
@@ -68,6 +68,7 @@ def upload(video, thumb, meta, privacy=None, shorts=True):
     except Exception as e:
         print("thumbnail skipped:", e)
     return vid
+
 
 
 
