@@ -131,7 +131,7 @@ def _llm(prompt: str) -> str:
 def words(s): return len(re.findall(r"\b[\w']+\b", s))
 
 
-def generate(idea: dict, recent_titles: list[str]) -> dict:
+def _generate_llm(idea: dict, recent_titles: list[str]) -> dict:
     fmt = random.choice(FORMATS)
     prompt = (f"Topic: {idea['topic']}\nExact hook (first sentence): {idea['hook']}\nFormat for the body: {fmt}\n"
               f"Accuracy note: {idea.get('caution', 'none')}\n"
@@ -149,3 +149,45 @@ def generate(idea: dict, recent_titles: list[str]) -> dict:
             print("script retry:", e)
     raise RuntimeError("Could not produce a valid script")
 
+
+BANK_PATH = "facts_bank.json"
+
+
+def template_script(idea: dict):
+    """Deterministic script from the curated facts bank: no network, no key, no rate limits.
+    Every point comes from a sourced bank entry; nothing is invented here."""
+    try:
+        bank = json.load(open(BANK_PATH))
+    except Exception:
+        return None
+    e = bank.get(str(idea.get("id")))
+    if not e:
+        return None
+    points = [p.strip() for p in (e.get("points") or []) if p.strip()][:3]
+    if len(points) < 3:
+        return None
+    hook = (e.get("hook") or idea.get("hook") or "").strip()
+    cta = (e.get("cta") or "Sigue para mas habitos de dinero.").strip()
+    body = " ".join(points)
+    text = f"{hook} {body} {cta}".strip()
+    return {"hook": hook, "body": body, "cta": cta, "text": text,
+            "title": e.get("title") or hook.rstrip("."),
+            "description_line": e.get("description_line", ""),
+            "tags": e.get("tags", []),
+            "visual_queries": e.get("visual_queries") or idea.get("visual_queries") or ["dinero", "ciudad de noche", "persona pensando"],
+            "format": "tres puntos con fuente", "source": e.get("source", "")}
+
+
+def generate(idea: dict, recent_titles: list[str]) -> dict:
+    """Facts bank first unless the LLM is explicitly asked for; the LLM is never required."""
+    mode = os.getenv("SCRIPT_MODE", "").lower()
+    if mode not in ("template", "bank", "deterministic"):
+        try:
+            return _generate_llm(idea, recent_titles)
+        except Exception as e:
+            print("LLM script failed, falling back to the facts bank:", str(e)[:150], flush=True)
+    s = template_script(idea)
+    if s:
+        print("script source: facts bank entry", idea.get("id"), "|", s.get("source", ""), flush=True)
+        return s
+    raise RuntimeError("No facts bank entry for idea %s and the LLM did not answer" % idea.get("id"))
