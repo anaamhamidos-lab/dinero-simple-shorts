@@ -6,6 +6,9 @@ from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
 
+GUIDE_URL = "https://adsnow.gumroad.com/l/7-income-streams-guide"  # first line of every description
+
+
 def service():
     creds = Credentials(None, refresh_token=os.environ["YOUTUBE_REFRESH_TOKEN"],
                         token_uri="https://oauth2.googleapis.com/token",
@@ -29,6 +32,7 @@ def upload(video, thumb, meta, privacy=None, shorts=True):
         desc = (f"{meta['description_line']}\nSigue el canal para m\u00e1s h\u00e1bitos de dinero simples.\n\n"
                 "#dinero #finanzaspersonales #ahorro #habitosdedinero")
     desc = desc.replace("\n\n#dinero", "\n\nPlantilla propia (producto nuestro, no afiliado): https://adsnow.gumroad.com/l/zmrlfr?utm_source=youtube_dinero\nContenido educativo, no es asesoria financiera.\n\n#dinero", 1)
+    desc = GUIDE_URL + "\n\n" + desc
     body = {"snippet": {"title": title, "description": desc, "tags": tags, "categoryId": "27",
                         "defaultLanguage": "es", "defaultAudioLanguage": "es"},
             "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
@@ -64,5 +68,6 @@ def upload(video, thumb, meta, privacy=None, shorts=True):
     except Exception as e:
         print("thumbnail skipped:", e)
     return vid
+
 
 
