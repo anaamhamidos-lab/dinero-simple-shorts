@@ -1,7 +1,8 @@
 name: weekly-longform
+# Scheduled runs removed: the long-form clock is driven from Instinct's wake scheduler
+# (one video every 2 days per channel), which checks longform_uploaded.json before dispatching
+# so a late GitHub cron cannot add a second video.
 on:
-  schedule:
-    - cron: "0 17 * * 0"   # Sundays 17:00 UTC = 1 long-form video per week
   workflow_dispatch:
     inputs:
       dry_run:
@@ -52,3 +53,4 @@ jobs:
           git add -f longform_uploaded.json
           [ -f errors.log ] && git add -f errors.log || true
           git diff --cached --quiet || (git commit -m "log: update longform uploads" && git pull --rebase && git push)
+
