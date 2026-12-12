@@ -132,5 +132,73 @@
    "Y error siete: esperar a ganar más para empezar. El hábito se entrena con cincuenta pesos igual que con cinco mil. Quien no ahorra poco, no ahorra mucho.",
    "Siete errores, siete correcciones simples. No arregles los siete esta semana: elige el tuyo, ese que te dio un pequeño golpe al escucharlo, y empieza ahí. Sigue el canal para más hábitos de dinero simples."
   ]
+ },
+ {
+  "id": 5,
+  "title": "Comprar a plazos: lo que dice la letra pequeña",
+  "description_line": "Qué revisar antes de pagar en cuotas: intereses, comisiones y qué pasa si un pago falla.",
+  "tags": [
+   "comprar a plazos",
+   "finanzas personales",
+   "presupuesto",
+   "deudas",
+   "compras"
+  ],
+  "visual_queries": [
+   "person typing on laptop at kitchen table",
+   "shopping cart on laptop screen",
+   "calculator and receipts on desk",
+   "credit card and phone on wooden table",
+   "calendar with marked dates",
+   "hands writing in a notebook",
+   "supermarket aisle shelves",
+   "phone showing payment app",
+   "coffee cup and papers morning light",
+   "coins and banknotes on table"
+  ],
+  "paragraphs": [
+   "Comprar a plazos se ha vuelto tan fácil que casi no se siente como una decisión de dinero. Un botón, cuatro pagos, y el producto llega a casa. El problema no es el plazo en sí. El problema es que la mayoría de la gente firma sin leer tres cosas que cambian el precio final: el interés, las comisiones y qué ocurre si un pago falla.",
+   "Empecemos por el interés. Cuando la tienda dice cero por ciento, normalmente significa que el precio ya lo incluye, o que el cero dura unos meses y después empieza a correr un interés mucho más alto. La pregunta útil no es cuál es la cuota, sino cuánto suman todas las cuotas juntas. Si la suma es mayor que el precio de contado, la diferencia es el costo real de esperar.",
+   "Después están las comisiones que no aparecen en el anuncio. Algunas financieras cobran por abrir el plan, por gestionarlo cada mes, o por pagar antes de tiempo. Esa última sorprende a mucha gente: cancelar antes a veces tiene un cargo. Antes de aceptar, busca la palabra comisión en el contrato y léela en voz alta. Si no la entiendes, no la firmes todavía.",
+   "El tercer punto es el que más caro sale: qué pasa si un pago falla. Un cobro rechazado puede traer un recargo, y algunos planes pasan automáticamente a la tasa de interés normal, que suele ser bastante más alta. Por eso conviene preguntar dos cosas concretas: cuánto cuesta un pago fallido, y si el plan cambia de condiciones cuando eso ocurre.",
+   "Hay una señal simple para saber si el plazo te conviene. Divide el precio total entre el número de pagos y compara esa cifra con lo que puedes pagar sin tocar el dinero de tus gastos fijos. Si la cuota te obliga a recortar comida, transporte o el pago de otra deuda, el plazo no te está ayudando: te está prestando un problema.",
+   "También vale la pena mirar cómo se registra el plan. En algunos países estos pagos aparecen en el historial de crédito, y un plan olvidado puede afectar tu capacidad de pedir algo importante después, como una vivienda o un coche. No es motivo para tener miedo, es motivo para tenerlo anotado con fecha y monto, igual que cualquier otro compromiso.",
+   "Y está el efecto silencioso: los planes pequeños se suman. Cuatro pagos aquí, tres allá, y de pronto una parte grande del sueldo ya está comprometida antes de que llegue. Un ejercicio que toma cinco minutos al mes es escribir todos los planes activos en una sola lista, con su última cuota. Ver el total junto cambia la decisión mucho más que verlo por separado.",
+   "Nada de esto significa que comprar a plazos sea malo. Significa que el precio que ves en el escaparate no es siempre el precio que vas a pagar. Revisar el interés total, las comisiones, la penalización por fallar y la fecha de la última cuota te deja decidir con el número real delante, y eso es lo único que hace que un plazo sea una herramienta y no una sorpresa."
+  ]
+ },
+ {
+  "id": 6,
+  "title": "El precio por unidad: la etiqueta que casi nadie mira",
+  "description_line": "Cómo usar el precio por unidad para comparar tamaños en el súper sin calculadora.",
+  "tags": [
+   "precio por unidad",
+   "supermercado",
+   "ahorro",
+   "compras inteligentes",
+   "presupuesto"
+  ],
+  "visual_queries": [
+   "supermarket shelves products close up",
+   "price tags on grocery shelf",
+   "person comparing two products in store",
+   "shopping basket vegetables",
+   "receipt on table close up",
+   "hand holding two packages",
+   "grocery aisle walking",
+   "calculator app on phone in store",
+   "pantry shelves with jars",
+   "checkout counter groceries"
+  ],
+  "paragraphs": [
+   "En casi todos los supermercados hay un número pequeño debajo del precio grande, y casi nadie lo lee: el precio por unidad. Dice cuánto cuesta el kilo, el litro o la unidad de lo que estás comprando. Es la única cifra que permite comparar dos tamaños distintos sin hacer cuentas en el pasillo.",
+   "La trampa es conocida y funciona muy bien. El paquete grande parece la opción de la gente lista, pero no siempre es la más barata por unidad. A veces el formato mediano tiene mejor precio por kilo, y a veces una marca menos conocida gana por mucho. Sin ese número, la decisión se toma por el tamaño del envase y por la sensación de estar ahorrando.",
+   "El segundo truco es la unidad que cambia. Un producto puede venir en gramos y otro en mililitros, o uno por piezas y otro por peso. Ahí el precio por unidad no se puede comparar directamente, y hay que bajar un paso: pasar todo a la misma medida. Con el móvil es rápido, y con la práctica lo haces de memoria en segundos.",
+   "Hay un tercer detalle que casi nunca se considera: el desperdicio. El paquete enorme es más barato por unidad, sí, pero solo si se consume entero. Si la mitad se echa a perder, el precio real por unidad sube y puede superar al del paquete pequeño. El cálculo honesto incluye lo que termina en la basura.",
+   "Y está el costo de tenerlo. Cinco kilos de arroz ocupan espacio, y en una cocina pequeña el espacio también cuesta. Comprar a granel tiene sentido cuando hay sitio y cuando el producto se usa rápido, no cuando se guarda un año porque fue una ganga.",
+   "Una forma práctica de usar todo esto sin obsesionarse: elige diez productos que compras siempre, los que más pesan en tu gasto, y aprende solo el precio por unidad de esos diez. No hace falta revisar el supermercado entero. Con diez referencias claras en la cabeza, la mayoría de las compras grandes ya queda cubierta.",
+   "El último paso es anotar lo que descubres. Un café que cuesta la mitad por kilo en otra marca es información que sirve para meses. Una nota en el móvil con el precio por unidad de tus diez productos convierte una compra puntual en una regla que se aplica sola cada semana, sin volver a comparar desde cero.",
+   "Nada de esto requiere calculadora en el pasillo ni cambiar de supermercado. Requiere mirar el número pequeño una vez, entender qué compara y dejar de decidir por el tamaño del envase. Es probablemente el cambio más rápido que existe para pagar menos por lo mismo, y está impreso en la etiqueta que ya tienes delante."
+  ]
  }
 ]
