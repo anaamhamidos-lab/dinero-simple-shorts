@@ -352,5 +352,18 @@
     "at": "2026-12-12T05:05:26.714376",
     "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-kpzy9ErlQ2k/kpzy9ErlQ2k.mp4",
     "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-kpzy9ErlQ2k/caption.json"
+  },
+  {
+    "idea": 31,
+    "style": "newspaper_strip",
+    "hook": "Tu carrito de compras necesita un tiempo de espera.",
+    "title": "La regla de esperar antes de comprar",
+    "video_id": "DSVwquV3ijo",
+    "url": "https://youtube.com/shorts/DSVwquV3ijo",
+    "format": "tres puntos con fuente",
+    "script_hash": "a3ddb68354fedae8",
+    "at": "2026-12-12T12:07:29.609029",
+    "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-DSVwquV3ijo/DSVwquV3ijo.mp4",
+    "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-DSVwquV3ijo/caption.json"
   }
 ]
