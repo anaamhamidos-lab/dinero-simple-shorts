@@ -365,5 +365,18 @@
     "at": "2026-12-12T12:07:29.609029",
     "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-DSVwquV3ijo/DSVwquV3ijo.mp4",
     "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-DSVwquV3ijo/caption.json"
+  },
+  {
+    "idea": 32,
+    "style": "soviet_toon",
+    "hook": "Comprar con hambre tiene un precio oculto.",
+    "title": "El precio oculto de comprar con hambre",
+    "video_id": "Zwfq5XoVSTg",
+    "url": "https://youtube.com/shorts/Zwfq5XoVSTg",
+    "format": "tres puntos con fuente",
+    "script_hash": "4657556119cdb087",
+    "at": "2026-12-12T18:06:22.445143",
+    "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-Zwfq5XoVSTg/Zwfq5XoVSTg.mp4",
+    "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-Zwfq5XoVSTg/caption.json"
   }
 ]
