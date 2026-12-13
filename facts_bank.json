@@ -193,7 +193,8 @@
    "compras",
    "fricción"
   ],
-  "source": "Fricción en la decisión de compra y compra por impulso en línea"
+  "source": "Fricción en la decisión de compra y compra por impulso en línea",
+  "close": "Y lo que ese botón activa llega casi siempre por la misma puerta."
  },
  "39": {
   "hook": "Las notificaciones de tiendas son vendedores en tu bolsillo.",
@@ -209,7 +210,8 @@
    "notificaciones",
    "gastos"
   ],
-  "source": "Marketing por notificaciones y compra por impulso"
+  "source": "Marketing por notificaciones y compra por impulso",
+  "close": "Pero apagar esa puerta no sirve sin una revisión que la sostenga."
  },
  "40": {
   "hook": "Una noche al mes puede salvar tu presupuesto.",
@@ -225,7 +227,8 @@
    "presupuesto",
    "revisión"
   ],
-  "source": "Revisión periódica de presupuesto y metas escritas (Gollwitzer, 1999)"
+  "source": "Revisión periódica de presupuesto y metas escritas (Gollwitzer, 1999)",
+  "close": "Y esa misma revisión es la que hace que salir no te cueste de más."
  },
  "41": {
   "hook": "El plan más barato es el que haces antes de salir de casa.",
@@ -241,7 +244,8 @@
    "comida",
    "planificación"
   ],
-  "source": "Planificación de comidas y efecto del hambre en la compra (Nisbett & Kanouse, 1969)"
+  "source": "Planificación de comidas y efecto del hambre en la compra (Nisbett & Kanouse, 1969)",
+  "close": "Porque el gasto que más se escapa no empieza en la calle, empieza en la nevera."
  },
  "42": {
   "hook": "Tirar comida es tirar billetes.",
@@ -257,7 +261,8 @@
    "comida",
    "desperdicio"
   ],
-  "source": "Inventario previo a la compra y reducción de desperdicio alimentario"
+  "source": "Inventario previo a la compra y reducción de desperdicio alimentario",
+  "close": "Y hay un gasto diario que casi nadie pone en esa lista."
  },
  "43": {
   "hook": "El café de todos los días explica por qué no alcanza.",
@@ -273,7 +278,8 @@
    "gastos",
    "café"
   ],
-  "source": "Gastos hormiga y contabilidad mental (Thaler, 1985)"
+  "source": "Gastos hormiga y contabilidad mental (Thaler, 1985)",
+  "close": "Y el café no es lo único que se repite cada mañana."
  },
  "44": {
   "hook": "Un reto de 7 días te muestra de qué eres capaz de ahorrar.",
