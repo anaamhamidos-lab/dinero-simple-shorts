@@ -1,546 +1,551 @@
 {
- "27": {
-  "hook": "Hay un día del mes en que tu dinero desaparece sin que lo notes.",
-  "points": [
-   "Después de cobrar el dinero se siente abundante y el gasto se dispara.",
-   "Ese primer pico marca el ritmo de las semanas siguientes.",
-   "Separar una parte el mismo día del cobro cambia el mes entero."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "El día que se va tu dinero sin darte cuenta",
-  "description_line": "La primera semana después del cobro decide el mes.",
-  "tags": [
-   "presupuesto",
-   "dinero"
-  ],
-  "source": "Contabilidad mental y presupuestos por categorías (Thaler, 1985; Heath & Soll, 1996)"
- },
- "28": {
-  "hook": "Tres sobres pueden ordenar tu dinero mejor que una app.",
-  "points": [
-   "Un presupuesto funciona cuando el dinero está separado por destino.",
-   "Ver el monto de cada categoría frena el gasto más que una cifra mental.",
-   "Los sobres hacen visible lo que queda antes de gastarlo."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Por qué los sobres ordenan mejor que una app",
-  "description_line": "Separar por destino frena el gasto.",
-  "tags": [
-   "presupuesto",
-   "sobres"
-  ],
-  "source": "Presupuestos mentales y método de sobres (Heath & Soll, 1996)"
- },
- "29": {
-  "hook": "Este error con las suscripciones te cuesta un sueldo al año.",
-  "points": [
-   "Un cobro pequeño y automático deja de doler después del primer mes.",
-   "Por eso las suscripciones olvidadas sobreviven años.",
-   "Revisarlas una vez al mes recupera dinero que ya no usas."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "El costo invisible de las suscripciones",
-  "description_line": "Los cobros automáticos dejan de doler.",
-  "tags": [
-   "suscripciones",
-   "gastos"
-  ],
-  "source": "Depreciación del pago en cobros automáticos (Soman & Gourville, 2001)"
- },
- "30": {
-  "hook": "Revisar este recibo una vez al mes cambia todo.",
-  "points": [
-   "Los cobros duplicados y los errores de facturación pasan desapercibidos.",
-   "Sin revisión, el error se repite cada mes en silencio.",
-   "Diez minutos al mes bastan para encontrarlos."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Diez minutos que encuentran cobros duplicados",
-  "description_line": "Revisar el recibo una vez al mes.",
-  "tags": [
-   "recibos",
-   "revisión"
-  ],
-  "source": "Revisión periódica de estados de cuenta; errores de facturación recurrentes"
- },
- "31": {
-  "hook": "Tu carrito de compras necesita un tiempo de espera.",
-  "points": [
-   "El impulso de comprar se enfría si dejas pasar un día.",
-   "Lo que sigue pareciendo necesario después de esperar suele serlo.",
-   "El carrito guardado separa el deseo del gasto."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "La regla de esperar antes de comprar",
-  "description_line": "Un día de espera enfría el impulso.",
-  "tags": [
-   "compras",
-   "impulso"
-  ],
-  "source": "Regla de espera de 24-48 horas; investigación sobre compras impulsivas"
- },
- "32": {
-  "hook": "Comprar con hambre tiene un precio oculto.",
-  "points": [
-   "El hambre cambia lo que compras, no solo cuánto.",
-   "Con hambre el carrito se llena de cosas que no estaban en la lista.",
-   "Comer antes y llevar lista cerrada baja el total."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "El precio oculto de comprar con hambre",
-  "description_line": "El hambre decide el carrito.",
-  "tags": [
-   "supermercado",
-   "hambre"
-  ],
-  "source": "Efecto del hambre en las decisiones de compra (Nisbett & Kanouse, 1969; Xu et al., 2015)"
- },
- "33": {
-  "hook": "La lista de compras no es para acordarte, es para protegerte.",
-  "points": [
-   "Una lista cerrada decide antes de entrar a la tienda.",
-   "Cada pasillo de más es una decisión más que puedes perder.",
-   "La lista protege el plan cuando el entorno empuja a comprar."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "La lista de compras como protección",
-  "description_line": "Decidir antes de entrar a la tienda.",
-  "tags": [
-   "lista",
-   "supermercado"
-  ],
-  "source": "Intenciones de implementación y planificación previa (Gollwitzer, 1999)"
- },
- "34": {
-  "hook": "El precio grande no es el precio que importa.",
-  "points": [
-   "Comparar precio por kilo o por litro muestra el costo real.",
-   "El paquete más grande no siempre sale más barato.",
-   "La etiqueta por unidad existe justo para eso."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Mira el precio por kilo, no el del paquete",
-  "description_line": "El costo real está en la etiqueta por unidad.",
-  "tags": [
-   "precios",
-   "comparación"
-  ],
-  "source": "Investigación sobre precios unitarios y comparación de precios",
-  "close": "Y esa etiqueta pequeña decide más de lo que parece."
- },
- "35": {
-  "hook": "Pagas más por el mismo producto solo por el empaque.",
-  "points": [
-   "Las marcas propias suelen salir del mismo tipo de planta que las famosas.",
-   "En pruebas a ciegas mucha gente no distingue una de otra.",
-   "Comparar el contenido y el precio por unidad decide mejor que la etiqueta."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "El empaque no cambia el producto",
-  "description_line": "Mismo contenido, distinto precio.",
-  "tags": [
-   "marcas",
-   "precios"
-  ],
-  "source": "Estudios de prueba a ciegas entre marca propia y marca líder; comparación por unidad",
-  "close": "Ese sobreprecio tiene otra cara que casi nadie mira.",
-  "sources": [
-   {
-    "publisher": "Sloan Management Review",
-    "title": "When Do Private Labels Succeed? (Hoch & Banerji)",
-    "year": "1993",
-    "supports": "Las marcas propias suelen salir del mismo tipo de planta que las famosas."
-   },
-   {
-    "publisher": "Journal of Marketing",
-    "title": "Extrinsic and Intrinsic Cue Effects on Perceptions of Store Brand Quality (Richardson, Dick & Jain)",
-    "year": "1994",
-    "supports": "En pruebas a ciegas mucha gente no distingue una de otra."
-   },
-   {
-    "publisher": "Sloan Management Review",
-    "title": "When Do Private Labels Succeed? (Hoch & Banerji)",
-    "year": "1993",
-    "supports": "Comparar el contenido y el precio por unidad decide mejor que la etiqueta."
-   }
-  ]
- },
- "36": {
-  "hook": "Hay una pregunta de dos segundos que frena casi cualquier compra.",
-  "points": [
-   "Pregúntate si lo comprarías aunque nadie lo viera.",
-   "Cuando la compra busca aprobación ajena, la respuesta suele ser no.",
-   "Esa pausa separa el deseo de mostrar del deseo real."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "La pregunta que frena la compra",
-  "description_line": "Comprarías esto si nadie lo viera.",
-  "tags": [
-   "compras",
-   "impulso"
-  ],
-  "source": "Efecto de la visibilidad social en la elección (Ratner & Kahn, 2002)",
-  "close": "Pero esa pausa no sirve si la oferta ya te convenció.",
-  "sources": [
-   {
-    "publisher": "Journal of Marketing",
-    "title": "Signaling Status with Luxury Goods: The Role of Brand Prominence (Han, Nunes & Dreze)",
-    "year": "2010",
-    "supports": "Pregúntate si lo comprarías aunque nadie lo viera."
-   },
-   {
-    "publisher": "Journal of Marketing",
-    "title": "Signaling Status with Luxury Goods: The Role of Brand Prominence (Han, Nunes & Dreze)",
-    "year": "2010",
-    "supports": "Cuando la compra busca aprobación ajena, la respuesta suele ser no."
-   },
-   {
-    "publisher": "Journal of Marketing",
-    "title": "The Effects of Price-Comparison Advertising on Buyers' Perceptions (Grewal, Monroe & Krishnan)",
-    "year": "1998",
-    "supports": "Esa pausa separa el deseo de mostrar del deseo real."
-   }
-  ]
- },
- "37": {
-  "hook": "Comprar algo en oferta que no necesitas no es ahorrar.",
-  "points": [
-   "Un descuento sobre algo que no usabas es gasto, no ahorro.",
-   "El precio tachado hace que el cerebro lo lea como ganancia.",
-   "La pregunta útil es si lo comprarías al precio normal."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "La oferta que sale más cara",
-  "description_line": "El descuento como gasto disfrazado.",
-  "tags": [
-   "ofertas",
-   "gastos"
-  ],
-  "source": "Efecto de anclaje del precio de referencia en la percepción de oferta",
-  "close": "Y el descuento no es la única trampa que se siente como ganancia.",
-  "sources": [
-   {
-    "publisher": "Journal of Marketing",
-    "title": "Signaling Status with Luxury Goods: The Role of Brand Prominence (Han, Nunes & Dreze)",
-    "year": "2010",
-    "supports": "Un descuento sobre algo que no usabas es gasto, no ahorro."
-   },
-   {
-    "publisher": "Journal of Marketing",
-    "title": "Signaling Status with Luxury Goods: The Role of Brand Prominence (Han, Nunes & Dreze)",
-    "year": "2010",
-    "supports": "El precio tachado hace que el cerebro lo lea como ganancia."
-   },
-   {
-    "publisher": "Journal of Marketing",
-    "title": "The Effects of Price-Comparison Advertising on Buyers' Perceptions (Grewal, Monroe & Krishnan)",
-    "year": "1998",
-    "supports": "La pregunta útil es si lo comprarías al precio normal."
-   }
-  ]
- },
- "38": {
-  "hook": "Tu teléfono tiene un botón que te hace gastar sin pensar.",
-  "points": [
-   "Una tarjeta guardada elimina la pausa entre querer y pagar.",
-   "Cada paso extra de fricción reduce la compra por impulso.",
-   "Borrar los datos guardados convierte una compra de un toque en una decisión."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Añade fricción y gastas menos",
-  "description_line": "Un toque menos de fricción, un gasto más.",
-  "tags": [
-   "compras",
-   "fricción"
-  ],
-  "source": "Fricción en la decisión de compra y compra por impulso en línea"
- },
- "39": {
-  "hook": "Las notificaciones de tiendas son vendedores en tu bolsillo.",
-  "points": [
-   "Cada aviso crea una ocasión de compra que no tenías.",
-   "Apagar las notificaciones baja el gasto sin cambiar tus ingresos.",
-   "Darse de baja de los correos de tienda corta el mismo efecto por email."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Apaga al vendedor de tu bolsillo",
-  "description_line": "Las notificaciones crean la ocasión de gastar.",
-  "tags": [
-   "notificaciones",
-   "gastos"
-  ],
-  "source": "Marketing por notificaciones y compra por impulso"
- },
- "40": {
-  "hook": "Una noche al mes puede salvar tu presupuesto.",
-  "points": [
-   "Revisar gastos una vez al mes encuentra lo que el día a día esconde.",
-   "Ver los pagos próximos evita el cargo que llega sin aviso.",
-   "Una meta escrita para el mes hace que el resto de decisiones sea más fácil."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "La noche de finanzas mensual",
-  "description_line": "Una revisión al mes ordena el resto.",
-  "tags": [
-   "presupuesto",
-   "revisión"
-  ],
-  "source": "Revisión periódica de presupuesto y metas escritas (Gollwitzer, 1999)"
- },
- "41": {
-  "hook": "El plan más barato es el que haces antes de salir de casa.",
-  "points": [
-   "Planear las comidas de la semana evita pedir a domicilio por hambre.",
-   "Decidir con hambre encarece el pedido y baja la calidad.",
-   "Una lista de la semana hace que la compra sea una sola y más barata."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Planear la semana cuesta menos",
-  "description_line": "Decidir antes, no con hambre.",
-  "tags": [
-   "comida",
-   "planificación"
-  ],
-  "source": "Planificación de comidas y efecto del hambre en la compra (Nisbett & Kanouse, 1969)"
- },
- "42": {
-  "hook": "Tirar comida es tirar billetes.",
-  "points": [
-   "Revisar el refrigerador antes de comprar evita comprar dos veces lo mismo.",
-   "Lo que se tira se pagó igual y no se usó.",
-   "Una lista basada en lo que ya tienes baja el gasto semanal sin comer menos."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "El refrigerador antes que la lista",
-  "description_line": "Lo que se tira ya se pagó.",
-  "tags": [
-   "comida",
-   "desperdicio"
-  ],
-  "source": "Inventario previo a la compra y reducción de desperdicio alimentario"
- },
- "43": {
-  "hook": "El café de todos los días explica por qué no alcanza.",
-  "points": [
-   "Un gasto pequeño repetido pesa más que uno grande aislado.",
-   "Sumado al año, el café diario es una cifra real.",
-   "Ver el total anual cambia la decisión más que el precio del día."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "El gasto hormiga, sumado al año",
-  "description_line": "Pequeño y diario pesa más.",
-  "tags": [
-   "gastos",
-   "café"
-  ],
-  "source": "Gastos hormiga y contabilidad mental (Thaler, 1985)"
- },
- "44": {
-  "hook": "Un reto de 7 días te muestra de qué eres capaz de ahorrar.",
-  "points": [
-   "Una semana sin gastos no esenciales da una cifra concreta.",
-   "Esa cifra es tu margen real, no una estimación.",
-   "Lo ahorrado va a un objetivo con nombre, no al gasto libre."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Siete días para saber tu margen",
-  "description_line": "Un reto corto da una cifra real.",
-  "tags": [
-   "reto",
-   "ahorro"
-  ],
-  "source": "Experimentos cortos y autoeficacia en el ahorro"
- },
- "45": {
-  "hook": "El día sin gasto es el gimnasio de tu dinero.",
-  "points": [
-   "Un día fijo a la semana sin gastar nada entrena la pausa.",
-   "Lo difícil es empezar; un solo día es un comienzo posible.",
-   "La repetición es lo que convierte la pausa en hábito."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Un día a la semana sin gastar",
-  "description_line": "La pausa se entrena.",
-  "tags": [
-   "hábitos",
-   "gastos"
-  ],
-  "source": "Formación de hábitos por repetición en contexto estable (Wood & Neal, 2007)"
- },
- "46": {
-  "hook": "Hay un número que deberías conocer antes de fin de mes.",
-  "points": [
-   "Tu gasto fijo total es el piso de tu presupuesto.",
-   "Suma renta, servicios, deudas y transporte antes de gastar el resto.",
-   "Saber ese piso evita el mes que se rompe a mitad."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Conoce tu gasto fijo",
-  "description_line": "El piso del presupuesto.",
-  "tags": [
-   "presupuesto",
-   "gastos fijos"
-  ],
-  "source": "Presupuesto base cero y gastos fijos"
- },
- "47": {
-  "hook": "Si no sabes cuánto gastas, gastas de más.",
-  "points": [
-   "Registrar cada gasto durante un mes cambia lo que gastas.",
-   "El solo hecho de medir reduce el gasto por impulso.",
-   "Al final del mes tienes datos, no impresiones."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Medir ya cambia el gasto",
-  "description_line": "El registro es el primer ahorro.",
-  "tags": [
-   "registro",
-   "gastos"
-  ],
-  "source": "Efecto de auto-monitoreo en el comportamiento"
- },
- "48": {
-  "hook": "Tu sueldo tiene tres trabajos y solo le das uno.",
-  "points": [
-   "Un reparto común es 50 por ciento vivir, 30 disfrutar, 20 crecer.",
-   "No es una regla, es un punto de partida para decidir.",
-   "Separar por trabajo evita que un mes se coma a los otros."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Tres trabajos para el mismo sueldo",
-  "description_line": "Vivir, disfrutar, crecer.",
-  "tags": [
-   "presupuesto",
-   "reparto"
-  ],
-  "source": "Regla 50/30/20 (Warren & Tyagi)"
- },
- "49": {
-  "hook": "La regla del 1% mejora tus finanzas sin dolor.",
-  "points": [
-   "Subir el ahorro un punto del ingreso cada mes casi no se nota.",
-   "En un año el cambio es grande y el esfuerzo pequeño.",
-   "Los cambios graduales se sostienen mejor que los drásticos."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Sube el ahorro un punto al mes",
-  "description_line": "Pequeño y sostenido.",
-  "tags": [
-   "ahorro",
-   "hábitos"
-  ],
-  "source": "Cambio gradual y adherencia a hábitos"
- },
- "50": {
-  "hook": "Ahorrar el cambio funciona mejor de lo que crees.",
-  "points": [
-   "Redondear cada compra y guardar la diferencia suma sin doler.",
-   "El dinero apartado se olvida y por eso se queda.",
-   "Al mes hay un monto real que no salió de ningún esfuerzo."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Guardar el cambio funciona",
-  "description_line": "Redondear y apartar.",
-  "tags": [
-   "ahorro",
-   "cambio"
-  ],
-  "source": "Contabilidad mental y cuentas separadas (Thaler, 1985)"
- },
- "51": {
-  "hook": "Un sobre con tu meta ahorra más que tu fuerza de voluntad.",
-  "points": [
-   "Un ahorro con nombre se cuida más que un ahorro genérico.",
-   "Ver la etiqueta de tu meta frena el gasto mejor que una cifra.",
-   "Separar por objetivo protege cada meta del resto."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Ponle nombre a tu ahorro",
-  "description_line": "La etiqueta protege el dinero.",
-  "tags": [
-   "ahorro",
-   "metas"
-  ],
-  "source": "Etiquetado de cuentas de ahorro (Soman & Cheema, 2001)"
- },
- "52": {
-  "hook": "La meta sin fecha es solo un deseo.",
-  "points": [
-   "Una meta necesita cantidad y fecha para dejar de ser deseo.",
-   "Dividirla entre semanas la convierte en una cifra por semana.",
-   "Una fecha cercana mueve más que una perfecta."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Meta con fecha o deseo",
-  "description_line": "Cantidad, fecha, semanas.",
-  "tags": [
-   "metas",
-   "ahorro"
-  ],
-  "source": "Intenciones de implementación y metas con plazo (Gollwitzer, 1999)"
- },
- "53": {
-  "hook": "Antes de ahorrar para lo que quieres, ahorra para lo que no esperas.",
-  "points": [
-   "Un fondo de emergencia cubre lo que llega sin aviso.",
-   "La meta inicial razonable es un mes de gastos fijos.",
-   "Sin ese colchón, cualquier imprevisto se paga con deuda cara."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Primero el fondo de emergencia",
-  "description_line": "Un mes de gastos, primero.",
-  "tags": [
-   "emergencia",
-   "ahorro"
-  ],
-  "source": "Fondo de emergencia y costo de la deuda cara"
- },
- "54": {
-  "hook": "El fondo de emergencia no se toca ni en ofertas.",
-  "points": [
-   "Define por escrito qué cuenta como emergencia y qué no.",
-   "Una oferta no es una emergencia; una llanta sí.",
-   "La regla escrita evita la discusión contigo mismo."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "Qué es una emergencia real",
-  "description_line": "La regla se escribe antes.",
-  "tags": [
-   "emergencia",
-   "reglas"
-  ],
-  "source": "Reglas previas y autocontrol (Gollwitzer, 1999)"
- },
- "55": {
-  "hook": "Una llanta ponchada no debería arruinar tu mes.",
-  "points": [
-   "Un colchón pequeño evita pagar el imprevisto con tarjeta.",
-   "La deuda cara convierte un gasto puntual en meses de pago.",
-   "Tener el monto apartado cambia el costo total del problema."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "El colchón que evita la deuda cara",
-  "description_line": "Puntual no tiene que volverse mensual.",
-  "tags": [
-   "emergencia",
-   "deuda"
-  ],
-  "source": "Costo del crédito revolvente frente a un fondo líquido"
- },
- "56": {
-  "hook": "La tarjeta no es el problema, el plan es el problema.",
-  "points": [
-   "La tarjeta cobra lo que ya decidiste gastar; el plan decide.",
-   "Usarla solo dentro del presupuesto evita el pago que crece.",
-   "Pagar el total cada mes es lo que la vuelve neutral."
-  ],
-  "cta": "Sigue para más hábitos de dinero.",
-  "title": "La tarjeta no es el problema",
-  "description_line": "El plan decide, no la tarjeta.",
-  "tags": [
-   "tarjeta",
-   "presupuesto"
-  ],
-  "source": "Uso de tarjeta dentro del presupuesto; costo del saldo revolvente"
- }
+  "27": {
+    "hook": "Hay un día del mes en que tu dinero desaparece sin que lo notes.",
+    "points": [
+      "Después de cobrar el dinero se siente abundante y el gasto se dispara.",
+      "Ese primer pico marca el ritmo de las semanas siguientes.",
+      "Separar una parte el mismo día del cobro cambia el mes entero."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "El día que se va tu dinero sin darte cuenta",
+    "description_line": "La primera semana después del cobro decide el mes.",
+    "tags": [
+      "presupuesto",
+      "dinero"
+    ],
+    "source": "Contabilidad mental y presupuestos por categorías (Thaler, 1985; Heath & Soll, 1996)"
+  },
+  "28": {
+    "hook": "Tres sobres pueden ordenar tu dinero mejor que una app.",
+    "points": [
+      "Un presupuesto funciona cuando el dinero está separado por destino.",
+      "Ver el monto de cada categoría frena el gasto más que una cifra mental.",
+      "Los sobres hacen visible lo que queda antes de gastarlo."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Por qué los sobres ordenan mejor que una app",
+    "description_line": "Separar por destino frena el gasto.",
+    "tags": [
+      "presupuesto",
+      "sobres"
+    ],
+    "source": "Presupuestos mentales y método de sobres (Heath & Soll, 1996)"
+  },
+  "29": {
+    "hook": "Este error con las suscripciones te cuesta un sueldo al año.",
+    "points": [
+      "Un cobro pequeño y automático deja de doler después del primer mes.",
+      "Por eso las suscripciones olvidadas sobreviven años.",
+      "Revisarlas una vez al mes recupera dinero que ya no usas."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "El costo invisible de las suscripciones",
+    "description_line": "Los cobros automáticos dejan de doler.",
+    "tags": [
+      "suscripciones",
+      "gastos"
+    ],
+    "source": "Depreciación del pago en cobros automáticos (Soman & Gourville, 2001)"
+  },
+  "30": {
+    "hook": "Revisar este recibo una vez al mes cambia todo.",
+    "points": [
+      "Los cobros duplicados y los errores de facturación pasan desapercibidos.",
+      "Sin revisión, el error se repite cada mes en silencio.",
+      "Diez minutos al mes bastan para encontrarlos."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Diez minutos que encuentran cobros duplicados",
+    "description_line": "Revisar el recibo una vez al mes.",
+    "tags": [
+      "recibos",
+      "revisión"
+    ],
+    "source": "Revisión periódica de estados de cuenta; errores de facturación recurrentes"
+  },
+  "31": {
+    "hook": "Tu carrito de compras necesita un tiempo de espera.",
+    "points": [
+      "El impulso de comprar se enfría si dejas pasar un día.",
+      "Lo que sigue pareciendo necesario después de esperar suele serlo.",
+      "El carrito guardado separa el deseo del gasto."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "La regla de esperar antes de comprar",
+    "description_line": "Un día de espera enfría el impulso.",
+    "tags": [
+      "compras",
+      "impulso"
+    ],
+    "source": "Regla de espera de 24-48 horas; investigación sobre compras impulsivas"
+  },
+  "32": {
+    "hook": "Comprar con hambre tiene un precio oculto.",
+    "points": [
+      "El hambre cambia lo que compras, no solo cuánto.",
+      "Con hambre el carrito se llena de cosas que no estaban en la lista.",
+      "Comer antes y llevar lista cerrada baja el total."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "El precio oculto de comprar con hambre",
+    "description_line": "El hambre decide el carrito.",
+    "tags": [
+      "supermercado",
+      "hambre"
+    ],
+    "source": "Efecto del hambre en las decisiones de compra (Nisbett & Kanouse, 1969; Xu et al., 2015)"
+  },
+  "33": {
+    "hook": "La lista de compras no es para acordarte, es para protegerte.",
+    "points": [
+      "Una lista cerrada decide antes de entrar a la tienda.",
+      "Cada pasillo de más es una decisión más que puedes perder.",
+      "La lista protege el plan cuando el entorno empuja a comprar."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "La lista de compras como protección",
+    "description_line": "Decidir antes de entrar a la tienda.",
+    "tags": [
+      "lista",
+      "supermercado"
+    ],
+    "source": "Intenciones de implementación y planificación previa (Gollwitzer, 1999)",
+    "format": "myth_bust"
+  },
+  "34": {
+    "hook": "El precio grande no es el precio que importa.",
+    "points": [
+      "Comparar precio por kilo o por litro muestra el costo real.",
+      "El paquete más grande no siempre sale más barato.",
+      "La etiqueta por unidad existe justo para eso."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Mira el precio por kilo, no el del paquete",
+    "description_line": "El costo real está en la etiqueta por unidad.",
+    "tags": [
+      "precios",
+      "comparación"
+    ],
+    "source": "Investigación sobre precios unitarios y comparación de precios",
+    "close": "Y esa etiqueta pequeña decide más de lo que parece.",
+    "format": "myth_bust"
+  },
+  "35": {
+    "hook": "Pagas más por el mismo producto solo por el empaque.",
+    "points": [
+      "Las marcas propias suelen salir del mismo tipo de planta que las famosas.",
+      "En pruebas a ciegas mucha gente no distingue una de otra.",
+      "Comparar el contenido y el precio por unidad decide mejor que la etiqueta."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "El empaque no cambia el producto",
+    "description_line": "Mismo contenido, distinto precio.",
+    "tags": [
+      "marcas",
+      "precios"
+    ],
+    "source": "Estudios de prueba a ciegas entre marca propia y marca líder; comparación por unidad",
+    "close": "Ese sobreprecio tiene otra cara que casi nadie mira.",
+    "sources": [
+      {
+        "publisher": "Sloan Management Review",
+        "title": "When Do Private Labels Succeed? (Hoch & Banerji)",
+        "year": "1993",
+        "supports": "Las marcas propias suelen salir del mismo tipo de planta que las famosas."
+      },
+      {
+        "publisher": "Journal of Marketing",
+        "title": "Extrinsic and Intrinsic Cue Effects on Perceptions of Store Brand Quality (Richardson, Dick & Jain)",
+        "year": "1994",
+        "supports": "En pruebas a ciegas mucha gente no distingue una de otra."
+      },
+      {
+        "publisher": "Sloan Management Review",
+        "title": "When Do Private Labels Succeed? (Hoch & Banerji)",
+        "year": "1993",
+        "supports": "Comparar el contenido y el precio por unidad decide mejor que la etiqueta."
+      }
+    ]
+  },
+  "36": {
+    "hook": "Hay una pregunta de dos segundos que frena casi cualquier compra.",
+    "points": [
+      "Pregúntate si lo comprarías aunque nadie lo viera.",
+      "Cuando la compra busca aprobación ajena, la respuesta suele ser no.",
+      "Esa pausa separa el deseo de mostrar del deseo real."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "La pregunta que frena la compra",
+    "description_line": "Comprarías esto si nadie lo viera.",
+    "tags": [
+      "compras",
+      "impulso"
+    ],
+    "source": "Efecto de la visibilidad social en la elección (Ratner & Kahn, 2002)",
+    "close": "Pero esa pausa no sirve si la oferta ya te convenció.",
+    "sources": [
+      {
+        "publisher": "Journal of Marketing",
+        "title": "Signaling Status with Luxury Goods: The Role of Brand Prominence (Han, Nunes & Dreze)",
+        "year": "2010",
+        "supports": "Pregúntate si lo comprarías aunque nadie lo viera."
+      },
+      {
+        "publisher": "Journal of Marketing",
+        "title": "Signaling Status with Luxury Goods: The Role of Brand Prominence (Han, Nunes & Dreze)",
+        "year": "2010",
+        "supports": "Cuando la compra busca aprobación ajena, la respuesta suele ser no."
+      },
+      {
+        "publisher": "Journal of Marketing",
+        "title": "The Effects of Price-Comparison Advertising on Buyers' Perceptions (Grewal, Monroe & Krishnan)",
+        "year": "1998",
+        "supports": "Esa pausa separa el deseo de mostrar del deseo real."
+      }
+    ],
+    "format": "mini_experiment"
+  },
+  "37": {
+    "hook": "Comprar algo en oferta que no necesitas no es ahorrar.",
+    "points": [
+      "Un descuento sobre algo que no usabas es gasto, no ahorro.",
+      "El precio tachado hace que el cerebro lo lea como ganancia.",
+      "La pregunta útil es si lo comprarías al precio normal."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "La oferta que sale más cara",
+    "description_line": "El descuento como gasto disfrazado.",
+    "tags": [
+      "ofertas",
+      "gastos"
+    ],
+    "source": "Efecto de anclaje del precio de referencia en la percepción de oferta",
+    "close": "Y el descuento no es la única trampa que se siente como ganancia.",
+    "sources": [
+      {
+        "publisher": "Journal of Marketing",
+        "title": "Signaling Status with Luxury Goods: The Role of Brand Prominence (Han, Nunes & Dreze)",
+        "year": "2010",
+        "supports": "Un descuento sobre algo que no usabas es gasto, no ahorro."
+      },
+      {
+        "publisher": "Journal of Marketing",
+        "title": "Signaling Status with Luxury Goods: The Role of Brand Prominence (Han, Nunes & Dreze)",
+        "year": "2010",
+        "supports": "El precio tachado hace que el cerebro lo lea como ganancia."
+      },
+      {
+        "publisher": "Journal of Marketing",
+        "title": "The Effects of Price-Comparison Advertising on Buyers' Perceptions (Grewal, Monroe & Krishnan)",
+        "year": "1998",
+        "supports": "La pregunta útil es si lo comprarías al precio normal."
+      }
+    ],
+    "format": "myth_bust"
+  },
+  "38": {
+    "hook": "Tu teléfono tiene un botón que te hace gastar sin pensar.",
+    "points": [
+      "Una tarjeta guardada elimina la pausa entre querer y pagar.",
+      "Cada paso extra de fricción reduce la compra por impulso.",
+      "Borrar los datos guardados convierte una compra de un toque en una decisión."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Añade fricción y gastas menos",
+    "description_line": "Un toque menos de fricción, un gasto más.",
+    "tags": [
+      "compras",
+      "fricción"
+    ],
+    "source": "Fricción en la decisión de compra y compra por impulso en línea"
+  },
+  "39": {
+    "hook": "Las notificaciones de tiendas son vendedores en tu bolsillo.",
+    "points": [
+      "Cada aviso crea una ocasión de compra que no tenías.",
+      "Apagar las notificaciones baja el gasto sin cambiar tus ingresos.",
+      "Darse de baja de los correos de tienda corta el mismo efecto por email."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Apaga al vendedor de tu bolsillo",
+    "description_line": "Las notificaciones crean la ocasión de gastar.",
+    "tags": [
+      "notificaciones",
+      "gastos"
+    ],
+    "source": "Marketing por notificaciones y compra por impulso"
+  },
+  "40": {
+    "hook": "Una noche al mes puede salvar tu presupuesto.",
+    "points": [
+      "Revisar gastos una vez al mes encuentra lo que el día a día esconde.",
+      "Ver los pagos próximos evita el cargo que llega sin aviso.",
+      "Una meta escrita para el mes hace que el resto de decisiones sea más fácil."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "La noche de finanzas mensual",
+    "description_line": "Una revisión al mes ordena el resto.",
+    "tags": [
+      "presupuesto",
+      "revisión"
+    ],
+    "source": "Revisión periódica de presupuesto y metas escritas (Gollwitzer, 1999)"
+  },
+  "41": {
+    "hook": "El plan más barato es el que haces antes de salir de casa.",
+    "points": [
+      "Planear las comidas de la semana evita pedir a domicilio por hambre.",
+      "Decidir con hambre encarece el pedido y baja la calidad.",
+      "Una lista de la semana hace que la compra sea una sola y más barata."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Planear la semana cuesta menos",
+    "description_line": "Decidir antes, no con hambre.",
+    "tags": [
+      "comida",
+      "planificación"
+    ],
+    "source": "Planificación de comidas y efecto del hambre en la compra (Nisbett & Kanouse, 1969)"
+  },
+  "42": {
+    "hook": "Tirar comida es tirar billetes.",
+    "points": [
+      "Revisar el refrigerador antes de comprar evita comprar dos veces lo mismo.",
+      "Lo que se tira se pagó igual y no se usó.",
+      "Una lista basada en lo que ya tienes baja el gasto semanal sin comer menos."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "El refrigerador antes que la lista",
+    "description_line": "Lo que se tira ya se pagó.",
+    "tags": [
+      "comida",
+      "desperdicio"
+    ],
+    "source": "Inventario previo a la compra y reducción de desperdicio alimentario"
+  },
+  "43": {
+    "hook": "El café de todos los días explica por qué no alcanza.",
+    "points": [
+      "Un gasto pequeño repetido pesa más que uno grande aislado.",
+      "Sumado al año, el café diario es una cifra real.",
+      "Ver el total anual cambia la decisión más que el precio del día."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "El gasto hormiga, sumado al año",
+    "description_line": "Pequeño y diario pesa más.",
+    "tags": [
+      "gastos",
+      "café"
+    ],
+    "source": "Gastos hormiga y contabilidad mental (Thaler, 1985)",
+    "format": "myth_bust"
+  },
+  "44": {
+    "hook": "Un reto de 7 días te muestra de qué eres capaz de ahorrar.",
+    "points": [
+      "Una semana sin gastos no esenciales da una cifra concreta.",
+      "Esa cifra es tu margen real, no una estimación.",
+      "Lo ahorrado va a un objetivo con nombre, no al gasto libre."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Siete días para saber tu margen",
+    "description_line": "Un reto corto da una cifra real.",
+    "tags": [
+      "reto",
+      "ahorro"
+    ],
+    "source": "Experimentos cortos y autoeficacia en el ahorro"
+  },
+  "45": {
+    "hook": "El día sin gasto es el gimnasio de tu dinero.",
+    "points": [
+      "Un día fijo a la semana sin gastar nada entrena la pausa.",
+      "Lo difícil es empezar; un solo día es un comienzo posible.",
+      "La repetición es lo que convierte la pausa en hábito."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Un día a la semana sin gastar",
+    "description_line": "La pausa se entrena.",
+    "tags": [
+      "hábitos",
+      "gastos"
+    ],
+    "source": "Formación de hábitos por repetición en contexto estable (Wood & Neal, 2007)"
+  },
+  "46": {
+    "hook": "Hay un número que deberías conocer antes de fin de mes.",
+    "points": [
+      "Tu gasto fijo total es el piso de tu presupuesto.",
+      "Suma renta, servicios, deudas y transporte antes de gastar el resto.",
+      "Saber ese piso evita el mes que se rompe a mitad."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Conoce tu gasto fijo",
+    "description_line": "El piso del presupuesto.",
+    "tags": [
+      "presupuesto",
+      "gastos fijos"
+    ],
+    "source": "Presupuesto base cero y gastos fijos"
+  },
+  "47": {
+    "hook": "Si no sabes cuánto gastas, gastas de más.",
+    "points": [
+      "Registrar cada gasto durante un mes cambia lo que gastas.",
+      "El solo hecho de medir reduce el gasto por impulso.",
+      "Al final del mes tienes datos, no impresiones."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Medir ya cambia el gasto",
+    "description_line": "El registro es el primer ahorro.",
+    "tags": [
+      "registro",
+      "gastos"
+    ],
+    "source": "Efecto de auto-monitoreo en el comportamiento"
+  },
+  "48": {
+    "hook": "Tu sueldo tiene tres trabajos y solo le das uno.",
+    "points": [
+      "Un reparto común es 50 por ciento vivir, 30 disfrutar, 20 crecer.",
+      "No es una regla, es un punto de partida para decidir.",
+      "Separar por trabajo evita que un mes se coma a los otros."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Tres trabajos para el mismo sueldo",
+    "description_line": "Vivir, disfrutar, crecer.",
+    "tags": [
+      "presupuesto",
+      "reparto"
+    ],
+    "source": "Regla 50/30/20 (Warren & Tyagi)"
+  },
+  "49": {
+    "hook": "La regla del 1% mejora tus finanzas sin dolor.",
+    "points": [
+      "Subir el ahorro un punto del ingreso cada mes casi no se nota.",
+      "En un año el cambio es grande y el esfuerzo pequeño.",
+      "Los cambios graduales se sostienen mejor que los drásticos."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Sube el ahorro un punto al mes",
+    "description_line": "Pequeño y sostenido.",
+    "tags": [
+      "ahorro",
+      "hábitos"
+    ],
+    "source": "Cambio gradual y adherencia a hábitos"
+  },
+  "50": {
+    "hook": "Ahorrar el cambio funciona mejor de lo que crees.",
+    "points": [
+      "Redondear cada compra y guardar la diferencia suma sin doler.",
+      "El dinero apartado se olvida y por eso se queda.",
+      "Al mes hay un monto real que no salió de ningún esfuerzo."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Guardar el cambio funciona",
+    "description_line": "Redondear y apartar.",
+    "tags": [
+      "ahorro",
+      "cambio"
+    ],
+    "source": "Contabilidad mental y cuentas separadas (Thaler, 1985)"
+  },
+  "51": {
+    "hook": "Un sobre con tu meta ahorra más que tu fuerza de voluntad.",
+    "points": [
+      "Un ahorro con nombre se cuida más que un ahorro genérico.",
+      "Ver la etiqueta de tu meta frena el gasto mejor que una cifra.",
+      "Separar por objetivo protege cada meta del resto."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Ponle nombre a tu ahorro",
+    "description_line": "La etiqueta protege el dinero.",
+    "tags": [
+      "ahorro",
+      "metas"
+    ],
+    "source": "Etiquetado de cuentas de ahorro (Soman & Cheema, 2001)"
+  },
+  "52": {
+    "hook": "La meta sin fecha es solo un deseo.",
+    "points": [
+      "Una meta necesita cantidad y fecha para dejar de ser deseo.",
+      "Dividirla entre semanas la convierte en una cifra por semana.",
+      "Una fecha cercana mueve más que una perfecta."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Meta con fecha o deseo",
+    "description_line": "Cantidad, fecha, semanas.",
+    "tags": [
+      "metas",
+      "ahorro"
+    ],
+    "source": "Intenciones de implementación y metas con plazo (Gollwitzer, 1999)"
+  },
+  "53": {
+    "hook": "Antes de ahorrar para lo que quieres, ahorra para lo que no esperas.",
+    "points": [
+      "Un fondo de emergencia cubre lo que llega sin aviso.",
+      "La meta inicial razonable es un mes de gastos fijos.",
+      "Sin ese colchón, cualquier imprevisto se paga con deuda cara."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Primero el fondo de emergencia",
+    "description_line": "Un mes de gastos, primero.",
+    "tags": [
+      "emergencia",
+      "ahorro"
+    ],
+    "source": "Fondo de emergencia y costo de la deuda cara"
+  },
+  "54": {
+    "hook": "El fondo de emergencia no se toca ni en ofertas.",
+    "points": [
+      "Define por escrito qué cuenta como emergencia y qué no.",
+      "Una oferta no es una emergencia; una llanta sí.",
+      "La regla escrita evita la discusión contigo mismo."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "Qué es una emergencia real",
+    "description_line": "La regla se escribe antes.",
+    "tags": [
+      "emergencia",
+      "reglas"
+    ],
+    "source": "Reglas previas y autocontrol (Gollwitzer, 1999)"
+  },
+  "55": {
+    "hook": "Una llanta ponchada no debería arruinar tu mes.",
+    "points": [
+      "Un colchón pequeño evita pagar el imprevisto con tarjeta.",
+      "La deuda cara convierte un gasto puntual en meses de pago.",
+      "Tener el monto apartado cambia el costo total del problema."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "El colchón que evita la deuda cara",
+    "description_line": "Puntual no tiene que volverse mensual.",
+    "tags": [
+      "emergencia",
+      "deuda"
+    ],
+    "source": "Costo del crédito revolvente frente a un fondo líquido"
+  },
+  "56": {
+    "hook": "La tarjeta no es el problema, el plan es el problema.",
+    "points": [
+      "La tarjeta cobra lo que ya decidiste gastar; el plan decide.",
+      "Usarla solo dentro del presupuesto evita el pago que crece.",
+      "Pagar el total cada mes es lo que la vuelve neutral."
+    ],
+    "cta": "Sigue para más hábitos de dinero.",
+    "title": "La tarjeta no es el problema",
+    "description_line": "El plan decide, no la tarjeta.",
+    "tags": [
+      "tarjeta",
+      "presupuesto"
+    ],
+    "source": "Uso de tarjeta dentro del presupuesto; costo del saldo revolvente"
+  }
 }
