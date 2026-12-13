@@ -404,5 +404,18 @@
     "at": "2026-12-13T05:07:29.180373",
     "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-RCMLfdvtzcg/RCMLfdvtzcg.mp4",
     "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-RCMLfdvtzcg/caption.json"
+  },
+  {
+    "idea": 35,
+    "style": "classic_manga",
+    "hook": "Pagas m\u00e1s por el mismo producto solo por el empaque.",
+    "title": "El empaque no cambia el producto",
+    "video_id": "Oi77TH5ExTM",
+    "url": "https://youtube.com/shorts/Oi77TH5ExTM",
+    "format": "tres puntos con fuente",
+    "script_hash": "052fadbb8cde66dc",
+    "at": "2026-12-13T12:08:25.309229",
+    "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-Oi77TH5ExTM/Oi77TH5ExTM.mp4",
+    "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-Oi77TH5ExTM/caption.json"
   }
 ]
