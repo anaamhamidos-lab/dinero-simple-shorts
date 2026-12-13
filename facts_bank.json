@@ -347,7 +347,21 @@
       "comida",
       "planificación"
     ],
-    "source": "Planificación de comidas y efecto del hambre en la compra (Nisbett & Kanouse, 1969)"
+    "source": "Planificación de comidas y efecto del hambre en la compra (Nisbett & Kanouse, 1969)",
+    "sources": [
+      {
+        "publisher": "Appetite",
+        "title": "Domestic food practices: A study of food management behaviors and the role of food preparation planning in reducing waste",
+        "year": "2017",
+        "supports": "Planear las comidas de la semana evita pedir a domicilio por hambre."
+      },
+      {
+        "publisher": "Organizational Behavior and Human Decision Processes",
+        "title": "Predicting Hunger: The Effects of Appetite and Delay on Choice (Read & van Leeuwen)",
+        "year": "1998",
+        "supports": "Decidir con hambre encarece el pedido y baja la calidad."
+      }
+    ]
   },
   "42": {
     "hook": "Tirar comida es tirar billetes.",
@@ -363,7 +377,21 @@
       "comida",
       "desperdicio"
     ],
-    "source": "Inventario previo a la compra y reducción de desperdicio alimentario"
+    "source": "Inventario previo a la compra y reducción de desperdicio alimentario",
+    "sources": [
+      {
+        "publisher": "Journal of Cleaner Production",
+        "title": "Food waste matters: A systematic review of household food waste practices and their policy implications",
+        "year": "2018",
+        "supports": "Lo que se tira se pagó igual y no se usó."
+      },
+      {
+        "publisher": "Appetite",
+        "title": "Domestic food practices: A study of food management behaviors and the role of food preparation planning in reducing waste",
+        "year": "2017",
+        "supports": "Revisar el refrigerador antes de comprar evita comprar dos veces lo mismo."
+      }
+    ]
   },
   "43": {
     "hook": "El café de todos los días explica por qué no alcanza.",
