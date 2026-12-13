@@ -172,6 +172,22 @@ def loop_gate(hook, text):
                            % sorted(overlap)[0])
 
 
+def sources_block(entry_id, entry, label="Fuentes:"):
+    """Every shipped entry names the source behind each claim, with the sentence it supports.
+    An entry with no sources does not ship."""
+    src = entry.get("sources") or []
+    if not src:
+        raise RuntimeError("bank entry %s has no sources; an unsourced entry does not ship" % entry_id)
+    lines = [label]
+    for s in src:
+        for k in ("publisher", "title", "year", "supports"):
+            if not str(s.get(k) or "").strip():
+                raise RuntimeError("bank entry %s has a source missing %s" % (entry_id, k))
+        lines.append('- %s, "%s" (%s). Supports: "%s"' % (s["publisher"].strip(), s["title"].strip(),
+                                                          str(s["year"]).strip(), s["supports"].strip()))
+    return "\n".join(lines)
+
+
 def template_script(idea: dict):
     """Deterministic script from the curated facts bank: no network, no key, no rate limits.
     Every point comes from a sourced bank entry; nothing is invented here."""
@@ -190,9 +206,11 @@ def template_script(idea: dict):
     body = " ".join(points)
     text = f"{hook} {body} {cta}".strip()
     loop_gate(hook, text)
+    desc = (e.get("description_line") or "").strip()
+    desc = (desc + "\n\n" + sources_block(idea.get("id"), e)).strip()
     return {"hook": hook, "body": body, "cta": cta, "text": text,
             "title": e.get("title") or hook.rstrip("."),
-            "description_line": e.get("description_line", ""),
+            "description_line": desc,
             "tags": e.get("tags", []),
             "visual_queries": e.get("visual_queries") or idea.get("visual_queries") or ["dinero", "ciudad de noche", "persona pensando"],
             "format": "tres puntos con fuente", "source": e.get("source", "")}
@@ -211,4 +229,5 @@ def generate(idea: dict, recent_titles: list[str]) -> dict:
         print("script source: facts bank entry", idea.get("id"), "|", s.get("source", ""), flush=True)
         return s
     raise RuntimeError("No facts bank entry for idea %s and the LLM did not answer" % idea.get("id"))
+
 
