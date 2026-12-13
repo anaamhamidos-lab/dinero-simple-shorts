@@ -143,7 +143,27 @@
    "precios"
   ],
   "source": "Estudios de prueba a ciegas entre marca propia y marca líder; comparación por unidad",
-  "close": "Ese sobreprecio tiene otra cara que casi nadie mira."
+  "close": "Ese sobreprecio tiene otra cara que casi nadie mira.",
+  "sources": [
+   {
+    "publisher": "Sloan Management Review",
+    "title": "When Do Private Labels Succeed? (Hoch & Banerji)",
+    "year": "1993",
+    "supports": "Las marcas propias suelen salir del mismo tipo de planta que las famosas."
+   },
+   {
+    "publisher": "Journal of Marketing",
+    "title": "Extrinsic and Intrinsic Cue Effects on Perceptions of Store Brand Quality (Richardson, Dick & Jain)",
+    "year": "1994",
+    "supports": "En pruebas a ciegas mucha gente no distingue una de otra."
+   },
+   {
+    "publisher": "Sloan Management Review",
+    "title": "When Do Private Labels Succeed? (Hoch & Banerji)",
+    "year": "1993",
+    "supports": "Comparar el contenido y el precio por unidad decide mejor que la etiqueta."
+   }
+  ]
  },
  "36": {
   "hook": "Hay una pregunta de dos segundos que frena casi cualquier compra.",
@@ -160,7 +180,27 @@
    "impulso"
   ],
   "source": "Efecto de la visibilidad social en la elección (Ratner & Kahn, 2002)",
-  "close": "Pero esa pausa no sirve si la oferta ya te convenció."
+  "close": "Pero esa pausa no sirve si la oferta ya te convenció.",
+  "sources": [
+   {
+    "publisher": "Journal of Marketing",
+    "title": "Signaling Status with Luxury Goods: The Role of Brand Prominence (Han, Nunes & Dreze)",
+    "year": "2010",
+    "supports": "Pregúntate si lo comprarías aunque nadie lo viera."
+   },
+   {
+    "publisher": "Journal of Marketing",
+    "title": "Signaling Status with Luxury Goods: The Role of Brand Prominence (Han, Nunes & Dreze)",
+    "year": "2010",
+    "supports": "Cuando la compra busca aprobación ajena, la respuesta suele ser no."
+   },
+   {
+    "publisher": "Journal of Marketing",
+    "title": "The Effects of Price-Comparison Advertising on Buyers' Perceptions (Grewal, Monroe & Krishnan)",
+    "year": "1998",
+    "supports": "Esa pausa separa el deseo de mostrar del deseo real."
+   }
+  ]
  },
  "37": {
   "hook": "Comprar algo en oferta que no necesitas no es ahorrar.",
@@ -177,7 +217,27 @@
    "gastos"
   ],
   "source": "Efecto de anclaje del precio de referencia en la percepción de oferta",
-  "close": "Y el descuento no es la única trampa que se siente como ganancia."
+  "close": "Y el descuento no es la única trampa que se siente como ganancia.",
+  "sources": [
+   {
+    "publisher": "Journal of Marketing",
+    "title": "Signaling Status with Luxury Goods: The Role of Brand Prominence (Han, Nunes & Dreze)",
+    "year": "2010",
+    "supports": "Un descuento sobre algo que no usabas es gasto, no ahorro."
+   },
+   {
+    "publisher": "Journal of Marketing",
+    "title": "Signaling Status with Luxury Goods: The Role of Brand Prominence (Han, Nunes & Dreze)",
+    "year": "2010",
+    "supports": "El precio tachado hace que el cerebro lo lea como ganancia."
+   },
+   {
+    "publisher": "Journal of Marketing",
+    "title": "The Effects of Price-Comparison Advertising on Buyers' Perceptions (Grewal, Monroe & Krishnan)",
+    "year": "1998",
+    "supports": "La pregunta útil es si lo comprarías al precio normal."
+   }
+  ]
  },
  "38": {
   "hook": "Tu teléfono tiene un botón que te hace gastar sin pensar.",
@@ -193,8 +253,7 @@
    "compras",
    "fricción"
   ],
-  "source": "Fricción en la decisión de compra y compra por impulso en línea",
-  "close": "Y lo que ese botón activa llega casi siempre por la misma puerta."
+  "source": "Fricción en la decisión de compra y compra por impulso en línea"
  },
  "39": {
   "hook": "Las notificaciones de tiendas son vendedores en tu bolsillo.",
@@ -210,8 +269,7 @@
    "notificaciones",
    "gastos"
   ],
-  "source": "Marketing por notificaciones y compra por impulso",
-  "close": "Pero apagar esa puerta no sirve sin una revisión que la sostenga."
+  "source": "Marketing por notificaciones y compra por impulso"
  },
  "40": {
   "hook": "Una noche al mes puede salvar tu presupuesto.",
@@ -227,8 +285,7 @@
    "presupuesto",
    "revisión"
   ],
-  "source": "Revisión periódica de presupuesto y metas escritas (Gollwitzer, 1999)",
-  "close": "Y esa misma revisión es la que hace que salir no te cueste de más."
+  "source": "Revisión periódica de presupuesto y metas escritas (Gollwitzer, 1999)"
  },
  "41": {
   "hook": "El plan más barato es el que haces antes de salir de casa.",
@@ -244,8 +301,7 @@
    "comida",
    "planificación"
   ],
-  "source": "Planificación de comidas y efecto del hambre en la compra (Nisbett & Kanouse, 1969)",
-  "close": "Porque el gasto que más se escapa no empieza en la calle, empieza en la nevera."
+  "source": "Planificación de comidas y efecto del hambre en la compra (Nisbett & Kanouse, 1969)"
  },
  "42": {
   "hook": "Tirar comida es tirar billetes.",
@@ -261,8 +317,7 @@
    "comida",
    "desperdicio"
   ],
-  "source": "Inventario previo a la compra y reducción de desperdicio alimentario",
-  "close": "Y hay un gasto diario que casi nadie pone en esa lista."
+  "source": "Inventario previo a la compra y reducción de desperdicio alimentario"
  },
  "43": {
   "hook": "El café de todos los días explica por qué no alcanza.",
@@ -278,8 +333,7 @@
    "gastos",
    "café"
   ],
-  "source": "Gastos hormiga y contabilidad mental (Thaler, 1985)",
-  "close": "Y el café no es lo único que se repite cada mañana."
+  "source": "Gastos hormiga y contabilidad mental (Thaler, 1985)"
  },
  "44": {
   "hook": "Un reto de 7 días te muestra de qué eres capaz de ahorrar.",
