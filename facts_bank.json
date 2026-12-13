@@ -125,7 +125,8 @@
    "precios",
    "comparación"
   ],
-  "source": "Investigación sobre precios unitarios y comparación de precios"
+  "source": "Investigación sobre precios unitarios y comparación de precios",
+  "close": "Y esa etiqueta pequeña decide más de lo que parece."
  },
  "35": {
   "hook": "Pagas más por el mismo producto solo por el empaque.",
@@ -141,7 +142,8 @@
    "marcas",
    "precios"
   ],
-  "source": "Estudios de prueba a ciegas entre marca propia y marca líder; comparación por unidad"
+  "source": "Estudios de prueba a ciegas entre marca propia y marca líder; comparación por unidad",
+  "close": "Ese sobreprecio tiene otra cara que casi nadie mira."
  },
  "36": {
   "hook": "Hay una pregunta de dos segundos que frena casi cualquier compra.",
@@ -157,7 +159,8 @@
    "compras",
    "impulso"
   ],
-  "source": "Efecto de la visibilidad social en la elección (Ratner & Kahn, 2002)"
+  "source": "Efecto de la visibilidad social en la elección (Ratner & Kahn, 2002)",
+  "close": "Pero esa pausa no sirve si la oferta ya te convenció."
  },
  "37": {
   "hook": "Comprar algo en oferta que no necesitas no es ahorrar.",
@@ -173,7 +176,8 @@
    "ofertas",
    "gastos"
   ],
-  "source": "Efecto de anclaje del precio de referencia en la percepción de oferta"
+  "source": "Efecto de anclaje del precio de referencia en la percepción de oferta",
+  "close": "Y el descuento no es la única trampa que se siente como ganancia."
  },
  "38": {
   "hook": "Tu teléfono tiene un botón que te hace gastar sin pensar.",
