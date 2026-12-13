@@ -417,5 +417,18 @@
     "at": "2026-12-13T12:08:25.309229",
     "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-Oi77TH5ExTM/Oi77TH5ExTM.mp4",
     "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-Oi77TH5ExTM/caption.json"
+  },
+  {
+    "idea": 36,
+    "style": "rainbow_toon",
+    "hook": "Hay una pregunta de dos segundos que frena casi cualquier compra.",
+    "title": "La pregunta que frena la compra",
+    "video_id": "nvg1xbI_aT4",
+    "url": "https://youtube.com/shorts/nvg1xbI_aT4",
+    "format": "tres puntos con fuente",
+    "script_hash": "13d7e4ea1b4b4b51",
+    "at": "2026-12-13T18:05:26.779322",
+    "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-nvg1xbI_aT4/nvg1xbI_aT4.mp4",
+    "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-nvg1xbI_aT4/caption.json"
   }
 ]
