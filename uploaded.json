@@ -391,5 +391,18 @@
     "at": "2026-12-12T21:06:12.264527",
     "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-ODspijdbU3o/ODspijdbU3o.mp4",
     "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-ODspijdbU3o/caption.json"
+  },
+  {
+    "idea": 34,
+    "style": "flat_shapes",
+    "hook": "El precio grande no es el precio que importa.",
+    "title": "Mira el precio por kilo, no el del paquete",
+    "video_id": "RCMLfdvtzcg",
+    "url": "https://youtube.com/shorts/RCMLfdvtzcg",
+    "format": "tres puntos con fuente",
+    "script_hash": "87d88471ff8ac5a1",
+    "at": "2026-12-13T05:07:29.180373",
+    "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-RCMLfdvtzcg/RCMLfdvtzcg.mp4",
+    "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-RCMLfdvtzcg/caption.json"
   }
 ]
