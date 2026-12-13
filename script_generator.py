@@ -153,6 +153,25 @@ def _generate_llm(idea: dict, recent_titles: list[str]) -> dict:
 BANK_PATH = "facts_bank.json"
 
 
+def _shingles(s, n=3):
+    w = [x for x in re.sub(r"[^a-z0-9áéíóúñü ]", " ", (s or "").lower()).split() if x]
+    return {" ".join(w[i:i + n]) for i in range(max(len(w) - n + 1, 0))}
+
+
+def loop_gate(hook, text):
+    """On loop the viewer hears the last line and then the first line back to back.
+    Reject a last line that repeats a phrase from the opening: it reads as a stutter,
+    not a continuation."""
+    parts = [p for p in re.split(r"(?<=[.!?])\s+", (text or "").strip()) if p.strip()]
+    if not parts:
+        raise RuntimeError("loop gate: empty script")
+    last = parts[-1]
+    overlap = _shingles(hook) & _shingles(last)
+    if overlap:
+        raise RuntimeError("loop gate: last line repeats the opening (%r); rewrite the close so it hands off"
+                           % sorted(overlap)[0])
+
+
 def template_script(idea: dict):
     """Deterministic script from the curated facts bank: no network, no key, no rate limits.
     Every point comes from a sourced bank entry; nothing is invented here."""
@@ -167,9 +186,10 @@ def template_script(idea: dict):
     if len(points) < 3:
         return None
     hook = (e.get("hook") or idea.get("hook") or "").strip()
-    cta = (e.get("cta") or "Sigue para mas habitos de dinero.").strip()
+    cta = (e.get("close") or e.get("cta") or "Sigue para más hábitos de dinero.").strip()
     body = " ".join(points)
     text = f"{hook} {body} {cta}".strip()
+    loop_gate(hook, text)
     return {"hook": hook, "body": body, "cta": cta, "text": text,
             "title": e.get("title") or hook.rstrip("."),
             "description_line": e.get("description_line", ""),
@@ -191,3 +211,4 @@ def generate(idea: dict, recent_titles: list[str]) -> dict:
         print("script source: facts bank entry", idea.get("id"), "|", s.get("source", ""), flush=True)
         return s
     raise RuntimeError("No facts bank entry for idea %s and the LLM did not answer" % idea.get("id"))
+
