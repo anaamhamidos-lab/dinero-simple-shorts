@@ -6,7 +6,7 @@ from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
 
-GUIDE_URL = "https://adsnow.gumroad.com/l/7-income-streams-guide?utm_source=youtube_dinero"  # first line of every description
+GUIDE_URL = "https://adsnow.gumroad.com/l/7-income-streams-guide?utm_source=youtube_dinero"  # last line before the hashtags, never the first line
 
 
 def service():
@@ -25,14 +25,15 @@ def upload(video, thumb, meta, privacy=None, shorts=True):
         title = (title[:80] + " #shorts").strip()
     if shorts:
         tags = list(dict.fromkeys(meta.get("tags", []) + ["finanzas personales", "ahorro", "dinero", "habitos de dinero", "educacion financiera", "shorts"]))
-        desc = (f"{meta['description_line']}\nSigue el canal para m\u00e1s h\u00e1bitos de dinero simples.\n\n"
+        desc = (f"{meta['description_line']}\n\nSigue el canal para m\u00e1s h\u00e1bitos de dinero simples.\n\n"
                 "#dinero #finanzaspersonales #ahorro #habitosdedinero #shorts")
     else:
         tags = list(dict.fromkeys(meta.get("tags", []) + ["finanzas personales", "ahorro", "dinero", "habitos de dinero", "educacion financiera"]))
-        desc = (f"{meta['description_line']}\nSigue el canal para m\u00e1s h\u00e1bitos de dinero simples.\n\n"
+        desc = (f"{meta['description_line']}\n\nSigue el canal para m\u00e1s h\u00e1bitos de dinero simples.\n\n"
                 "#dinero #finanzaspersonales #ahorro #habitosdedinero")
     desc = desc.replace("\n\n#dinero", "\n\nContenido educativo, no es asesoria financiera.\n\n#dinero", 1)
-    desc = "Guía en inglés:\n" + GUIDE_URL + "\n\n" + desc
+    # guide link goes last, just above the hashtags: the description opens with the video's own line and its sources
+    desc = desc.replace("\n\n#dinero", "\n\nGuía en inglés:\n" + GUIDE_URL + "\n\n#dinero", 1)
     body = {"snippet": {"title": title, "description": desc, "tags": tags, "categoryId": "27",
                         "defaultLanguage": "es", "defaultAudioLanguage": "es"},
             "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
@@ -68,6 +69,7 @@ def upload(video, thumb, meta, privacy=None, shorts=True):
     except Exception as e:
         print("thumbnail skipped:", e)
     return vid
+
 
 
 
