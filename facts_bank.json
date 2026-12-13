@@ -257,7 +257,21 @@
       "compras",
       "fricción"
     ],
-    "source": "Fricción en la decisión de compra y compra por impulso en línea"
+    "source": "Fricción en la decisión de compra y compra por impulso en línea",
+    "sources": [
+      {
+        "publisher": "Marketing Letters",
+        "title": "Always Leave Home Without It: A Further Investigation of the Credit-Card Effect on Willingness to Pay (Prelec & Simester)",
+        "year": "2001",
+        "supports": "Una tarjeta guardada elimina la pausa entre querer y pagar."
+      },
+      {
+        "publisher": "Journal of Experimental Psychology: Applied",
+        "title": "Monopoly Money: The Effect of Payment Coupling and Form on Spending Behavior (Raghubir & Srivastava)",
+        "year": "2008",
+        "supports": "Cada paso extra de fricción reduce la compra por impulso."
+      }
+    ]
   },
   "39": {
     "hook": "Las notificaciones de tiendas son vendedores en tu bolsillo.",
@@ -273,7 +287,21 @@
       "notificaciones",
       "gastos"
     ],
-    "source": "Marketing por notificaciones y compra por impulso"
+    "source": "Marketing por notificaciones y compra por impulso",
+    "sources": [
+      {
+        "publisher": "Marketing Science",
+        "title": "Personalization in Email Marketing: The Role of Noninformative Advertising Content (Sahni, Wheeler & Chintagunta)",
+        "year": "2018",
+        "supports": "Cada aviso crea una ocasión de compra que no tenías."
+      },
+      {
+        "publisher": "International Journal of Research in Marketing",
+        "title": "How push messaging impacts consumer spending and reward redemption in store-loyalty programs",
+        "year": "2021",
+        "supports": "Apagar las notificaciones baja el gasto sin cambiar tus ingresos."
+      }
+    ]
   },
   "40": {
     "hook": "Una noche al mes puede salvar tu presupuesto.",
@@ -289,7 +317,21 @@
       "presupuesto",
       "revisión"
     ],
-    "source": "Revisión periódica de presupuesto y metas escritas (Gollwitzer, 1999)"
+    "source": "Revisión periódica de presupuesto y metas escritas (Gollwitzer, 1999)",
+    "sources": [
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Squeezed: Coping with Constraint through Efficiency and Prioritization (Fernbach, Kan & Lynch)",
+        "year": "2015",
+        "supports": "Revisar gastos una vez al mes encuentra lo que el día a día esconde."
+      },
+      {
+        "publisher": "American Psychologist",
+        "title": "Building a practically useful theory of goal setting and task motivation: A 35-year odyssey (Locke & Latham)",
+        "year": "2002",
+        "supports": "Una meta escrita para el mes hace que el resto de decisiones sea más fácil."
+      }
+    ]
   },
   "41": {
     "hook": "El plan más barato es el que haces antes de salir de casa.",
