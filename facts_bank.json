@@ -798,67 +798,155 @@
     ]
   },
   "53": {
-    "hook": "Antes de ahorrar para lo que quieres, ahorra para lo que no esperas.",
+    "hook": "Tener dinero ahorrado y pagar intereses al mismo tiempo es más común de lo que crees.",
+    "title": "Ahorro y deuda a la vez",
+    "promise": "Tres pasos para dejar de pagar intereses con dinero que ya tienes.",
+    "save_prompt": "Guárdalo y revisa tu caso este mes.",
     "points": [
-      "Un fondo de emergencia cubre lo que llega sin aviso.",
-      "La meta inicial razonable es un mes de gastos fijos.",
-      "Sin ese colchón, cualquier imprevisto se paga con deuda cara."
+      "Compara lo que te rinde el ahorro con lo que te cobra la deuda.",
+      "Usa una parte del ahorro para bajar el saldo más caro.",
+      "No vuelvas a llenar la tarjeta el mismo mes."
     ],
+    "objections": [
+      "Casi nunca ganas: la tarjeta cobra mucho más de lo que rinde la cuenta.",
+      "No es quedarte sin colchón: deja el fondo de emergencia y usa el resto.",
+      "Si el saldo sube otra vez, el problema no era el ahorro."
+    ],
+    "close_question": "¿Cuánto pagas de intereses teniendo dinero disponible?",
     "cta": "Sigue para más hábitos de dinero.",
-    "title": "Primero el fondo de emergencia",
-    "description_line": "Un mes de gastos, primero.",
+    "description_line": "Pagar intereses con dinero propio no tiene sentido.",
     "tags": [
-      "emergencia",
+      "deuda",
       "ahorro"
     ],
-    "source": "Fondo de emergencia y costo de la deuda cara"
+    "source": "Co-holding de deuda cara y ahorro líquido",
+    "sources": [
+      {
+        "publisher": "Journal of Economic Behavior & Organization",
+        "title": "Self-control, financial literacy & the co-holding puzzle",
+        "year": "2014",
+        "supports": "Cerca del 12 por ciento de los hogares mantiene deuda revolvente cara junto a ahorro líquido con el que podrían pagarla."
+      },
+      {
+        "publisher": "American Economic Review",
+        "title": "Why Don't the Poor Save More? Evidence from Health Savings Experiments",
+        "year": "2013",
+        "supports": "Un lugar seguro para guardar el dinero aumentó el ahorro y redujo la vulnerabilidad ante imprevistos."
+      }
+    ]
   },
   "54": {
-    "hook": "El fondo de emergencia no se toca ni en ofertas.",
+    "hook": "Comprar ahora y pagar después no reparte el costo: lo esconde.",
+    "title": "Cuotas que se vuelven deuda",
+    "promise": "Tres pasos para usar el pago en cuotas sin que termine en la tarjeta.",
+    "save_prompt": "Guárdalo antes de la próxima compra en cuotas.",
     "points": [
-      "Define por escrito qué cuenta como emergencia y qué no.",
-      "Una oferta no es una emergencia; una llanta sí.",
-      "La regla escrita evita la discusión contigo mismo."
+      "Mira con qué pagas la cuota, no solo cuándo vence.",
+      "Suma todas las cuotas del mes antes de aceptar otra.",
+      "Paga la cuota con débito o efectivo si puedes."
     ],
+    "objections": [
+      "Si la cuota va a la tarjeta, ya estás pagando intereses.",
+      "Cuatro compras pequeñas hacen una cuota grande.",
+      "El problema no es la app, es el medio que la financia."
+    ],
+    "close_question": "¿Cuántas cuotas tienes este mes?",
     "cta": "Sigue para más hábitos de dinero.",
-    "title": "Qué es una emergencia real",
-    "description_line": "La regla se escribe antes.",
+    "description_line": "La cuota esconde el precio; el medio lo cobra.",
     "tags": [
-      "emergencia",
-      "reglas"
+      "cuotas",
+      "tarjeta"
     ],
-    "source": "Reglas previas y autocontrol (Gollwitzer, 1999)"
+    "source": "Compra ahora paga después y medio de pago",
+    "sources": [
+      {
+        "publisher": "Journal of Behavioral and Experimental Finance",
+        "title": "Buy Now, Pay Later (BNPL) ...on Your Credit Card",
+        "year": "2023",
+        "supports": "Muchos usuarios de pago en cuotas cargan las cuotas a la tarjeta de crédito, que cobra intereses."
+      },
+      {
+        "publisher": "Journal of Experimental Psychology: Applied",
+        "title": "Monopoly Money: The Effect of Payment Coupling and Form on Spending Behavior",
+        "year": "2008",
+        "supports": "Cuando el pago está menos acoplado a la compra, la gente está dispuesta a gastar más."
+      }
+    ]
   },
   "55": {
-    "hook": "Una llanta ponchada no debería arruinar tu mes.",
+    "hook": "El recibo de la tarjeta te dice cuánto pagar, y ese número es tu peor consejero.",
+    "title": "El pago mínimo alarga la deuda",
+    "promise": "Tres pasos para dejar de pagar el mínimo sin agobiarte.",
+    "save_prompt": "Guárdalo antes del próximo recibo.",
     "points": [
-      "Un colchón pequeño evita pagar el imprevisto con tarjeta.",
-      "La deuda cara convierte un gasto puntual en meses de pago.",
-      "Tener el monto apartado cambia el costo total del problema."
+      "Calcula el saldo total y repártelo en los meses que puedes sostener.",
+      "Paga siempre por encima del mínimo, aunque sea poco.",
+      "Deja el pago programado para el día que cobras."
     ],
+    "objections": [
+      "El mínimo está pensado para que la deuda dure, no para que la termines.",
+      "Un poco más cada mes cambia la fecha final.",
+      "Programado no es lo mismo que dejarlo en el mínimo."
+    ],
+    "close_question": "¿Cuánto pagaste el mes pasado por encima del mínimo?",
     "cta": "Sigue para más hábitos de dinero.",
-    "title": "El colchón que evita la deuda cara",
-    "description_line": "Puntual no tiene que volverse mensual.",
-    "tags": [
-      "emergencia",
-      "deuda"
-    ],
-    "source": "Costo del crédito revolvente frente a un fondo líquido"
-  },
-  "56": {
-    "hook": "La tarjeta no es el problema, el plan es el problema.",
-    "points": [
-      "La tarjeta cobra lo que ya decidiste gastar; el plan decide.",
-      "Usarla solo dentro del presupuesto evita el pago que crece.",
-      "Pagar el total cada mes es lo que la vuelve neutral."
-    ],
-    "cta": "Sigue para más hábitos de dinero.",
-    "title": "La tarjeta no es el problema",
-    "description_line": "El plan decide, no la tarjeta.",
+    "description_line": "El mínimo es un ancla, no un plan.",
     "tags": [
       "tarjeta",
-      "presupuesto"
+      "deuda"
     ],
-    "source": "Uso de tarjeta dentro del presupuesto; costo del saldo revolvente"
+    "source": "Anclaje en el pago mínimo y recordatorios",
+    "sources": [
+      {
+        "publisher": "Journal of Marketing Research",
+        "title": "Minimum Required Payment and Supplemental Information Disclosure Effects on Consumer Debt Repayment Decisions",
+        "year": "2011",
+        "supports": "El pago mínimo que muestra el recibo ancla la decisión de cuánto pagar."
+      },
+      {
+        "publisher": "Management Science",
+        "title": "Getting to the Top of Mind: How Reminders Increase Saving",
+        "year": "2016",
+        "supports": "Los recordatorios en la fecha correcta aumentan el cumplimiento de un compromiso."
+      }
+    ]
+  },
+  "56": {
+    "hook": "Un mes de gastos guardado no es un lujo; es lo que evita el crédito caro.",
+    "title": "Empieza con un mes",
+    "promise": "Tres pasos para llegar a un mes de gastos guardado aunque empieces hoy.",
+    "save_prompt": "Guárdalo y empieza esta semana.",
+    "points": [
+      "Calcula cuánto gastas en un mes normal, no en uno bueno.",
+      "Junta un mes de gastos antes de pensar en tres.",
+      "Deja ese dinero en una cuenta que no uses para gastar."
+    ],
+    "objections": [
+      "Necesitas el número real, no el que te gustaría.",
+      "Un mes ya cubre la mayoría de los imprevistos chicos.",
+      "Si está a la vista, se gasta."
+    ],
+    "close_question": "¿Cuántos meses de gastos tienes guardados hoy?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "Un mes guardado cambia lo que puedes evitar.",
+    "tags": [
+      "ahorro",
+      "emergencia"
+    ],
+    "source": "Ahorro de emergencia y acceso al dinero",
+    "sources": [
+      {
+        "publisher": "Journal of Family and Economic Issues",
+        "title": "Financial Literacy and Emergency Saving",
+        "year": "2014",
+        "supports": "Tener ahorro suficiente para tres meses de gastos se asocia con mayor conocimiento financiero y menos dificultad."
+      },
+      {
+        "publisher": "American Economic Review",
+        "title": "Why Don't the Poor Save More? Evidence from Health Savings Experiments",
+        "year": "2013",
+        "supports": "Solo dar un lugar seguro donde guardar el dinero aumentó el ahorro y redujo la vulnerabilidad a los imprevistos."
+      }
+    ]
   }
 }
