@@ -188,9 +188,10 @@ def sources_block(entry_id, entry, label="Fuentes:"):
     return "\n".join(lines)
 
 
-def template_script(idea: dict):
+def template_script(idea):
     """Deterministic script from the curated facts bank: no network, no key, no rate limits.
-    Every point comes from a sourced bank entry; nothing is invented here."""
+    Shape: kill the common advice, bounded promise with a real number, save prompt,
+    three numbered steps each answering the objection the viewer already has, closing question."""
     try:
         bank = json.load(open(BANK_PATH))
     except Exception:
@@ -202,18 +203,27 @@ def template_script(idea: dict):
     if len(points) < 3:
         return None
     hook = (e.get("hook") or idea.get("hook") or "").strip()
-    cta = (e.get("close") or e.get("cta") or "Sigue para más hábitos de dinero.").strip()
-    body = " ".join(points)
-    text = f"{hook} {body} {cta}".strip()
+    promise = (e.get("promise") or "").strip()
+    save = (e.get("save_prompt") or "").strip()
+    objections = [o.strip() for o in (e.get("objections") or [])]
+    steps = []
+    for i, p in enumerate(points):
+        obj = objections[i] if i < len(objections) else ""
+        steps.append((p + (" " + obj if obj else "")).strip())
+    close = (e.get("close_question") or e.get("close") or e.get("cta") or "Follow for more mind facts.").strip()
+    body = " ".join(steps)
+    text = " ".join(x for x in (hook, promise, save, body, close) if x).strip()
     loop_gate(hook, text)
     desc = (e.get("description_line") or "").strip()
     desc = (desc + "\n\n" + sources_block(idea.get("id"), e)).strip()
-    return {"hook": hook, "body": body, "cta": cta, "text": text,
+    return {"hook": hook, "body": body, "cta": close, "text": text,
             "title": e.get("title") or hook.rstrip("."),
+            "points": points,
+            "promise": promise, "save_prompt": save,
             "description_line": desc,
             "tags": e.get("tags", []),
-            "visual_queries": e.get("visual_queries") or idea.get("visual_queries") or ["dinero", "ciudad de noche", "persona pensando"],
-            "format": "tres puntos con fuente", "source": e.get("source", "")}
+            "visual_queries": e.get("visual_queries") or idea.get("visual_queries") or ["brain", "city night", "person thinking"],
+            "format": e.get("format") or "three sourced points", "source": e.get("source", "")}
 
 
 def generate(idea: dict, recent_titles: list[str]) -> dict:
@@ -229,5 +239,6 @@ def generate(idea: dict, recent_titles: list[str]) -> dict:
         print("script source: facts bank entry", idea.get("id"), "|", s.get("source", ""), flush=True)
         return s
     raise RuntimeError("No facts bank entry for idea %s and the LLM did not answer" % idea.get("id"))
+
 
 
