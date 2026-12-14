@@ -948,5 +948,151 @@
         "supports": "Solo dar un lugar seguro donde guardar el dinero aumentó el ahorro y redujo la vulnerabilidad a los imprevistos."
       }
     ]
+  },
+  "57": {
+    "hook": "La lista no falla en el supermercado; falla el hambre con la que entras.",
+    "title": "No compres con hambre",
+    "promise": "Tres pasos para que la compra de la semana no dependa de cómo llegas.",
+    "save_prompt": "Guárdalo antes de la próxima compra.",
+    "points": [
+      "Compra después de comer, no antes.",
+      "Lleva la lista cerrada y no la cambies en el pasillo.",
+      "Deja para el final la sección que más te tienta."
+    ],
+    "objections": [
+      "El hambre decide por ti qué entra al carrito.",
+      "Lo que añades en el pasillo no estaba en tu plan de comidas.",
+      "Al final del recorrido ya llevas lo que necesitabas."
+    ],
+    "close_question": "¿A qué hora haces la compra de la semana?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "El hambre decide la compra si la dejas.",
+    "tags": [
+      "compras",
+      "comida"
+    ],
+    "source": "Efecto del hambre en las decisiones de compra",
+    "sources": [
+      {
+        "publisher": "Organizational Behavior and Human Decision Processes",
+        "title": "Predicting Hunger: The Effects of Appetite and Delay on Choice",
+        "year": "1998",
+        "supports": "El hambre cambia lo que eliges en el momento: la gente hambrienta compra más, incluso de lo que no va a comer ya."
+      }
+    ]
+  },
+  "58": {
+    "hook": "El dinero que llega de golpe no es sueldo; tu cabeza lo trata como otra cosa.",
+    "title": "La prima no es sueldo",
+    "promise": "Tres pasos para que la prima o el reembolso no desaparezca en dos semanas.",
+    "save_prompt": "Guárdalo antes de que llegue.",
+    "points": [
+      "Decide el destino antes de que el dinero llegue.",
+      "Separa una parte en la cuenta de la meta el mismo día.",
+      "Gasta el resto con un límite escrito."
+    ],
+    "objections": [
+      "El dinero que llega de golpe se siente menos real y se gasta más rápido.",
+      "Si esperas a verlo en la cuenta, ya tendrás un plan para él.",
+      "Un límite escrito evita que el regalo se vuelva rutina."
+    ],
+    "close_question": "¿Qué vas a hacer con el próximo dinero que llegue de golpe?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "El dinero de golpe necesita regla antes de llegar.",
+    "tags": [
+      "prima",
+      "ahorro"
+    ],
+    "source": "Contabilidad mental de las ganancias inesperadas",
+    "sources": [
+      {
+        "publisher": "Marketing Letters",
+        "title": "The Effect of Windfall Gains on the Sunk-Cost Effect",
+        "year": "2001",
+        "supports": "El dinero que llega de golpe se trata de forma distinta al dinero ganado, y la gente arriesga más con él."
+      },
+      {
+        "publisher": "Marketing Science",
+        "title": "Mental Accounting and Consumer Choice",
+        "year": "1985",
+        "supports": "La gente reparte el dinero en cuentas mentales y evalúa cada compra contra la cuenta de la que sale."
+      }
+    ]
+  },
+  "59": {
+    "hook": "Saber más de dinero no te hace ahorrar; tener el plan escrito sí.",
+    "title": "Saber de dinero no alcanza",
+    "promise": "Tres pasos para convertir lo que sabes en una decisión que se ejecuta.",
+    "save_prompt": "Guárdalo y escribe la regla hoy.",
+    "points": [
+      "Escribe una sola regla de dinero para este mes.",
+      "Ata la regla a un momento que ya existe: el cobro.",
+      "Revisa la regla una vez y ajústala, en vez de aprender otra cosa."
+    ],
+    "objections": [
+      "Saber mucho y no decidir deja el saldo igual.",
+      "Sin momento, la regla es solo una buena intención.",
+      "Una regla ajustada vale más que diez ideas nuevas."
+    ],
+    "close_question": "¿Cuál es la regla que vas a escribir hoy?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "Una regla escrita supera a diez ideas.",
+    "tags": [
+      "habitos",
+      "plan"
+    ],
+    "source": "Alfabetización financiera y planes concretos",
+    "sources": [
+      {
+        "publisher": "Journal of Economic Literature",
+        "title": "The Economic Importance of Financial Literacy: Theory and Evidence",
+        "year": "2014",
+        "supports": "El conocimiento financiero se asocia con planificar y con acumular más riqueza, sobre todo cuando se traduce en decisiones concretas."
+      },
+      {
+        "publisher": "American Psychologist",
+        "title": "Implementation Intentions: Strong Effects of Simple Plans",
+        "year": "1999",
+        "supports": "Un plan que une una situación concreta con una respuesta concreta se ejecuta más que una intención general."
+      }
+    ]
+  },
+  "60": {
+    "hook": "El préstamo rápido no resuelve el imprevisto; lo convierte en meses.",
+    "title": "El crédito más caro en el peor momento",
+    "promise": "Tres pasos para no firmar el crédito caro el día que aprieta.",
+    "save_prompt": "Guárdalo antes de firmar nada.",
+    "points": [
+      "Escribe cuánto vas a pagar en total, no cuánto recibes hoy.",
+      "Mira primero lo que ya tienes: fondo, ahorro, un pago aplazado.",
+      "Pide el préstamo un día después de la urgencia, no el mismo día."
+    ],
+    "objections": [
+      "El total es la cifra que decide, no el monto que entra.",
+      "Casi siempre hay una parte del problema que ya está cubierta.",
+      "Un día de espera cambia la decisión más de lo que crees."
+    ],
+    "close_question": "¿Qué te costaría en total el crédito que estás mirando?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "El total, no el monto que entra.",
+    "tags": [
+      "credito",
+      "deuda"
+    ],
+    "source": "Costo del crédito de corto plazo y ahorro preventivo",
+    "sources": [
+      {
+        "publisher": "Quarterly Journal of Economics",
+        "title": "The Real Costs of Credit Access: Evidence from the Payday Lending Market",
+        "year": "2011",
+        "supports": "Acceso a crédito de corto plazo a alto costo se asocia con más dificultades financieras, no con menos."
+      },
+      {
+        "publisher": "American Economic Review",
+        "title": "Why Don't the Poor Save More? Evidence from Health Savings Experiments",
+        "year": "2013",
+        "supports": "Un lugar seguro para guardar el dinero redujo la vulnerabilidad ante imprevistos."
+      }
+    ]
   }
 }
