@@ -342,7 +342,7 @@
     "close_question": "¿Cuánto se te escapó este mes sin que lo vieras?"
   },
   "41": {
-    "hook": "El plan más barato es el que haces antes de salir de casa.",
+    "hook": "La fuerza de voluntad no te va a salvar a las nueve de la noche.",
     "points": [
       "Planear las comidas de la semana evita pedir a domicilio por hambre.",
       "Decidir con hambre encarece el pedido y baja la calidad.",
@@ -369,7 +369,15 @@
         "year": "1998",
         "supports": "Decidir con hambre encarece el pedido y baja la calidad."
       }
-    ]
+    ],
+    "promise": "Una lista de siete comidas, quince minutos el domingo.",
+    "save_prompt": "Guárdalo para el domingo.",
+    "objections": [
+      "No hace falta cocinar distinto cada día.",
+      "No es hambre: es no haber decidido antes.",
+      "Una sola compra cuesta menos que tres pequeñas."
+    ],
+    "close_question": "¿Qué cena te cuesta más decidir?"
   },
   "42": {
     "hook": "Tirar comida es tirar billetes.",
