@@ -1094,5 +1094,119 @@
         "supports": "Un lugar seguro para guardar el dinero redujo la vulnerabilidad ante imprevistos."
       }
     ]
+  },
+  "61": {
+    "hook": "Seguir usando algo porque ya lo pagaste es la forma más cara de ahorrar.",
+    "title": "Cancelar no es perder lo pagado",
+    "promise": "Tres pasos para soltar lo que ya no te sirve sin sentir que pierdes.",
+    "save_prompt": "Guárdalo antes de la próxima renovación.",
+    "points": [
+      "Pregúntate si lo pagarías hoy otra vez, al precio de hoy.",
+      "Cuenta lo que cuesta mantenerlo, no lo que costó.",
+      "Cancela hoy y anota lo que deja de salir cada mes."
+    ],
+    "objections": [
+      "Lo que ya pagaste no cambia con la decisión de hoy.",
+      "El costo pasado es historia; el costo futuro es tu decisión.",
+      "Ver el monto que deja de salir hace visible la ganancia."
+    ],
+    "close_question": "¿Qué sigues pagando solo porque ya lo pagaste?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "El costo pasado no decide el próximo mes.",
+    "tags": [
+      "suscripciones",
+      "decisiones"
+    ],
+    "source": "Costo hundido y contabilidad mental",
+    "sources": [
+      {
+        "publisher": "Organizational Behavior and Human Decision Processes",
+        "title": "The Psychology of Sunk Cost",
+        "year": "1985",
+        "supports": "La gente sigue invirtiendo en algo solo porque ya invirtió antes, aunque la decisión de hoy no lo justifique."
+      },
+      {
+        "publisher": "Marketing Science",
+        "title": "Mental Accounting and Consumer Choice",
+        "year": "1985",
+        "supports": "La gente reparte el dinero en cuentas mentales y evalúa cada compra contra la cuenta de la que sale."
+      }
+    ]
+  },
+  "62": {
+    "hook": "Un presupuesto con categorías flexibles es el que se gasta.",
+    "title": "El presupuesto sin huecos",
+    "promise": "Tres pasos para que tu presupuesto no tenga huecos por donde se va el dinero.",
+    "save_prompt": "Guárdalo para el próximo mes.",
+    "points": [
+      "Fija el monto de cada categoría y no lo muevas dentro del mes.",
+      "Si sobra en una categoría, guárdalo en lugar de pasarlo a otra.",
+      "Anota el motivo cada vez que muevas dinero de sitio."
+    ],
+    "objections": [
+      "Cada hueco es una excusa lista para gastar.",
+      "Lo que sobra es tu colchón, no tu permiso.",
+      "Escribir el motivo muestra cuántas veces lo justificas."
+    ],
+    "close_question": "¿Cuál es la categoría que siempre se queda corta?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "Categorías fijas, sobrantes guardados.",
+    "tags": [
+      "presupuesto",
+      "categorias"
+    ],
+    "source": "Flexibilidad del presupuesto mental",
+    "sources": [
+      {
+        "publisher": "Journal of Consumer Psychology",
+        "title": "Malleable Mental Accounting: The Effect of Flexibility on the Justification of Attractive Spending and Consumption Decisions",
+        "year": "2006",
+        "supports": "Cuando las categorías del presupuesto son flexibles, la gente las reasigna para justificar el gasto que quiere hacer."
+      },
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Mental Budgeting and Consumer Decisions",
+        "year": "1996",
+        "supports": "Los presupuestos por categoría cambian lo que consumes: mal calibrados, llevan a gastar de más en esa categoría."
+      }
+    ]
+  },
+  "63": {
+    "hook": "El anuncio de crédito no te informa; está escrito para que pidas.",
+    "title": "El gancho del crédito",
+    "promise": "Tres pasos para mirar una oferta de crédito sin caer en el gancho.",
+    "save_prompt": "Guárdalo antes de aceptar una oferta.",
+    "points": [
+      "Busca la tasa y el total antes de leer cualquier otra cosa.",
+      "Ignora la foto y la frase amable: no cambian lo que pagas.",
+      "Compara dos ofertas con el mismo monto y el mismo plazo."
+    ],
+    "objections": [
+      "Lo que decide es el total, no el mensaje.",
+      "El gancho está diseñado para saltarse tu cálculo.",
+      "Con el mismo plazo, la comparación es directa."
+    ],
+    "close_question": "¿Qué tasa tiene la última oferta de crédito que recibiste?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "Tasa y total, antes que el mensaje.",
+    "tags": [
+      "credito",
+      "ofertas"
+    ],
+    "source": "Publicidad de crédito y evaluación de ofertas",
+    "sources": [
+      {
+        "publisher": "Quarterly Journal of Economics",
+        "title": "What's Advertising Content Worth? Evidence from a Consumer Credit Marketing Field Experiment",
+        "year": "2010",
+        "supports": "El contenido persuasivo de la publicidad de crédito aumenta la demanda del préstamo más que la información objetiva."
+      },
+      {
+        "publisher": "Marketing Science",
+        "title": "Mental Accounting and Consumer Choice",
+        "year": "1985",
+        "supports": "La gente reparte el dinero en cuentas mentales y evalúa cada compra contra la cuenta de la que sale."
+      }
+    ]
   }
 }
