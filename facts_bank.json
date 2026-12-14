@@ -304,7 +304,7 @@
     ]
   },
   "40": {
-    "hook": "Una noche al mes puede salvar tu presupuesto.",
+    "hook": "Apuntar cada gasto no funciona. Por eso lo dejas.",
     "points": [
       "Revisar gastos una vez al mes encuentra lo que el día a día esconde.",
       "Ver los pagos próximos evita el cargo que llega sin aviso.",
@@ -331,7 +331,15 @@
         "year": "2002",
         "supports": "Una meta escrita para el mes hace que el resto de decisiones sea más fácil."
       }
-    ]
+    ],
+    "promise": "Veinte minutos al mes muestran lo que se escapa.",
+    "save_prompt": "Guárdalo para tu noche de cuentas.",
+    "objections": [
+      "Una hoja basta.",
+      "Ya están en tu correo.",
+      "Si no cabe en una línea, no es meta."
+    ],
+    "close_question": "¿Cuánto se te escapó este mes sin que lo vieras?"
   },
   "41": {
     "hook": "El plan más barato es el que haces antes de salir de casa.",
