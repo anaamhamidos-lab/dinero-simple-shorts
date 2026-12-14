@@ -608,84 +608,194 @@
     ]
   },
   "48": {
-    "hook": "Tu sueldo tiene tres trabajos y solo le das uno.",
+    "hook": "Tu presupuesto no falla en lo diario; falla en lo que pasa una vez al año.",
+    "title": "El gasto que no planeaste",
+    "promise": "Tres pasos para que el gasto raro del año deje de romperte el mes.",
+    "save_prompt": "Guárdalo antes del próximo imprevisto.",
     "points": [
-      "Un reparto común es 50 por ciento vivir, 30 disfrutar, 20 crecer.",
-      "No es una regla, es un punto de partida para decidir.",
-      "Separar por trabajo evita que un mes se coma a los otros."
+      "Separa una parte fija del mes para lo extraordinario.",
+      "Mira los imprevistos del año pasado en tus extractos y cópialos.",
+      "Trata cada imprevisto como parte del presupuesto, no como excepción."
     ],
+    "objections": [
+      "No es un gasto raro si se repite cada año.",
+      "No hace falta memoria: los extractos ya lo dicen.",
+      "Decir que es solo esta vez es lo que rompe el mes."
+    ],
+    "close_question": "¿Qué gasto extraordinario se te repite cada año?",
     "cta": "Sigue para más hábitos de dinero.",
-    "title": "Tres trabajos para el mismo sueldo",
-    "description_line": "Vivir, disfrutar, crecer.",
+    "description_line": "Lo extraordinario también se presupuesta.",
     "tags": [
       "presupuesto",
-      "reparto"
+      "imprevistos"
     ],
-    "source": "Regla 50/30/20 (Warren & Tyagi)"
+    "source": "Gastos excepcionales y presupuesto mental",
+    "sources": [
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "The Exception Is the Rule: Underestimating and Overspending on Exceptional Expenses",
+        "year": "2012",
+        "supports": "La gente presupuesta bien lo ordinario y subestima lo extraordinario; en cada compra excepcional gasta de más."
+      },
+      {
+        "publisher": "Journal of Economic Psychology",
+        "title": "Mental budgeting and the management of household finance",
+        "year": "2011",
+        "supports": "El presupuesto mental se asocia con tener una visión de los gastos y mejor manejo financiero del hogar."
+      }
+    ]
   },
   "49": {
-    "hook": "La regla del 1% mejora tus finanzas sin dolor.",
+    "hook": "Tener el ahorro a la mano es la razón por la que no hay ahorro.",
+    "title": "La cuenta que no puedes tocar",
+    "promise": "Tres pasos para que el ahorro deje de estar a un clic de distancia.",
+    "save_prompt": "Guárdalo antes de abrir la cuenta.",
     "points": [
-      "Subir el ahorro un punto del ingreso cada mes casi no se nota.",
-      "En un año el cambio es grande y el esfuerzo pequeño.",
-      "Los cambios graduales se sostienen mejor que los drásticos."
+      "Abre una cuenta aparte sin tarjeta ni acceso desde la app del día a día.",
+      "Ponle un nombre y un monto concreto a esa cuenta.",
+      "Deja la transferencia programada para que salga sin que decidas."
     ],
+    "objections": [
+      "No es la misma plata: lo que cambia es lo difícil que es sacarla.",
+      "Sin nombre ni monto, la cuenta se vuelve el fondo de todo.",
+      "No te vas a quedar corto si empiezas con una cantidad pequeña."
+    ],
+    "close_question": "¿Para qué meta abrirías una cuenta aparte?",
     "cta": "Sigue para más hábitos de dinero.",
-    "title": "Sube el ahorro un punto al mes",
-    "description_line": "Pequeño y sostenido.",
+    "description_line": "El ahorro que puedes tocar no es ahorro.",
     "tags": [
       "ahorro",
-      "hábitos"
+      "cuenta-aparte"
     ],
-    "source": "Cambio gradual y adherencia a hábitos"
+    "source": "Compromiso y acceso restringido al ahorro",
+    "sources": [
+      {
+        "publisher": "Quarterly Journal of Economics",
+        "title": "Tying Odysseus to the Mast: Evidence From a Commitment Savings Product in the Philippines",
+        "year": "2006",
+        "supports": "Un producto de ahorro que restringe el acceso al dinero aumentó el ahorro de quienes lo aceptaron."
+      },
+      {
+        "publisher": "American Economic Review",
+        "title": "Why Don't the Poor Save More? Evidence from Health Savings Experiments",
+        "year": "2013",
+        "supports": "Solo dar un lugar seguro donde guardar el dinero aumentó el ahorro para salud un 66 por ciento."
+      }
+    ]
   },
   "50": {
-    "hook": "Ahorrar el cambio funciona mejor de lo que crees.",
+    "hook": "No decides mal porque no sepas; decides mal porque el dinero que falta ocupa la cabeza.",
+    "title": "Decide cuando estás tranquilo",
+    "promise": "Tres pasos para dejar las decisiones de dinero tomadas antes del día que aprieta.",
+    "save_prompt": "Guárdalo para el próximo mes ajustado.",
     "points": [
-      "Redondear cada compra y guardar la diferencia suma sin doler.",
-      "El dinero apartado se olvida y por eso se queda.",
-      "Al mes hay un monto real que no salió de ningún esfuerzo."
+      "Escribe tus reglas de gasto un día tranquilo, no el día que falta.",
+      "Deja automatizado lo que se repite cada mes.",
+      "Revisa tus números una vez, en un momento de calma."
     ],
+    "objections": [
+      "Las reglas escritas en calma son las que aguantan el apuro.",
+      "Automatizar no es perder control: es no decidir cien veces lo mismo.",
+      "Revisar estresado cansa y no arregla nada."
+    ],
+    "close_question": "¿Qué decisión de dinero puedes dejar tomada hoy?",
     "cta": "Sigue para más hábitos de dinero.",
-    "title": "Guardar el cambio funciona",
-    "description_line": "Redondear y apartar.",
+    "description_line": "Las reglas se escriben en calma.",
     "tags": [
-      "ahorro",
-      "cambio"
+      "decisiones",
+      "automatizar"
     ],
-    "source": "Contabilidad mental y cuentas separadas (Thaler, 1985)"
+    "source": "Escasez cognitiva y recordatorios",
+    "sources": [
+      {
+        "publisher": "Science",
+        "title": "Poverty Impedes Cognitive Function",
+        "year": "2013",
+        "supports": "La escasez de dinero consume capacidad cognitiva: la misma persona rinde menos cuando el presupuesto aprieta."
+      },
+      {
+        "publisher": "Management Science",
+        "title": "Getting to the Top of Mind: How Reminders Increase Saving",
+        "year": "2016",
+        "supports": "Los recordatorios aumentan el cumplimiento del compromiso de ahorro."
+      }
+    ]
   },
   "51": {
-    "hook": "Un sobre con tu meta ahorra más que tu fuerza de voluntad.",
+    "hook": "Pagar el recibo cuando llega no es orden; es lo que evita que se te olvide lo que cuesta.",
+    "title": "Paga el recibo el día que llega",
+    "promise": "Tres pasos para que los pagos fijos dejen de pasar sin que los veas.",
+    "save_prompt": "Guárdalo antes del próximo recibo.",
     "points": [
-      "Un ahorro con nombre se cuida más que un ahorro genérico.",
-      "Ver la etiqueta de tu meta frena el gasto mejor que una cifra.",
-      "Separar por objetivo protege cada meta del resto."
+      "Paga el recibo el día que llega y anota el monto.",
+      "Si tienes débito automático, revisa el total una vez al mes.",
+      "Junta los pagos fijos y míralos en una sola lista."
     ],
+    "objections": [
+      "Anotar el monto hace que el pago pese.",
+      "El automático es cómodo y también es la forma de olvidarlo.",
+      "Verlos juntos muestra el tamaño real, no cien cargos sueltos."
+    ],
+    "close_question": "¿Qué recibo pagas sin mirar el monto?",
     "cta": "Sigue para más hábitos de dinero.",
-    "title": "Ponle nombre a tu ahorro",
-    "description_line": "La etiqueta protege el dinero.",
+    "description_line": "El pago que no ves deja de pesar.",
     "tags": [
-      "ahorro",
-      "metas"
+      "recibos",
+      "pagos"
     ],
-    "source": "Etiquetado de cuentas de ahorro (Soman & Cheema, 2001)"
+    "source": "Inmediatez del pago y depreciación del costo",
+    "sources": [
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments",
+        "year": "2001",
+        "supports": "Registrar el monto y pagar con el dinero a la vista reduce la intención de compra; el pago diferido no."
+      },
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Payment Depreciation: The Behavioral Effects of Temporally Separating Payments from Consumption",
+        "year": "1998",
+        "supports": "Cuando el costo precede al beneficio, la persona se adapta al gasto y su impacto sobre el consumo se desvanece."
+      }
+    ]
   },
   "52": {
-    "hook": "La meta sin fecha es solo un deseo.",
+    "hook": "Un sobre con tu meta ahorra más que tu fuerza de voluntad.",
+    "title": "Ponle nombre a tu ahorro",
+    "promise": "Tres pasos para que el dinero de tu meta no se mezcle con el resto.",
+    "save_prompt": "Guárdalo y ponle nombre hoy.",
     "points": [
-      "Una meta necesita cantidad y fecha para dejar de ser deseo.",
-      "Dividirla entre semanas la convierte en una cifra por semana.",
-      "Una fecha cercana mueve más que una perfecta."
+      "Ponle nombre a la meta y al monto que necesita.",
+      "No mezcles dos metas en el mismo fondo.",
+      "Mira el saldo de esa meta cada mes, no el total de la cuenta."
     ],
+    "objections": [
+      "Es el mismo dinero, pero el nombre cambia cómo lo tratas.",
+      "Dos metas en un fondo hacen que ninguna avance.",
+      "El total de la cuenta engaña; el saldo de la meta dice la verdad."
+    ],
+    "close_question": "¿Cómo se llama la meta que vas a separar?",
     "cta": "Sigue para más hábitos de dinero.",
-    "title": "Meta con fecha o deseo",
-    "description_line": "Cantidad, fecha, semanas.",
+    "description_line": "El dinero con nombre se respeta más.",
     "tags": [
       "metas",
       "ahorro"
     ],
-    "source": "Intenciones de implementación y metas con plazo (Gollwitzer, 1999)"
+    "source": "Contabilidad mental y etiquetado del ahorro",
+    "sources": [
+      {
+        "publisher": "Marketing Science",
+        "title": "Mental Accounting and Consumer Choice",
+        "year": "1985",
+        "supports": "La gente reparte el dinero en cuentas mentales y evalúa cada compra contra la cuenta de la que sale."
+      },
+      {
+        "publisher": "American Economic Review",
+        "title": "Why Don't the Poor Save More? Evidence from Health Savings Experiments",
+        "year": "2013",
+        "supports": "Solo dar un lugar seguro donde guardar el dinero aumentó el ahorro para salud un 66 por ciento."
+      }
+    ]
   },
   "53": {
     "hook": "Antes de ahorrar para lo que quieres, ahorra para lo que no esperas.",
