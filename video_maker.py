@@ -214,10 +214,11 @@ def esc(s):
 def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@DineroSimple-l6h"):
     os.makedirs(workdir, exist_ok=True)
     voice_len = duration("voice.mp3")
-    # HARD 12-18 s band. 5.8 s average view time on 18-24 s videos is the retention
-    # defect, so the whole video must land inside 12-18 s. A script that runs long is
-    # tightened with atempo (speech is never cut); a short one holds its last frame.
-    TOTAL_MIN, TOTAL_MAX, TAIL = 12.0, 18.0, 0.35
+    # 12-40 s band. The six-rule shape (hook, promise with a number, save prompt, three
+    # steps each answering an objection, closing question) needs about 30 s; the old
+    # 18 s ceiling would cut the closing line off mid-sentence. Speech is never cut:
+    # a long read is tightened with atempo first, and the ceiling only guards a runaway.
+    TOTAL_MIN, TOTAL_MAX, TAIL = 12.0, 40.0, 0.35
     if voice_len > TOTAL_MAX - TAIL:
         tempo = min(1.35, voice_len / (TOTAL_MAX - TAIL))   # tighten the read, never cut speech
     elif voice_len < TOTAL_MIN - TAIL:
@@ -321,6 +322,7 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
          "-vf", f"drawtext=fontfile={FONT}:text='{esc(script['hook'].strip()[:26].rsplit(' ',1)[0].upper() if len(script['hook'].strip())>26 else script['hook'].strip().upper())}':fontsize=64:fontcolor=yellow:borderw=6:bordercolor=black:x=(w-text_w)/2:y=h/2",
          thumb])
     return out, thumb
+
 
 
 
