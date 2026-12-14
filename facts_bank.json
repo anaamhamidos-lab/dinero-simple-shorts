@@ -407,88 +407,205 @@
         "year": "2017",
         "supports": "Revisar el refrigerador antes de comprar evita comprar dos veces lo mismo."
       }
-    ]
+    ],
+    "promise": "Tres pasos, cinco minutos antes de comprar, y el gasto semanal baja sin comer peor.",
+    "save_prompt": "Guárdalo para la próxima compra.",
+    "objections": [
+      "No hace falta contar calorías ni hacer una lista perfecta.",
+      "No necesitas una app nueva: el refrigerador ya está ahí.",
+      "Si vives solo también funciona; el problema es el mismo."
+    ],
+    "close_question": "¿Qué es lo que más se te tira en la nevera?"
   },
   "43": {
-    "hook": "El café de todos los días explica por qué no alcanza.",
+    "hook": "Esperar a que sobre no funciona: nunca sobra.",
+    "title": "Págate el mismo día del cobro",
+    "promise": "Tres pasos para que el ahorro salga el mismo día del cobro.",
+    "save_prompt": "Guárdalo antes del próximo cobro.",
     "points": [
-      "Un gasto pequeño repetido pesa más que uno grande aislado.",
-      "Sumado al año, el café diario es una cifra real.",
-      "Ver el total anual cambia la decisión más que el precio del día."
+      "Mueve el ahorro el mismo día del cobro, no al final del mes.",
+      "Deja la transferencia programada para esa fecha, sin decidirla cada mes.",
+      "Empieza con una cantidad que no duela y súbela con el siguiente aumento."
     ],
+    "objections": [
+      "Al final del mes, el dinero que queda siempre es cero.",
+      "No dependas de acordarte: el aviso en la fecha correcta sostiene el plan.",
+      "No necesitas un monto heroico; el compromiso por adelantado hace el trabajo."
+    ],
+    "close_question": "¿Cuánto puedes apartar el mismo día del cobro?",
     "cta": "Sigue para más hábitos de dinero.",
-    "title": "El gasto hormiga, sumado al año",
-    "description_line": "Pequeño y diario pesa más.",
+    "description_line": "El ahorro sale el día del cobro.",
     "tags": [
-      "gastos",
-      "café"
+      "ahorro",
+      "automatizar"
     ],
-    "source": "Gastos hormiga y contabilidad mental (Thaler, 1985)",
-    "format": "myth_bust"
+    "source": "Compromiso previo y recordatorios en el ahorro",
+    "sources": [
+      {
+        "publisher": "Journal of Political Economy",
+        "title": "Save More Tomorrow: Using Behavioral Economics to Increase Employee Saving",
+        "year": "2004",
+        "supports": "Comprometerse por adelantado a destinar parte del próximo aumento al ahorro sube la tasa de ahorro."
+      },
+      {
+        "publisher": "Management Science",
+        "title": "Getting to the Top of Mind: How Reminders Increase Saving",
+        "year": "2016",
+        "supports": "Los recordatorios aumentan el cumplimiento del compromiso de ahorro."
+      }
+    ]
   },
   "44": {
-    "hook": "Un reto de 7 días te muestra de qué eres capaz de ahorrar.",
+    "hook": "Usar la tarjeta para tener control es lo que te hace gastar más.",
+    "title": "El medio de pago cambia lo que pagas",
+    "promise": "Tres pasos para que el gasto que se escapa vuelva a doler.",
+    "save_prompt": "Guárdalo para la próxima compra.",
     "points": [
-      "Una semana sin gastos no esenciales da una cifra concreta.",
-      "Esa cifra es tu margen real, no una estimación.",
-      "Lo ahorrado va a un objetivo con nombre, no al gasto libre."
+      "Paga en efectivo solo la categoría que se te escapa.",
+      "Anota el monto en el momento de pagar.",
+      "Antes de pagar con tarjeta, pregúntate cuánto pagarías en efectivo."
     ],
+    "objections": [
+      "No tienes que volver al efectivo para todo; con una basta.",
+      "Escribirlo no es burocracia: anotar el monto es el freno.",
+      "No es falta de carácter: el medio cambia el precio que aceptas."
+    ],
+    "close_question": "¿En qué categoría se te va el dinero sin darte cuenta?",
     "cta": "Sigue para más hábitos de dinero.",
-    "title": "Siete días para saber tu margen",
-    "description_line": "Un reto corto da una cifra real.",
+    "description_line": "El medio de pago mueve el precio que aceptas.",
     "tags": [
-      "reto",
-      "ahorro"
+      "tarjeta",
+      "efectivo"
     ],
-    "source": "Experimentos cortos y autoeficacia en el ahorro"
+    "source": "Efecto del medio de pago en el gasto",
+    "sources": [
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments",
+        "year": "2001",
+        "supports": "Anotar el monto y pagar con el dinero a la vista reduce la intención de compra; con tarjeta y pago diferido, no."
+      },
+      {
+        "publisher": "Marketing Letters",
+        "title": "Always Leave Home Without It: A Further Investigation of the Credit-Card Effect on Willingness to Pay",
+        "year": "2001",
+        "supports": "La disposición a pagar sube cuando se paga con tarjeta de crédito en vez de efectivo, hasta el 100%."
+      }
+    ]
   },
   "45": {
-    "hook": "El día sin gasto es el gimnasio de tu dinero.",
+    "hook": "Un presupuesto en una sola línea no sirve; el que funciona va por categorías.",
+    "title": "Cuatro sobres y sabes dónde vas",
+    "promise": "Tres pasos para repartir el mes en cuatro categorías y saber dónde vas.",
+    "save_prompt": "Guárdalo para el próximo mes.",
     "points": [
-      "Un día fijo a la semana sin gastar nada entrena la pausa.",
-      "Lo difícil es empezar; un solo día es un comienzo posible.",
-      "La repetición es lo que convierte la pausa en hábito."
+      "Divide el mes en tres o cuatro categorías, no en veinte.",
+      "Separa el dinero de cada categoría en cuentas distintas.",
+      "Revisa una vez por semana, no todos los días."
     ],
+    "objections": [
+      "Demasiadas categorías es por lo que abandonas en una semana.",
+      "Si todo está en la misma cuenta, el presupuesto es un deseo.",
+      "Revisar a diario cansa y no cambia nada."
+    ],
+    "close_question": "¿Cuántas categorías tienes hoy en tu presupuesto?",
     "cta": "Sigue para más hábitos de dinero.",
-    "title": "Un día a la semana sin gastar",
-    "description_line": "La pausa se entrena.",
-    "tags": [
-      "hábitos",
-      "gastos"
-    ],
-    "source": "Formación de hábitos por repetición en contexto estable (Wood & Neal, 2007)"
-  },
-  "46": {
-    "hook": "Hay un número que deberías conocer antes de fin de mes.",
-    "points": [
-      "Tu gasto fijo total es el piso de tu presupuesto.",
-      "Suma renta, servicios, deudas y transporte antes de gastar el resto.",
-      "Saber ese piso evita el mes que se rompe a mitad."
-    ],
-    "cta": "Sigue para más hábitos de dinero.",
-    "title": "Conoce tu gasto fijo",
-    "description_line": "El piso del presupuesto.",
+    "description_line": "El presupuesto va por categorías, no en una línea.",
     "tags": [
       "presupuesto",
-      "gastos fijos"
+      "categorias"
     ],
-    "source": "Presupuesto base cero y gastos fijos"
+    "source": "Presupuesto mental por categorías",
+    "sources": [
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Mental Budgeting and Consumer Decisions",
+        "year": "1996",
+        "supports": "Los presupuestos por categoría cambian lo que consumes: mal calibrados, llevan a gastar de más en esa categoría."
+      },
+      {
+        "publisher": "Journal of Economic Psychology",
+        "title": "Mental budgeting and the management of household finance",
+        "year": "2011",
+        "supports": "El presupuesto mental se asocia con tener una visión de los gastos y mejor manejo financiero del hogar."
+      }
+    ]
+  },
+  "46": {
+    "hook": "Decidir ahorrar no sirve; decidir cuándo y cuánto sí.",
+    "title": "La frase que se ejecuta sola",
+    "promise": "Tres pasos para convertir quiero ahorrar en una frase con día y hora.",
+    "save_prompt": "Guárdalo y escríbelo hoy.",
+    "points": [
+      "Escribe la frase con día y hora: cuando cobre el 30, transfiero 300.",
+      "Ata la acción a algo que ya pasa cada mes, como el cobro.",
+      "Deja el recordatorio la víspera, no el mismo día."
+    ],
+    "objections": [
+      "Una intención vaga no se ejecuta; una con hora y lugar sí.",
+      "No necesitas fuerza de voluntad nueva, solo un disparador que ya existe.",
+      "El aviso no es para motivarte: es para que el plan no se caiga."
+    ],
+    "close_question": "¿Cuál es la frase que vas a escribir hoy?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "Una intención con hora y lugar se cumple más.",
+    "tags": [
+      "habitos",
+      "plan"
+    ],
+    "source": "Intenciones de implementación y recordatorios",
+    "sources": [
+      {
+        "publisher": "PNAS",
+        "title": "Using implementation intentions prompts to enhance influenza vaccination rates",
+        "year": "2011",
+        "supports": "Pedir a la persona que escriba cuándo y dónde hará la acción aumenta que la haga."
+      },
+      {
+        "publisher": "Management Science",
+        "title": "Getting to the Top of Mind: How Reminders Increase Saving",
+        "year": "2016",
+        "supports": "Los recordatorios en el momento correcto aumentan el cumplimiento de un compromiso."
+      }
+    ]
   },
   "47": {
-    "hook": "Si no sabes cuánto gastas, gastas de más.",
+    "hook": "Pagar por adelantado no te hace más consciente del costo: te hace olvidarlo.",
+    "title": "Lo que prepagas se siente gratis",
+    "promise": "Tres pasos para que una compra grande no se vuelva invisible.",
+    "save_prompt": "Guárdalo antes de la próxima renovación.",
     "points": [
-      "Registrar cada gasto durante un mes cambia lo que gastas.",
-      "El solo hecho de medir reduce el gasto por impulso.",
-      "Al final del mes tienes datos, no impresiones."
+      "Anota lo que pagaste donde lo vas a usar.",
+      "Desconfía del plan anual si no lo usas todas las semanas.",
+      "Calcula cuántas veces lo usarás el primer mes antes de prepagar."
     ],
+    "objections": [
+      "El costo se desvanece con el tiempo; verlo escrito te devuelve la referencia.",
+      "Pagar doce meses de golpe separa el pago del uso.",
+      "El descuento del plan largo no compensa lo que no vas a consumir."
+    ],
+    "close_question": "¿Qué pagaste por adelantado y ya no usas?",
     "cta": "Sigue para más hábitos de dinero.",
-    "title": "Medir ya cambia el gasto",
-    "description_line": "El registro es el primer ahorro.",
+    "description_line": "El costo que no ves deja de pesar.",
     "tags": [
-      "registro",
-      "gastos"
+      "suscripciones",
+      "prepago"
     ],
-    "source": "Efecto de auto-monitoreo en el comportamiento"
+    "source": "Depreciación del pago y separación entre pago y consumo",
+    "sources": [
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Payment Depreciation: The Behavioral Effects of Temporally Separating Payments from Consumption",
+        "year": "1998",
+        "supports": "Cuando el costo precede al beneficio, la persona se adapta al gasto y su impacto sobre el consumo se desvanece."
+      },
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments",
+        "year": "2001",
+        "supports": "El pago que se registra y se siente en el momento frena la compra; el diferido, no."
+      }
+    ]
   },
   "48": {
     "hook": "Tu sueldo tiene tres trabajos y solo le das uno.",
