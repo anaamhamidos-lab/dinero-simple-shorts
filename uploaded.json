@@ -456,5 +456,18 @@
     "at": "2026-12-14T05:10:21.762874",
     "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-2BOqasQO4zI/2BOqasQO4zI.mp4",
     "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-2BOqasQO4zI/caption.json"
+  },
+  {
+    "idea": 39,
+    "style": "pastel_indie",
+    "hook": "Las notificaciones de tiendas son vendedores en tu bolsillo.",
+    "title": "Apaga al vendedor de tu bolsillo",
+    "video_id": "sB1bjcmxhbw",
+    "url": "https://youtube.com/shorts/sB1bjcmxhbw",
+    "format": "tres puntos con fuente",
+    "script_hash": "2fa3e4b1134c50f4",
+    "at": "2026-12-14T12:08:51.248375",
+    "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-sB1bjcmxhbw/sB1bjcmxhbw.mp4",
+    "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-sB1bjcmxhbw/caption.json"
   }
 ]
