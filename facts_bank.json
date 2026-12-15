@@ -1208,5 +1208,119 @@
         "supports": "La gente reparte el dinero en cuentas mentales y evalúa cada compra contra la cuenta de la que sale."
       }
     ]
+  },
+  "64": {
+    "hook": "La falta de autocontrol no se arregla con más fuerza de voluntad.",
+    "title": "El autocontrol no es el plan",
+    "promise": "Tres pasos para no depender del autocontrol.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Deja la decisión tomada antes de que aparezca la tentación.",
+      "Pon una barrera pequeña entre tú y el gasto fácil.",
+      "Revisa dónde fallaste sin juzgarte y cambia la barrera."
+    ],
+    "objections": [
+      "La tentación no se vence, se evita.",
+      "Basta con borrar la tarjeta guardada.",
+      "El fallo dice dónde falta la barrera."
+    ],
+    "close_question": "¿Dónde se te va el dinero cuando estás cansado?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "Menos autocontrol, más barreras.",
+    "tags": [
+      "autocontrol",
+      "habitos"
+    ],
+    "source": "Autocontrol y sobreendeudamiento",
+    "sources": [
+      {
+        "publisher": "Journal of Economic Psychology",
+        "title": "Self-control, financial literacy and consumer over-indebtedness",
+        "year": "2012",
+        "supports": "La falta de autocontrol y la baja alfabetización financiera se asocian con impagos y con deuda excesiva."
+      },
+      {
+        "publisher": "Journal of Political Economy",
+        "title": "Save More Tomorrow: Using Behavioral Economics to Increase Employee Saving",
+        "year": "2004",
+        "supports": "Comprometerse por adelantado a destinar parte del próximo aumento al ahorro sube la tasa de ahorro."
+      }
+    ]
+  },
+  "65": {
+    "hook": "Un curso de finanzas no cambia tu cuenta; una regla que se ejecuta sí.",
+    "title": "Un curso no cambia tu cuenta",
+    "promise": "Tres pasos para que lo aprendido se vuelva acción.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Elige una sola conducta que puedas cambiar esta semana.",
+      "Escríbela como acción con hora, no como tema.",
+      "Mide si pasó, no si lo entendiste."
+    ],
+    "objections": [
+      "Saber más explica poco del comportamiento.",
+      "Un tema no se ejecuta; una acción con hora sí.",
+      "La medida es la conducta, no la sensación de saber."
+    ],
+    "close_question": "¿Qué conducta vas a medir esta semana?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "Una conducta medida vale más que un curso.",
+    "tags": [
+      "aprender",
+      "habitos"
+    ],
+    "source": "Alfabetización financiera frente a conducta",
+    "sources": [
+      {
+        "publisher": "Management Science",
+        "title": "Financial Literacy, Financial Education, and Downstream Financial Behaviors",
+        "year": "2014",
+        "supports": "Las intervenciones de educación financiera explican una parte muy pequeña de la variación en las conductas financieras."
+      },
+      {
+        "publisher": "Journal of Economic Literature",
+        "title": "The Economic Importance of Financial Literacy: Theory and Evidence",
+        "year": "2014",
+        "supports": "El conocimiento financiero se asocia con planificar y con acumular más riqueza, sobre todo cuando se traduce en decisiones concretas."
+      }
+    ]
+  },
+  "66": {
+    "hook": "El mismo gasto duele distinto según la cuenta de la que sale.",
+    "title": "El mismo gasto, cuentas distintas",
+    "promise": "Tres pasos para que cada cosa salga de su cuenta.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Asigna cada gasto a una cuenta antes del mes.",
+      "No pagues lo diario con la cuenta de las metas.",
+      "Cuando una cuenta se agota, se para; no se toma de otra."
+    ],
+    "objections": [
+      "Sin cuenta asignada, todo sale del mismo pozo.",
+      "La meta pierde si la usas de caja chica.",
+      "La regla solo sirve si el límite es duro."
+    ],
+    "close_question": "¿De qué cuenta sale tu próximo antojo?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "Cada gasto, su cuenta.",
+    "tags": [
+      "presupuesto",
+      "cuentas"
+    ],
+    "source": "Contabilidad mental y presupuestos por categoría",
+    "sources": [
+      {
+        "publisher": "Marketing Science",
+        "title": "Mental Accounting and Consumer Choice",
+        "year": "1985",
+        "supports": "La gente reparte el dinero en cuentas mentales y evalúa cada compra contra la cuenta de la que sale."
+      },
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Mental Budgeting and Consumer Decisions",
+        "year": "1996",
+        "supports": "Los presupuestos por categoría cambian lo que consumes: mal calibrados, llevan a gastar de más en esa categoría."
+      }
+    ]
   }
 }
