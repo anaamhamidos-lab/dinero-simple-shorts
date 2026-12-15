@@ -294,7 +294,9 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
          "-t", f"{total:.2f}", "-c", "copy", base])
     ass = os.path.join(workdir, "subs.ass")
     scaled = [{"w": w["w"], "s": w["s"] / tempo, "e": w["e"] / tempo} for w in timings]
-    write_ass(scaled, ass, badges=step_badges(script, scaled))
+    _badges = step_badges(script, scaled)
+    print("step badges:", [(round(a, 2), round(c, 2)) for a, c in _badges], flush=True)
+    write_ass(scaled, ass, badges=_badges)
     hook = esc(script["hook"].strip()[:60])
     vf = (f"[0:v]eq=contrast=1.08:saturation=1.12,vignette=PI/5,subtitles={ass},"
           f"drawtext=fontfile={FONT}:text='{esc(handle)}':fontsize=40:fontcolor=white@0.75:borderw=3:bordercolor=black@0.6:x=60:y=230,"
@@ -358,6 +360,7 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
          "-vf", f"drawtext=fontfile={FONT}:text='{esc(script['hook'].strip()[:26].rsplit(' ',1)[0].upper() if len(script['hook'].strip())>26 else script['hook'].strip().upper())}':fontsize=64:fontcolor=yellow:borderw=6:bordercolor=black:x=(w-text_w)/2:y=h/2",
          thumb])
     return out, thumb
+
 
 
 
