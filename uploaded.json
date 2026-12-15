@@ -495,5 +495,18 @@
     "at": "2026-12-14T21:07:02.091877",
     "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-bRUmwdectZM/bRUmwdectZM.mp4",
     "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-bRUmwdectZM/caption.json"
+  },
+  {
+    "idea": 42,
+    "style": "slacker_toon",
+    "hook": "Tirar comida es tirar billetes.",
+    "title": "El refrigerador antes que la lista",
+    "video_id": "BKb5nq0dujE",
+    "url": "https://youtube.com/shorts/BKb5nq0dujE",
+    "format": "three sourced points",
+    "script_hash": "0458946b29049f31",
+    "at": "2026-12-15T05:03:46.379707",
+    "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-BKb5nq0dujE/BKb5nq0dujE.mp4",
+    "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-BKb5nq0dujE/caption.json"
   }
 ]
