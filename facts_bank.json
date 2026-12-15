@@ -762,17 +762,17 @@
   "52": {
     "hook": "Un sobre con tu meta ahorra más que tu fuerza de voluntad.",
     "title": "Ponle nombre a tu ahorro",
-    "promise": "Tres pasos para que el dinero de tu meta no se mezcle con el resto.",
-    "save_prompt": "Guárdalo y ponle nombre hoy.",
+    "promise": "Tres pasos para que tu meta no se mezcle.",
+    "save_prompt": "Guárdalo.",
     "points": [
       "Ponle nombre a la meta y al monto que necesita.",
       "No mezcles dos metas en el mismo fondo.",
       "Mira el saldo de esa meta cada mes, no el total de la cuenta."
     ],
     "objections": [
-      "Es el mismo dinero, pero el nombre cambia cómo lo tratas.",
-      "Dos metas en un fondo hacen que ninguna avance.",
-      "El total de la cuenta engaña; el saldo de la meta dice la verdad."
+      "El nombre cambia cómo lo tratas.",
+      "Dos metas en un fondo no avanzan.",
+      "El total de la cuenta engaña."
     ],
     "close_question": "¿Cómo se llama la meta que vas a separar?",
     "cta": "Sigue para más hábitos de dinero.",
@@ -800,17 +800,17 @@
   "53": {
     "hook": "Tener dinero ahorrado y pagar intereses al mismo tiempo es más común de lo que crees.",
     "title": "Ahorro y deuda a la vez",
-    "promise": "Tres pasos para dejar de pagar intereses con dinero que ya tienes.",
-    "save_prompt": "Guárdalo y revisa tu caso este mes.",
+    "promise": "Tres pasos para dejar de pagar intereses de más.",
+    "save_prompt": "Guárdalo.",
     "points": [
       "Compara lo que te rinde el ahorro con lo que te cobra la deuda.",
       "Usa una parte del ahorro para bajar el saldo más caro.",
       "No vuelvas a llenar la tarjeta el mismo mes."
     ],
     "objections": [
-      "Casi nunca ganas: la tarjeta cobra mucho más de lo que rinde la cuenta.",
-      "No es quedarte sin colchón: deja el fondo de emergencia y usa el resto.",
-      "Si el saldo sube otra vez, el problema no era el ahorro."
+      "La tarjeta cobra más de lo que rinde la cuenta.",
+      "Deja el colchón y usa el resto.",
+      "Si el saldo sube otra vez, no era el ahorro."
     ],
     "close_question": "¿Cuánto pagas de intereses teniendo dinero disponible?",
     "cta": "Sigue para más hábitos de dinero.",
@@ -839,16 +839,16 @@
     "hook": "Comprar ahora y pagar después no reparte el costo: lo esconde.",
     "title": "Cuotas que se vuelven deuda",
     "promise": "Tres pasos para usar el pago en cuotas sin que termine en la tarjeta.",
-    "save_prompt": "Guárdalo antes de la próxima compra en cuotas.",
+    "save_prompt": "Guárdalo.",
     "points": [
       "Mira con qué pagas la cuota, no solo cuándo vence.",
       "Suma todas las cuotas del mes antes de aceptar otra.",
       "Paga la cuota con débito o efectivo si puedes."
     ],
     "objections": [
-      "Si la cuota va a la tarjeta, ya estás pagando intereses.",
+      "Si la cuota va a la tarjeta, pagas intereses.",
       "Cuatro compras pequeñas hacen una cuota grande.",
-      "El problema no es la app, es el medio que la financia."
+      "El problema es el medio, no la app."
     ],
     "close_question": "¿Cuántas cuotas tienes este mes?",
     "cta": "Sigue para más hábitos de dinero.",
@@ -877,16 +877,16 @@
     "hook": "El recibo de la tarjeta te dice cuánto pagar, y ese número es tu peor consejero.",
     "title": "El pago mínimo alarga la deuda",
     "promise": "Tres pasos para dejar de pagar el mínimo sin agobiarte.",
-    "save_prompt": "Guárdalo antes del próximo recibo.",
+    "save_prompt": "Guárdalo.",
     "points": [
       "Calcula el saldo total y repártelo en los meses que puedes sostener.",
       "Paga siempre por encima del mínimo, aunque sea poco.",
       "Deja el pago programado para el día que cobras."
     ],
     "objections": [
-      "El mínimo está pensado para que la deuda dure, no para que la termines.",
+      "El mínimo está pensado para que la deuda dure.",
       "Un poco más cada mes cambia la fecha final.",
-      "Programado no es lo mismo que dejarlo en el mínimo."
+      "Programado no es lo mismo que el mínimo."
     ],
     "close_question": "¿Cuánto pagaste el mes pasado por encima del mínimo?",
     "cta": "Sigue para más hábitos de dinero.",
@@ -914,8 +914,8 @@
   "56": {
     "hook": "Un mes de gastos guardado no es un lujo; es lo que evita el crédito caro.",
     "title": "Empieza con un mes",
-    "promise": "Tres pasos para llegar a un mes de gastos guardado aunque empieces hoy.",
-    "save_prompt": "Guárdalo y empieza esta semana.",
+    "promise": "Tres pasos para llegar a un mes guardado.",
+    "save_prompt": "Guárdalo.",
     "points": [
       "Calcula cuánto gastas en un mes normal, no en uno bueno.",
       "Junta un mes de gastos antes de pensar en tres.",
@@ -953,7 +953,7 @@
     "hook": "La lista no falla en el supermercado; falla el hambre con la que entras.",
     "title": "No compres con hambre",
     "promise": "Tres pasos para que la compra de la semana no dependa de cómo llegas.",
-    "save_prompt": "Guárdalo antes de la próxima compra.",
+    "save_prompt": "Guárdalo.",
     "points": [
       "Compra después de comer, no antes.",
       "Lleva la lista cerrada y no la cambies en el pasillo.",
@@ -961,8 +961,8 @@
     ],
     "objections": [
       "El hambre decide por ti qué entra al carrito.",
-      "Lo que añades en el pasillo no estaba en tu plan de comidas.",
-      "Al final del recorrido ya llevas lo que necesitabas."
+      "Lo del pasillo no estaba en tu plan.",
+      "Al final ya llevas lo necesario."
     ],
     "close_question": "¿A qué hora haces la compra de la semana?",
     "cta": "Sigue para más hábitos de dinero.",
@@ -984,17 +984,17 @@
   "58": {
     "hook": "El dinero que llega de golpe no es sueldo; tu cabeza lo trata como otra cosa.",
     "title": "La prima no es sueldo",
-    "promise": "Tres pasos para que la prima o el reembolso no desaparezca en dos semanas.",
-    "save_prompt": "Guárdalo antes de que llegue.",
+    "promise": "Tres pasos para que la prima no desaparezca.",
+    "save_prompt": "Guárdalo.",
     "points": [
       "Decide el destino antes de que el dinero llegue.",
       "Separa una parte en la cuenta de la meta el mismo día.",
       "Gasta el resto con un límite escrito."
     ],
     "objections": [
-      "El dinero que llega de golpe se siente menos real y se gasta más rápido.",
-      "Si esperas a verlo en la cuenta, ya tendrás un plan para él.",
-      "Un límite escrito evita que el regalo se vuelva rutina."
+      "El dinero de golpe se siente menos real.",
+      "Si esperas a verlo, ya tendrás plan.",
+      "Un límite escrito evita la rutina."
     ],
     "close_question": "¿Qué vas a hacer con el próximo dinero que llegue de golpe?",
     "cta": "Sigue para más hábitos de dinero.",
@@ -1022,8 +1022,8 @@
   "59": {
     "hook": "Saber más de dinero no te hace ahorrar; tener el plan escrito sí.",
     "title": "Saber de dinero no alcanza",
-    "promise": "Tres pasos para convertir lo que sabes en una decisión que se ejecuta.",
-    "save_prompt": "Guárdalo y escribe la regla hoy.",
+    "promise": "Tres pasos para convertir lo que sabes en decisión.",
+    "save_prompt": "Guárdalo.",
     "points": [
       "Escribe una sola regla de dinero para este mes.",
       "Ata la regla a un momento que ya existe: el cobro.",
@@ -1031,8 +1031,8 @@
     ],
     "objections": [
       "Saber mucho y no decidir deja el saldo igual.",
-      "Sin momento, la regla es solo una buena intención.",
-      "Una regla ajustada vale más que diez ideas nuevas."
+      "Sin momento, la regla es una intención.",
+      "Una regla ajustada vale más que diez ideas."
     ],
     "close_question": "¿Cuál es la regla que vas a escribir hoy?",
     "cta": "Sigue para más hábitos de dinero.",
@@ -1060,17 +1060,17 @@
   "60": {
     "hook": "El préstamo rápido no resuelve el imprevisto; lo convierte en meses.",
     "title": "El crédito más caro en el peor momento",
-    "promise": "Tres pasos para no firmar el crédito caro el día que aprieta.",
-    "save_prompt": "Guárdalo antes de firmar nada.",
+    "promise": "Tres pasos para no firmar el crédito caro.",
+    "save_prompt": "Guárdalo.",
     "points": [
       "Escribe cuánto vas a pagar en total, no cuánto recibes hoy.",
       "Mira primero lo que ya tienes: fondo, ahorro, un pago aplazado.",
       "Pide el préstamo un día después de la urgencia, no el mismo día."
     ],
     "objections": [
-      "El total es la cifra que decide, no el monto que entra.",
-      "Casi siempre hay una parte del problema que ya está cubierta.",
-      "Un día de espera cambia la decisión más de lo que crees."
+      "El total decide, no el monto que entra.",
+      "Casi siempre hay una parte ya cubierta.",
+      "Un día de espera cambia la decisión."
     ],
     "close_question": "¿Qué te costaría en total el crédito que estás mirando?",
     "cta": "Sigue para más hábitos de dinero.",
@@ -1098,17 +1098,17 @@
   "61": {
     "hook": "Seguir usando algo porque ya lo pagaste es la forma más cara de ahorrar.",
     "title": "Cancelar no es perder lo pagado",
-    "promise": "Tres pasos para soltar lo que ya no te sirve sin sentir que pierdes.",
-    "save_prompt": "Guárdalo antes de la próxima renovación.",
+    "promise": "Tres pasos para soltar lo que ya no te sirve.",
+    "save_prompt": "Guárdalo.",
     "points": [
       "Pregúntate si lo pagarías hoy otra vez, al precio de hoy.",
       "Cuenta lo que cuesta mantenerlo, no lo que costó.",
       "Cancela hoy y anota lo que deja de salir cada mes."
     ],
     "objections": [
-      "Lo que ya pagaste no cambia con la decisión de hoy.",
-      "El costo pasado es historia; el costo futuro es tu decisión.",
-      "Ver el monto que deja de salir hace visible la ganancia."
+      "Lo ya pagado no cambia con la decisión de hoy.",
+      "El costo pasado es historia.",
+      "Ver lo que deja de salir muestra la ganancia."
     ],
     "close_question": "¿Qué mantienes solo por lo que costó?",
     "cta": "Sigue para más hábitos de dinero.",
@@ -1136,8 +1136,8 @@
   "62": {
     "hook": "Un presupuesto con categorías flexibles es el que se gasta.",
     "title": "El presupuesto sin huecos",
-    "promise": "Tres pasos para que tu presupuesto no tenga huecos por donde se va el dinero.",
-    "save_prompt": "Guárdalo para el próximo mes.",
+    "promise": "Tres pasos para que el presupuesto no tenga huecos.",
+    "save_prompt": "Guárdalo.",
     "points": [
       "Fija el monto de cada categoría y no lo muevas dentro del mes.",
       "Si sobra en una categoría, guárdalo en lugar de pasarlo a otra.",
@@ -1174,8 +1174,8 @@
   "63": {
     "hook": "El anuncio de crédito no te informa; está escrito para que pidas.",
     "title": "El gancho del crédito",
-    "promise": "Tres pasos para mirar una oferta de crédito sin caer en el gancho.",
-    "save_prompt": "Guárdalo antes de aceptar una oferta.",
+    "promise": "Tres pasos para mirar una oferta de crédito.",
+    "save_prompt": "Guárdalo.",
     "points": [
       "Busca la tasa y el total antes de leer cualquier otra cosa.",
       "Ignora la foto y la frase amable: no cambian lo que pagas.",
