@@ -1,6 +1,6 @@
 """Builds a 1080x1920 Short with ffmpeg: stock clips (Pexels) or Pillow fallback, word-by-word captions,
 hook text, progress bar, watermark, synthesized royalty-free music + whoosh."""
-import os, re, random, subprocess, time, requests
+import os, re, random, subprocess, time, unicodedata, requests
 from voice import duration
 
 W, H = 1080, 1920
@@ -213,26 +213,59 @@ def write_ass(timings, path, badges=None):
 
 
 def _norm_word(w):
-    w = re.sub(r"[^0-9a-záéíóúñü]+", "", (w or "").lower())
-    return w
+    w = unicodedata.normalize("NFD", (w or "").lower())
+    w = "".join(c for c in w if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^0-9a-z]+", "", w)
+
+
+def _step_texts(script):
+    """The three spoken steps: the bank's points when present, else the body split into its
+    sentences (the LLM path returns no points). Objections are not needed: a badge runs from
+    its step's first word to the next step's first word."""
+    pts = [str(p).strip() for p in (script.get("points") or []) if str(p).strip()]
+    if pts:
+        return pts
+    body = str(script.get("body") or "").strip()
+    parts = [s.strip() for s in re.split(r"(?<=[.!?])\s+", body) if s.strip()]
+    return parts if len(parts) == 3 else []
+
+
+def _find_seq(words, toks, start):
+    n = len(toks)
+    for i in range(start, len(words)):
+        if words[i] != toks[0]:
+            continue
+        if n == 1 or (i + 1 < len(words) and words[i + 1] == toks[1]):
+            return i
+    return None
 
 
 def step_badges(script, timings):
     """Times for a 1/2/3 badge per numbered step: start at the step's first spoken word,
     end where the next step starts (last one ends with the final spoken word)."""
-    steps = [(p + " " + o).strip() for p, o in zip(script.get("points") or [], script.get("objections") or [])]
-    steps = [s for s in steps if s]
+    steps = _step_texts(script)
     if not steps or not timings:
         return []
     words = [_norm_word(t.get("w", "")) for t in timings]
-    starts, idx = [], 0
+    starts, idx, misses = [], 0, []
     for s in steps:
-        first = _norm_word(s.split()[0])
-        j = next((k for k in range(idx, len(words)) if words[k] == first), None)
+        toks = [t for t in (_norm_word(x) for x in s.split()) if t]
+        j = None
+        for lead in range(min(4, len(toks))):
+            cand = toks[lead:]
+            if not cand:
+                break
+            j = _find_seq(words, cand[:2] if len(cand) > 1 else cand, idx)
+            if j is not None:
+                break
         if j is None:
-            return []
+            misses.append(s[:40])
+            continue
         starts.append(j)
         idx = j + 1
+    print("step badges: starts", starts, "misses", misses, flush=True)
+    if len(starts) != len(steps):
+        return []
     end = timings[-1].get("e", timings[-1].get("s", 0))
     out = []
     for i, j in enumerate(starts):
@@ -360,6 +393,7 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
          "-vf", f"drawtext=fontfile={FONT}:text='{esc(script['hook'].strip()[:26].rsplit(' ',1)[0].upper() if len(script['hook'].strip())>26 else script['hook'].strip().upper())}':fontsize=64:fontcolor=yellow:borderw=6:bordercolor=black:x=(w-text_w)/2:y=h/2",
          thumb])
     return out, thumb
+
 
 
 
