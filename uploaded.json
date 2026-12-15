@@ -508,5 +508,18 @@
     "at": "2026-12-15T05:03:46.379707",
     "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-BKb5nq0dujE/BKb5nq0dujE.mp4",
     "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-BKb5nq0dujE/caption.json"
+  },
+  {
+    "idea": 43,
+    "style": "thick_line",
+    "hook": "Esperar a que sobre no funciona: nunca sobra.",
+    "title": "P\u00e1gate el mismo d\u00eda del cobro",
+    "video_id": "U8h4MO-1OJo",
+    "url": "https://youtube.com/shorts/U8h4MO-1OJo",
+    "format": "three sourced points",
+    "script_hash": "ca0051b5655d8a36",
+    "at": "2026-12-15T12:06:29.912045",
+    "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-U8h4MO-1OJo/U8h4MO-1OJo.mp4",
+    "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-U8h4MO-1OJo/caption.json"
   }
 ]
