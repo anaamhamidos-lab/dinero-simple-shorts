@@ -420,17 +420,17 @@
   "43": {
     "hook": "Esperar a que sobre no funciona: nunca sobra.",
     "title": "Págate el mismo día del cobro",
-    "promise": "Tres pasos para que el ahorro salga el mismo día del cobro.",
-    "save_prompt": "Guárdalo antes del próximo cobro.",
+    "promise": "Tres pasos para apartar el ahorro el día del cobro.",
+    "save_prompt": "Guárdalo para el cobro.",
     "points": [
       "Mueve el ahorro el mismo día del cobro, no al final del mes.",
       "Deja la transferencia programada para esa fecha, sin decidirla cada mes.",
       "Empieza con una cantidad que no duela y súbela con el siguiente aumento."
     ],
     "objections": [
-      "Al final del mes, el dinero que queda siempre es cero.",
-      "No dependas de acordarte: el aviso en la fecha correcta sostiene el plan.",
-      "No necesitas un monto heroico; el compromiso por adelantado hace el trabajo."
+      "Al final del mes no queda nada.",
+      "No dependas de acordarte: el aviso lo sostiene.",
+      "No necesitas un monto heroico."
     ],
     "close_question": "¿Cuánto puedes apartar el mismo día del cobro?",
     "cta": "Sigue para más hábitos de dinero.",
@@ -458,17 +458,17 @@
   "44": {
     "hook": "Usar la tarjeta para tener control es lo que te hace gastar más.",
     "title": "El medio de pago cambia lo que pagas",
-    "promise": "Tres pasos para que el gasto que se escapa vuelva a doler.",
-    "save_prompt": "Guárdalo para la próxima compra.",
+    "promise": "Tres pasos para que ese gasto vuelva a doler.",
+    "save_prompt": "Guárdalo para la compra.",
     "points": [
       "Paga en efectivo solo la categoría que se te escapa.",
       "Anota el monto en el momento de pagar.",
       "Antes de pagar con tarjeta, pregúntate cuánto pagarías en efectivo."
     ],
     "objections": [
-      "No tienes que volver al efectivo para todo; con una basta.",
-      "Escribirlo no es burocracia: anotar el monto es el freno.",
-      "No es falta de carácter: el medio cambia el precio que aceptas."
+      "No vuelvas al efectivo para todo.",
+      "Anotar el monto es el freno.",
+      "No es carácter: el medio cambia el precio."
     ],
     "close_question": "¿En qué categoría se te va el dinero sin darte cuenta?",
     "cta": "Sigue para más hábitos de dinero.",
@@ -497,15 +497,15 @@
     "hook": "Un presupuesto en una sola línea no sirve; el que funciona va por categorías.",
     "title": "Cuatro sobres y sabes dónde vas",
     "promise": "Tres pasos para repartir el mes en cuatro categorías y saber dónde vas.",
-    "save_prompt": "Guárdalo para el próximo mes.",
+    "save_prompt": "Guárdalo para el mes.",
     "points": [
       "Divide el mes en tres o cuatro categorías, no en veinte.",
       "Separa el dinero de cada categoría en cuentas distintas.",
       "Revisa una vez por semana, no todos los días."
     ],
     "objections": [
-      "Demasiadas categorías es por lo que abandonas en una semana.",
-      "Si todo está en la misma cuenta, el presupuesto es un deseo.",
+      "Con veinte categorías abandonas en una semana.",
+      "Todo en una cuenta es solo un deseo.",
       "Revisar a diario cansa y no cambia nada."
     ],
     "close_question": "¿Cuántas categorías tienes hoy en tu presupuesto?",
@@ -534,7 +534,7 @@
   "46": {
     "hook": "Decidir ahorrar no sirve; decidir cuándo y cuánto sí.",
     "title": "La frase que se ejecuta sola",
-    "promise": "Tres pasos para convertir quiero ahorrar en una frase con día y hora.",
+    "promise": "Tres pasos para escribir la frase con día y hora.",
     "save_prompt": "Guárdalo y escríbelo hoy.",
     "points": [
       "Escribe la frase con día y hora: cuando cobre el 30, transfiero 300.",
@@ -542,9 +542,9 @@
       "Deja el recordatorio la víspera, no el mismo día."
     ],
     "objections": [
-      "Una intención vaga no se ejecuta; una con hora y lugar sí.",
-      "No necesitas fuerza de voluntad nueva, solo un disparador que ya existe.",
-      "El aviso no es para motivarte: es para que el plan no se caiga."
+      "Una intención vaga no se ejecuta.",
+      "No necesitas voluntad nueva, solo un disparador.",
+      "El aviso evita que el plan se caiga."
     ],
     "close_question": "¿Cuál es la frase que vas a escribir hoy?",
     "cta": "Sigue para más hábitos de dinero.",
@@ -573,16 +573,16 @@
     "hook": "Pagar por adelantado no te hace más consciente del costo: te hace olvidarlo.",
     "title": "Lo que prepagas se siente gratis",
     "promise": "Tres pasos para que una compra grande no se vuelva invisible.",
-    "save_prompt": "Guárdalo antes de la próxima renovación.",
+    "save_prompt": "Guárdalo antes de renovar.",
     "points": [
       "Anota lo que pagaste donde lo vas a usar.",
       "Desconfía del plan anual si no lo usas todas las semanas.",
       "Calcula cuántas veces lo usarás el primer mes antes de prepagar."
     ],
     "objections": [
-      "El costo se desvanece con el tiempo; verlo escrito te devuelve la referencia.",
+      "El costo se desvanece; verlo escrito te devuelve la referencia.",
       "Pagar doce meses de golpe separa el pago del uso.",
-      "El descuento del plan largo no compensa lo que no vas a consumir."
+      "El descuento no compensa lo que no vas a consumir."
     ],
     "close_question": "¿Qué pagaste por adelantado y ya no usas?",
     "cta": "Sigue para más hábitos de dinero.",
@@ -611,16 +611,16 @@
     "hook": "Tu presupuesto no falla en lo diario; falla en lo que pasa una vez al año.",
     "title": "El gasto que no planeaste",
     "promise": "Tres pasos para que el gasto raro del año deje de romperte el mes.",
-    "save_prompt": "Guárdalo antes del próximo imprevisto.",
+    "save_prompt": "Guárdalo para el imprevisto.",
     "points": [
       "Separa una parte fija del mes para lo extraordinario.",
       "Mira los imprevistos del año pasado en tus extractos y cópialos.",
       "Trata cada imprevisto como parte del presupuesto, no como excepción."
     ],
     "objections": [
-      "No es un gasto raro si se repite cada año.",
-      "No hace falta memoria: los extractos ya lo dicen.",
-      "Decir que es solo esta vez es lo que rompe el mes."
+      "No es raro si se repite cada año.",
+      "No hace falta memoria: los extractos lo dicen.",
+      "Decir que es solo esta vez rompe el mes."
     ],
     "close_question": "¿Qué gasto extraordinario se te repite cada año?",
     "cta": "Sigue para más hábitos de dinero.",
@@ -648,17 +648,17 @@
   "49": {
     "hook": "Tener el ahorro a la mano es la razón por la que no hay ahorro.",
     "title": "La cuenta que no puedes tocar",
-    "promise": "Tres pasos para que el ahorro deje de estar a un clic de distancia.",
-    "save_prompt": "Guárdalo antes de abrir la cuenta.",
+    "promise": "Tres pasos para que el ahorro deje de estar a un clic.",
+    "save_prompt": "Guárdalo antes de abrirla.",
     "points": [
       "Abre una cuenta aparte sin tarjeta ni acceso desde la app del día a día.",
       "Ponle un nombre y un monto concreto a esa cuenta.",
       "Deja la transferencia programada para que salga sin que decidas."
     ],
     "objections": [
-      "No es la misma plata: lo que cambia es lo difícil que es sacarla.",
-      "Sin nombre ni monto, la cuenta se vuelve el fondo de todo.",
-      "No te vas a quedar corto si empiezas con una cantidad pequeña."
+      "Lo que cambia es lo difícil que es sacarla.",
+      "Sin nombre ni monto, la cuenta es el fondo de todo.",
+      "Empieza con una cantidad pequeña."
     ],
     "close_question": "¿Para qué meta abrirías una cuenta aparte?",
     "cta": "Sigue para más hábitos de dinero.",
@@ -687,15 +687,15 @@
     "hook": "No decides mal porque no sepas; decides mal porque el dinero que falta ocupa la cabeza.",
     "title": "Decide cuando estás tranquilo",
     "promise": "Tres pasos para dejar las decisiones de dinero tomadas antes del día que aprieta.",
-    "save_prompt": "Guárdalo para el próximo mes ajustado.",
+    "save_prompt": "Guárdalo para el mes ajustado.",
     "points": [
       "Escribe tus reglas de gasto un día tranquilo, no el día que falta.",
       "Deja automatizado lo que se repite cada mes.",
       "Revisa tus números una vez, en un momento de calma."
     ],
     "objections": [
-      "Las reglas escritas en calma son las que aguantan el apuro.",
-      "Automatizar no es perder control: es no decidir cien veces lo mismo.",
+      "Las reglas escritas en calma aguantan el apuro.",
+      "Automatizar no es perder control.",
       "Revisar estresado cansa y no arregla nada."
     ],
     "close_question": "¿Qué decisión de dinero puedes dejar tomada hoy?",
@@ -725,7 +725,7 @@
     "hook": "Pagar el recibo cuando llega no es orden; es lo que evita que se te olvide lo que cuesta.",
     "title": "Paga el recibo el día que llega",
     "promise": "Tres pasos para que los pagos fijos dejen de pasar sin que los veas.",
-    "save_prompt": "Guárdalo antes del próximo recibo.",
+    "save_prompt": "Guárdalo para el recibo.",
     "points": [
       "Paga el recibo el día que llega y anota el monto.",
       "Si tienes débito automático, revisa el total una vez al mes.",
@@ -733,8 +733,8 @@
     ],
     "objections": [
       "Anotar el monto hace que el pago pese.",
-      "El automático es cómodo y también es la forma de olvidarlo.",
-      "Verlos juntos muestra el tamaño real, no cien cargos sueltos."
+      "El automático es cómodo y también es olvidarlo.",
+      "Verlos juntos muestra el tamaño real."
     ],
     "close_question": "¿Qué recibo pagas sin mirar el monto?",
     "cta": "Sigue para más hábitos de dinero.",
