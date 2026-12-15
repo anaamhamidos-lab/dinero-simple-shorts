@@ -1398,5 +1398,95 @@
         "supports": "Los recordatorios en la fecha correcta aumentan el cumplimiento de un compromiso."
       }
     ]
+  },
+  "69": {
+    "hook": "Ganas más y el ahorro sigue en cero. No es mala suerte, es el orden.",
+    "title": "El ahorro que desaparece",
+    "promise": "Tres cambios, ninguno cuesta dinero.",
+    "save_prompt": "Guarda esto.",
+    "points": [
+      "Aparta el ahorro el mismo día del cobro.",
+      "Ponlo en un lugar separado del gasto diario.",
+      "Empieza con una cantidad pequeña y fija."
+    ],
+    "objections": [
+      "Si esperas a que sobre, nunca sobra.",
+      "A la vista, se gasta: el dinero que ves ya tiene destino.",
+      "El hábito se entrena con poco y seguido."
+    ],
+    "close_question": "¿Cuándo apartas tu ahorro?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "El ahorro se aparta primero o no existe.",
+    "tags": [
+      "ahorro",
+      "dinero",
+      "presupuesto"
+    ],
+    "source": "Dinero bank entry 69: el orden del ahorro",
+    "sources": [
+      {
+        "publisher": "Quarterly Journal of Economics",
+        "title": "Tying Odysseus to the mast: evidence from a commitment savings product in the Philippines (Ashraf, Karlan & Yin)",
+        "year": "2006",
+        "supports": "Quienes comprometieron su ahorro por adelantado, con una restricción para retirarlo, ahorraron bastante más que quienes solo tenían la intención de ahorrar."
+      },
+      {
+        "publisher": "American Economic Review",
+        "title": "Why don't the poor save more? Evidence from health savings experiments (Dupas & Robinson)",
+        "year": "2013",
+        "supports": "Una cuenta separada y etiquetada para un solo objetivo aumentó el ahorro, porque el dinero dejó de estar junto al gasto diario."
+      },
+      {
+        "publisher": "Journal of Economic Literature",
+        "title": "The economic importance of financial literacy: theory and evidence (Lusardi & Mitchell)",
+        "year": "2014",
+        "supports": "Quien planifica su dinero ahorra más que quien decide sobre la marcha, y la diferencia aparece incluso con ingresos parecidos."
+      }
+    ]
+  },
+  "70": {
+    "hook": "Pagar en cuatro se siente gratis. Casi nunca lo es.",
+    "title": "El botón que se come el mes siguiente",
+    "promise": "Tres cosas antes de pulsar.",
+    "save_prompt": "Guarda esto.",
+    "points": [
+      "Lee qué pasa si un pago falla.",
+      "Suma comisiones y recargos al precio.",
+      "Divide el total entre tus gastos fijos del mes."
+    ],
+    "objections": [
+      "Un cobro rechazado puede traer recargo.",
+      "El cero por ciento suele tener fecha de fin.",
+      "Si la cuota no cabe en el mes, no cabe."
+    ],
+    "close_question": "¿Cuántos planes de pago tienes abiertos ahora?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "Cuatro pagos hoy son un compromiso el mes que viene.",
+    "tags": [
+      "credito",
+      "compras",
+      "dinero"
+    ],
+    "source": "Dinero bank entry 70: pagar a plazos",
+    "sources": [
+      {
+        "publisher": "Journal of Behavioral and Experimental Finance",
+        "title": "Buy now, pay later (BNPL)... on your credit card (Guttman-Kenney, Firth & Gathergood)",
+        "year": "2023",
+        "supports": "Quienes usaban pago en cuotas tenían bastante más probabilidad de quedarse en descubierto y de acumular otras deudas caras que personas parecidas que no lo usaban."
+      },
+      {
+        "publisher": "Journal of Economic Literature",
+        "title": "The economic importance of financial literacy: theory and evidence (Lusardi & Mitchell)",
+        "year": "2014",
+        "supports": "Quien entiende menos de intereses y comisiones termina pagando más por lo mismo, sobre todo en crédito al consumo."
+      },
+      {
+        "publisher": "Quarterly Journal of Economics",
+        "title": "Tying Odysseus to the mast: evidence from a commitment savings product in the Philippines (Ashraf, Karlan & Yin)",
+        "year": "2006",
+        "supports": "Comprometer el dinero por adelantado cambia la conducta más que la intención de tener cuidado, por eso las reglas del plan importan más que su tasa anunciada."
+      }
+    ]
   }
 }
