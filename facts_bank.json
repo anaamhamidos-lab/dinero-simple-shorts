@@ -572,7 +572,7 @@
   "47": {
     "hook": "Pagar por adelantado no te hace más consciente del costo: te hace olvidarlo.",
     "title": "Lo que prepagas se siente gratis",
-    "promise": "Tres pasos para que una compra grande no se vuelva invisible.",
+    "promise": "Tres pasos para que no se vuelva invisible.",
     "save_prompt": "Guárdalo antes de renovar.",
     "points": [
       "Anota lo que pagaste donde lo vas a usar.",
@@ -580,7 +580,7 @@
       "Calcula cuántas veces lo usarás el primer mes antes de prepagar."
     ],
     "objections": [
-      "El costo se desvanece; verlo escrito te devuelve la referencia.",
+      "Verlo escrito te devuelve la referencia.",
       "Pagar doce meses de golpe separa el pago del uso.",
       "El descuento no compensa lo que no vas a consumir."
     ],
@@ -610,11 +610,11 @@
   "48": {
     "hook": "Tu presupuesto no falla en lo diario; falla en lo que pasa una vez al año.",
     "title": "El gasto que no planeaste",
-    "promise": "Tres pasos para que el gasto raro del año deje de romperte el mes.",
+    "promise": "Tres pasos para el gasto raro del año.",
     "save_prompt": "Guárdalo para el imprevisto.",
     "points": [
       "Separa una parte fija del mes para lo extraordinario.",
-      "Mira los imprevistos del año pasado en tus extractos y cópialos.",
+      "Copia los imprevistos del año pasado de tus extractos.",
       "Trata cada imprevisto como parte del presupuesto, no como excepción."
     ],
     "objections": [
@@ -651,13 +651,13 @@
     "promise": "Tres pasos para que el ahorro deje de estar a un clic.",
     "save_prompt": "Guárdalo antes de abrirla.",
     "points": [
-      "Abre una cuenta aparte sin tarjeta ni acceso desde la app del día a día.",
+      "Abre una cuenta aparte, sin tarjeta ni acceso desde la app.",
       "Ponle un nombre y un monto concreto a esa cuenta.",
       "Deja la transferencia programada para que salga sin que decidas."
     ],
     "objections": [
       "Lo que cambia es lo difícil que es sacarla.",
-      "Sin nombre ni monto, la cuenta es el fondo de todo.",
+      "Sin nombre ni monto, es el fondo de todo.",
       "Empieza con una cantidad pequeña."
     ],
     "close_question": "¿Para qué meta abrirías una cuenta aparte?",
@@ -724,7 +724,7 @@
   "51": {
     "hook": "Pagar el recibo cuando llega no es orden; es lo que evita que se te olvide lo que cuesta.",
     "title": "Paga el recibo el día que llega",
-    "promise": "Tres pasos para que los pagos fijos dejen de pasar sin que los veas.",
+    "promise": "Tres pasos para ver los pagos fijos.",
     "save_prompt": "Guárdalo para el recibo.",
     "points": [
       "Paga el recibo el día que llega y anota el monto.",
