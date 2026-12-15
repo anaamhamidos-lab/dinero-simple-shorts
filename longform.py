@@ -37,7 +37,7 @@ def main():
     dry = "--dry-run" in sys.argv or os.getenv("DRY_RUN") == "true"
     ideas = json.load(open("longform_ideas.json"))
     log = json.load(open("longform_uploaded.json")) if os.path.exists("longform_uploaded.json") else []
-    pool = [i for i in ideas if i["id"] not in {x["idea"] for x in log}]
+    pool = [i for i in ideas if i["id"] not in {x["idea"] for x in log} and i.get("status") != "needs_source"]
     if not pool:
         print("All long-form ideas used. Add more to longform_ideas.json.")
         return 1
@@ -93,7 +93,20 @@ def main():
     if dry:
         print("DRY RUN done: final.mp4 thumb.jpg")
         return 0
-    meta = {"title": idea["title"], "description_line": idea["description_line"], "tags": idea.get("tags", [])}
+    # Every long-form description names the source behind each claim. An entry with no
+    # sources does not ship, the same rule the shorts bank follows.
+    src = idea.get("sources") or []
+    if not src:
+        raise SystemExit("longform idea %s has no sources; an unsourced long-form does not ship" % idea.get("id"))
+    src_lines = ["Fuentes:"]
+    for s in src:
+        for k in ("publisher", "title", "year", "supports"):
+            if not str(s.get(k) or "").strip():
+                raise SystemExit("longform idea %s has a source missing %s" % (idea.get("id"), k))
+        src_lines.append('- %s, "%s" (%s). Sostiene: "%s"' % (s["publisher"].strip(), s["title"].strip(),
+                                                              str(s["year"]).strip(), s["supports"].strip()))
+    desc_line = idea["description_line"].rstrip() + "\n\n" + "\n".join(src_lines)
+    meta = {"title": idea["title"], "description_line": desc_line, "tags": idea.get("tags", [])}
     vid = None
     for attempt in range(3):
         try:
@@ -116,3 +129,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
