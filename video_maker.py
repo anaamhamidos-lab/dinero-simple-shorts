@@ -182,11 +182,12 @@ def ass_time(t):
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
-def write_ass(timings, path):
+def write_ass(timings, path, badges=None):
     head = (f"[Script Info]\nScriptType: v4.00+\nPlayResX: {W}\nPlayResY: {H}\n\n[V4+ Styles]\n"
             "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
             "Style: Main,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,1,0,1,8,3,2,90,150,520,1\n"
-            "Style: Hi,DejaVu Sans,78,&H0000E0FF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,1,0,1,8,3,2,90,150,520,1\n\n"
+            "Style: Hi,DejaVu Sans,78,&H0000E0FF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,1,0,1,8,3,2,90,150,520,1\n"
+            "Style: Badge,DejaVu Sans,150,&H0000E0FF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,1,0,1,10,4,9,0,60,140,1\n\n"
             "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n")
     # group words into short phrases (3-4 words, break after punctuation)
     chunks, cur = [], []
@@ -204,7 +205,41 @@ def write_ass(timings, path):
         txt = " ".join(x["w"] for x in c).replace("{", "").replace("}", "")
         fade = "{\\fad(60,0)\\fscx92\\fscy92\\t(0,110,\\fscx100\\fscy100)}"
         lines.append(f"Dialogue: 0,{ass_time(s)},{ass_time(e)},Main,,0,0,0,,{fade}{txt}")
+    # numbered step badges: one big digit on screen for the length of each step
+    for n, (bs, be) in enumerate((badges or []), start=1):
+        if be > bs:
+            lines.append(f"Dialogue: 1,{ass_time(bs)},{ass_time(be)},Badge,,0,0,0,,{n}")
     open(path, "w").write(head + "\n".join(lines) + "\n")
+
+
+def _norm_word(w):
+    w = re.sub(r"[^0-9a-záéíóúñü]+", "", (w or "").lower())
+    return w
+
+
+def step_badges(script, timings):
+    """Times for a 1/2/3 badge per numbered step: start at the step's first spoken word,
+    end where the next step starts (last one ends with the final spoken word)."""
+    steps = [(p + " " + o).strip() for p, o in zip(script.get("points") or [], script.get("objections") or [])]
+    steps = [s for s in steps if s]
+    if not steps or not timings:
+        return []
+    words = [_norm_word(t.get("w", "")) for t in timings]
+    starts, idx = [], 0
+    for s in steps:
+        first = _norm_word(s.split()[0])
+        j = next((k for k in range(idx, len(words)) if words[k] == first), None)
+        if j is None:
+            return []
+        starts.append(j)
+        idx = j + 1
+    end = timings[-1].get("e", timings[-1].get("s", 0))
+    out = []
+    for i, j in enumerate(starts):
+        bs = timings[j].get("s", 0)
+        be = timings[starts[i + 1]].get("s", 0) if i + 1 < len(starts) else end
+        out.append((bs, be))
+    return out
 
 
 def esc(s):
@@ -258,7 +293,8 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(workdir, "list.txt"),
          "-t", f"{total:.2f}", "-c", "copy", base])
     ass = os.path.join(workdir, "subs.ass")
-    write_ass([{"w": w["w"], "s": w["s"] / tempo, "e": w["e"] / tempo} for w in timings], ass)
+    scaled = [{"w": w["w"], "s": w["s"] / tempo, "e": w["e"] / tempo} for w in timings]
+    write_ass(scaled, ass, badges=step_badges(script, scaled))
     hook = esc(script["hook"].strip()[:60])
     vf = (f"[0:v]eq=contrast=1.08:saturation=1.12,vignette=PI/5,subtitles={ass},"
           f"drawtext=fontfile={FONT}:text='{esc(handle)}':fontsize=40:fontcolor=white@0.75:borderw=3:bordercolor=black@0.6:x=60:y=230,"
@@ -322,6 +358,7 @@ def make(script: dict, timings: list, workdir="work", out="final.mp4", handle="@
          "-vf", f"drawtext=fontfile={FONT}:text='{esc(script['hook'].strip()[:26].rsplit(' ',1)[0].upper() if len(script['hook'].strip())>26 else script['hook'].strip().upper())}':fontsize=64:fontcolor=yellow:borderw=6:bordercolor=black:x=(w-text_w)/2:y=h/2",
          thumb])
     return out, thumb
+
 
 
 
