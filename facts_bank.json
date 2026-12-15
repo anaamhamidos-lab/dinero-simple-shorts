@@ -1322,5 +1322,81 @@
         "supports": "Los presupuestos por categoría cambian lo que consumes: mal calibrados, llevan a gastar de más en esa categoría."
       }
     ]
+  },
+  "67": {
+    "hook": "El plan de pagar la tarjeta no falla por falta de intención.",
+    "title": "El plan que no se cumple",
+    "promise": "Tres pasos para que el plan se cumpla.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Deja el pago programado para el día que cobras.",
+      "Fija un monto que no dependa de cómo te sientas ese día.",
+      "Revisa el saldo una vez por semana, no a diario."
+    ],
+    "objections": [
+      "Cobrar y pagar el mismo día evita la tentación.",
+      "La decisión se toma una vez, no cada mes.",
+      "Revisar a diario cansa y no cambia el saldo."
+    ],
+    "close_question": "¿Qué pago puedes dejar programado hoy?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "El plan se cumple si no decides cada mes.",
+    "tags": [
+      "deuda",
+      "plan"
+    ],
+    "source": "Sesgo del presente en planes de pago",
+    "sources": [
+      {
+        "publisher": "Journal of Financial Economics",
+        "title": "Sticking to your plan: The role of present bias for credit card paydown",
+        "year": "2021",
+        "supports": "Muchas personas no cumplen sus propios planes de pago de deuda, y el sesgo del presente explica ese incumplimiento."
+      },
+      {
+        "publisher": "Journal of Political Economy",
+        "title": "Save More Tomorrow: Using Behavioral Economics to Increase Employee Saving",
+        "year": "2004",
+        "supports": "Comprometerse por adelantado con una parte del ingreso futuro aumenta el ahorro."
+      }
+    ]
+  },
+  "68": {
+    "hook": "El gasto se dispara el día que cobras, y no es coincidencia.",
+    "title": "El día que cobras",
+    "promise": "Tres pasos para que el cobro no se vaya solo.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Separa el ahorro y las cuentas fijas el mismo día.",
+      "Deja para la semana siguiente lo que es variable.",
+      "Anota el gasto de los tres días después del cobro."
+    ],
+    "objections": [
+      "Lo que sale el primer día es lo que no llega al final.",
+      "Los tres días caros marcan el mes.",
+      "Ver el patrón es lo que permite cambiarlo."
+    ],
+    "close_question": "¿En qué se te fue el último cobro?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "El cobro decide el mes en tres días.",
+    "tags": [
+      "cobro",
+      "gasto"
+    ],
+    "source": "Sensibilidad del gasto al día de cobro",
+    "sources": [
+      {
+        "publisher": "Journal of Financial Economics",
+        "title": "Sticking to your plan: The role of present bias for credit card paydown",
+        "year": "2021",
+        "supports": "El gasto responde con fuerza al momento en que llega el sueldo."
+      },
+      {
+        "publisher": "Management Science",
+        "title": "Getting to the Top of Mind: How Reminders Increase Saving",
+        "year": "2016",
+        "supports": "Los recordatorios en la fecha correcta aumentan el cumplimiento de un compromiso."
+      }
+    ]
   }
 }
