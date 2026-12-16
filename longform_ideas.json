@@ -242,5 +242,51 @@
     ],
     "status": "needs_source",
     "status_reason": "the quantity-surcharge claim still needs a verified publisher source; the entry stays parked until it has three"
+  },
+  {
+    "id": 7,
+    "title": "El presupuesto que aguanta el mes entero",
+    "description_line": "Por qué la mayoría de los presupuestos mueren en la primera semana, y cómo hacer uno que llegue al día treinta.",
+    "tags": [
+      "presupuesto",
+      "dinero",
+      "habitos"
+    ],
+    "visual_queries": [
+      "person writing budget notebook",
+      "supermarket receipt close up",
+      "calendar month planner",
+      "coins in jar",
+      "phone banking app",
+      "kitchen table evening"
+    ],
+    "paragraphs": [
+      "Casi nadie abandona un presupuesto por falta de información. Lo abandona porque el plan que escribió pedía decisiones que nadie puede tomar a las ocho de la noche, con hambre y con prisa. Un presupuesto que funciona no es el más detallado. Es el que decide las cosas antes de que llegue el momento de decidirlas.",
+      "El primer problema es de tiempo. Preferimos una recompensa disponible ahora a la misma recompensa dentro de un mes, y esa preferencia no es un defecto de carácter, es cómo funciona la decisión económica cotidiana. Un presupuesto que deja el gasto a criterio del momento está pidiendo que gane la parte de ti que quiere el gasto hoy, todas las veces.",
+      "La solución es mover la decisión. En vez de decidir cuánto gastas cada día, decides una vez al mes cuánto se aparta, y el resto se reparte en sobres o apartados con nombre. Lo que queda disponible ya está decidido, y la pregunta de la noche deja de ser un cálculo y pasa a ser una consulta.",
+      "El segundo problema es el cálculo mismo. Casi todo el mundo subestima cuánto tarda y cuánto cuesta lo que planea, incluso teniendo la experiencia del mes anterior delante. Un presupuesto realista se construye con los números del mes pasado, no con los del mes ideal, y luego se le deja un margen explícito para lo que siempre pasa.",
+      "El tercer problema es la forma del plan. Una intención general se olvida; un plan escrito como cuando pase esto voy a hacer aquello se cumple mucho más. Eso significa bajar el presupuesto a frases concretas: cuando cobre, aparto esta cantidad el mismo día; cuando vaya al súper, llevo la lista; cuando falle un pago, uso el margen y no la tarjeta.",
+      "Y el cuarto es no tener dónde caerse. Un presupuesto sin colchón se rompe con el primer imprevisto, y el imprevisto llega todos los meses. Diez por ciento para lo que no estaba planeado no es pesimismo: es lo que permite que el plan siga vivo en la semana tres."
+    ],
+    "sources": [
+      {
+        "publisher": "Quarterly Journal of Economics",
+        "title": "Golden Eggs and Hyperbolic Discounting (Laibson)",
+        "year": "1997",
+        "supports": "Pesamos mucho más una recompensa disponible ahora que la misma recompensa después, por eso el plan tiene que decidir antes, no en el momento del gasto."
+      },
+      {
+        "publisher": "Journal of Personality and Social Psychology",
+        "title": "Exploring the planning fallacy: why people underestimate their task completion times (Buehler, Griffin & Ross)",
+        "year": "1994",
+        "supports": "Las personas subestiman sistemáticamente sus propios tiempos y costes, incluso con el historial de meses anteriores delante."
+      },
+      {
+        "publisher": "American Psychologist",
+        "title": "Implementation intentions: strong effects of simple plans (Gollwitzer)",
+        "year": "1999",
+        "supports": "Un plan escrito como cuando pase X voy a hacer Y se cumple mucho más que una intención general de gastar menos."
+      }
+    ]
   }
 ]
