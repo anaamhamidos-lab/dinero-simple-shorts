@@ -1488,5 +1488,50 @@
         "supports": "Comprometer el dinero por adelantado cambia la conducta más que la intención de tener cuidado, por eso las reglas del plan importan más que su tasa anunciada."
       }
     ]
+  },
+  "71": {
+    "hook": "El presupuesto del mes no falla el día treinta. Falla el día dos.",
+    "title": "El plan que se rompe en la primera semana",
+    "promise": "Tres arreglos, una página.",
+    "save_prompt": "Guarda esto.",
+    "points": [
+      "Escribe cuándo y dónde, no solo cuánto.",
+      "Calcula de más: todo tarda más.",
+      "Decide hoy qué te saltas en una mala semana."
+    ],
+    "objections": [
+      "Un día y una hora es lo que lo hace accionable.",
+      "Casi todos subestiman su propio tiempo.",
+      "Sin plan de respaldo, la primera semana lo rompe."
+    ],
+    "close_question": "¿Cuál es tu plan de mañana, en una frase?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "La intención no es un plan. El cuándo y el dónde sí.",
+    "tags": [
+      "presupuesto",
+      "habitos",
+      "dinero"
+    ],
+    "source": "Dinero bank entry 71: planes escritos y presupuesto",
+    "sources": [
+      {
+        "publisher": "American Psychologist",
+        "title": "Implementation intentions: strong effects of simple plans (Gollwitzer)",
+        "year": "1999",
+        "supports": "Un plan escrito como cuando pase X voy a hacer Y aumenta mucho el cumplimiento frente a la intención general de portarse mejor."
+      },
+      {
+        "publisher": "Journal of Personality and Social Psychology",
+        "title": "Exploring the planning fallacy: why people underestimate their task completion times (Buehler, Griffin & Ross)",
+        "year": "1994",
+        "supports": "Las personas subestiman cuánto tardarán sus propias tareas, incluso sabiendo que las anteriores se alargaron."
+      },
+      {
+        "publisher": "Quarterly Journal of Economics",
+        "title": "Golden Eggs and Hyperbolic Discounting (Laibson)",
+        "year": "1997",
+        "supports": "Pesamos mucho más una recompensa disponible ahora que la misma recompensa después, por eso el plan tiene que decidirse antes, no en el momento."
+      }
+    ]
   }
 }
