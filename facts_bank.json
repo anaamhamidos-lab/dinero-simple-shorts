@@ -1578,5 +1578,44 @@
         "supports": "Pesamos mucho más una recompensa disponible ahora que la misma recompensa después, por eso el pago lejano casi no frena la compra de hoy."
       }
     ]
+  },
+  "73": {
+    "hook": "Pagaste el gimnasio en enero. En marzo sigues yendo por lo que pagaste, no por lo que quieres.",
+    "title": "El dinero que ya no está",
+    "promise": "Dos hallazgos, una regla.",
+    "save_prompt": "Guarda esto.",
+    "points": [
+      "Lo ya gastado no se recupera yendo.",
+      "El cerebro lo trata como una cuenta abierta.",
+      "Decide con el valor de lo que viene, no con lo que pagaste."
+    ],
+    "objections": [
+      "Seguir pagando no devuelve el dinero.",
+      "Cerrar la cuenta es lo que la cierra.",
+      "La pregunta útil es si lo comprarías hoy."
+    ],
+    "close_question": "¿Qué mantienes solo por lo que ya pagaste?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "Lo pagado no se recupera yendo.",
+    "tags": [
+      "dinero",
+      "decisiones",
+      "gasto"
+    ],
+    "source": "Dinero bank entry 73: costo hundido",
+    "sources": [
+      {
+        "publisher": "Organizational Behavior and Human Decision Processes",
+        "title": "The psychology of sunk cost (Arkes & Blumer)",
+        "year": "1985",
+        "supports": "Las personas continúan en una inversión por lo que ya gastaron, incluso cuando seguir adelante ya no tiene sentido económico."
+      },
+      {
+        "publisher": "Journal of Economic Behavior and Organization",
+        "title": "Toward a positive theory of consumer choice (Thaler)",
+        "year": "1980",
+        "supports": "El cerebro lleva cuentas mentales separadas, y una pérdida en una cuenta se siente como algo que hay que compensar en esa misma cuenta."
+      }
+    ]
   }
 }
