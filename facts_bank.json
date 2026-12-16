@@ -1617,5 +1617,71 @@
         "supports": "El cerebro lleva cuentas mentales separadas, y una pérdida en una cuenta se siente como algo que hay que compensar en esa misma cuenta."
       }
     ]
+  },
+  "74": {
+    "hook": "29,99 se siente mucho más barato que 30. No lo es.",
+    "title": "El primer número es el que decides",
+    "promise": "Dos hallazgos, una regla.",
+    "save_prompt": "Guarda esto.",
+    "points": [
+      "El cerebro lee el primer dígito y redondea hacia abajo.",
+      "Por eso el nueve al final funciona tan bien.",
+      "Redondea tú el precio antes de decidir."
+    ],
+    "objections": [
+      "El salto real es de un céntimo, no de un peso.",
+      "Los precios que terminan en nueve se usan por algo.",
+      "Si al redondear sigue valiendo, vale."
+    ],
+    "close_question": "¿Cuántas cosas compraste este mes por debajo de treinta?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "29,99 no es 29. Redondea antes de decidir.",
+    "tags": [
+      "precios",
+      "compras",
+      "dinero"
+    ],
+    "source": "Dinero bank entry 74: efecto del primer dígito",
+    "sources": [
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Penny wise and pound foolish: the left-digit effect in price cognition (Thomas & Morwitz)",
+        "year": "2005",
+        "supports": "Las personas juzgan un precio por su primer dígito: un precio justo por debajo de un número redondo se percibe mucho más barato de lo que realmente es."
+      }
+    ]
+  },
+  "75": {
+    "hook": "En una negociación, la primera cifra que se dice ordena todo lo que viene después.",
+    "title": "La primera cifra manda",
+    "promise": "Dos hallazgos, una regla.",
+    "save_prompt": "Guarda esto.",
+    "points": [
+      "La primera oferta ancla la negociación.",
+      "Quien la hace primero suele terminar mejor.",
+      "Prepara tu cifra antes de la conversación."
+    ],
+    "objections": [
+      "El ancla funciona aunque el otro no la acepte.",
+      "No es agresividad, es información.",
+      "Sin cifra propia, la del otro se vuelve tu punto de partida."
+    ],
+    "close_question": "¿Cuál es tu cifra antes de la próxima conversación de sueldo?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "El que dice la primera cifra mueve el acuerdo.",
+    "tags": [
+      "negociacion",
+      "sueldo",
+      "dinero"
+    ],
+    "source": "Dinero bank entry 75: anclaje en la negociación",
+    "sources": [
+      {
+        "publisher": "Journal of Personality and Social Psychology",
+        "title": "First offers as anchors: the role of perspective-taking and negotiator focus (Galinsky & Mussweiler)",
+        "year": "2001",
+        "supports": "La primera oferta funciona como ancla: quien la hace primero obtiene mejores resultados, y el efecto no depende de que la otra parte la acepte."
+      }
+    ]
   }
 }
