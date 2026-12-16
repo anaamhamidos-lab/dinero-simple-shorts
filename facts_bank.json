@@ -1533,5 +1533,50 @@
         "supports": "Pesamos mucho más una recompensa disponible ahora que la misma recompensa después, por eso el plan tiene que decidirse antes, no en el momento."
       }
     ]
+  },
+  "72": {
+    "hook": "Pagar con tarjeta se siente como no pagar. El cerebro actúa en consecuencia.",
+    "title": "El efectivo duele, y por eso funciona",
+    "promise": "Tres hallazgos, una regla.",
+    "save_prompt": "Guarda esto.",
+    "points": [
+      "El efectivo se recuerda más que la tarjeta.",
+      "Pagar después separa el dolor del gasto.",
+      "Una semana en efectivo te muestra dónde se va."
+    ],
+    "objections": [
+      "Recordar el pago es lo que frena el siguiente.",
+      "Cuanto más lejos el cobro, más fácil gastar.",
+      "No es un castigo, es un termómetro."
+    ],
+    "close_question": "¿Cuánto gastaste esta semana en cosas pequeñas?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "La forma de pagar cambia lo que gastas.",
+    "tags": [
+      "gasto",
+      "dinero",
+      "habitos"
+    ],
+    "source": "Dinero bank entry 72: la forma de pago",
+    "sources": [
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Effects of payment mechanism on spending behavior: the role of rehearsal and immediacy of payments (Soman)",
+        "year": "2001",
+        "supports": "Quienes pagaban con efectivo recordaban mejor lo que habían gastado y gastaban menos que quienes pagaban con tarjeta o con pagos diferidos."
+      },
+      {
+        "publisher": "Journal of Experimental Psychology: Applied",
+        "title": "Monopoly money: the effect of payment coupling and form on spending behavior (Raghubir & Srivastava)",
+        "year": "2008",
+        "supports": "Cuanto más separado está el momento de pagar del momento de consumir, menos duele el pago y más se gasta."
+      },
+      {
+        "publisher": "Quarterly Journal of Economics",
+        "title": "Golden Eggs and Hyperbolic Discounting (Laibson)",
+        "year": "1997",
+        "supports": "Pesamos mucho más una recompensa disponible ahora que la misma recompensa después, por eso el pago lejano casi no frena la compra de hoy."
+      }
+    ]
   }
 }
