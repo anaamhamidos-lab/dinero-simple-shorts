@@ -1683,5 +1683,104 @@
         "supports": "La primera oferta funciona como ancla: quien la hace primero obtiene mejores resultados, y el efecto no depende de que la otra parte la acepte."
       }
     ]
+  },
+  "76": {
+    "hook": "El presupuesto falla porque lo armas con el mes perfecto.",
+    "title": "El mes que nunca llega",
+    "promise": "Tres pasos para armarlo con el mes real.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Nadie planea con su promedio, planea con su mejor mes.",
+      "Por eso el gasto raro sorprende, aunque ya pasó el año pasado.",
+      "Usa los últimos tres meses y toma el más caro como base."
+    ],
+    "objections": [
+      "No es pesimismo: es el dato que ya tienes.",
+      "Un mes flojo te deja margen; un mes normal te lo come.",
+      "Tres extractos y una hoja alcanzan."
+    ],
+    "close_question": "¿Cuál fue tu mes más caro?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "Presupuesta con tu mes más caro, no con el mejor.",
+    "tags": [
+      "presupuesto",
+      "ahorro",
+      "dinero"
+    ],
+    "source": "Dinero bank entry 76: planificación con el mejor escenario",
+    "sources": [
+      {
+        "publisher": "Journal of Personality and Social Psychology",
+        "title": "Exploring the planning fallacy: why people underestimate their task completion times (Buehler, Griffin & Ross)",
+        "year": "1994",
+        "supports": "La gente subestima cuánto tiempo y cuánto gastará, incluso cuando recuerda casos parecidos que le salieron más caros."
+      }
+    ]
+  },
+  "77": {
+    "hook": "Nueve pesos al día suena barato. El año no.",
+    "title": "Nueve pesos al día",
+    "promise": "Dos números y una regla para no caer.",
+    "save_prompt": "Guarda esto.",
+    "points": [
+      "El precio por día baja el costo que sientes, no el que pagas.",
+      "Multiplícalo por los días que lo vas a usar.",
+      "Compáralo con lo que ya pagas al año."
+    ],
+    "objections": [
+      "El número es real, solo es diario.",
+      "Si lo usas tres veces, el día sale carísimo.",
+      "El total anual cabe en una línea del presupuesto."
+    ],
+    "close_question": "¿Cuánto te cuesta al año?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "El precio por día esconde el año.",
+    "tags": [
+      "precio",
+      "suscripciones",
+      "dinero"
+    ],
+    "source": "Dinero bank entry 77: precio por día y costo percibido",
+    "sources": [
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Penny wise and pound foolish: the left-digit effect and penny-per-day pricing (Thomas & Morwitz)",
+        "year": "2005",
+        "supports": "Presentar el costo por día reduce el costo que el comprador percibe y aumenta la intención de compra, aunque el total sea el mismo."
+      }
+    ]
+  },
+  "78": {
+    "hook": "La tarjeta de sellos premia la distancia a la meta, no tu lealtad.",
+    "title": "La meta cercana te hace gastar",
+    "promise": "Tres señales de que el premio te está cobrando.",
+    "save_prompt": "Guarda esto.",
+    "points": [
+      "Cuanto más cerca del premio, más rápido gastas.",
+      "Un sello de regalo te hace sentir más cerca.",
+      "Pregunta cuánto falta en dinero, no en sellos."
+    ],
+    "objections": [
+      "No es debilidad: el efecto funciona en casi todos.",
+      "El premio existe, pero lo pagas con compras que no harías.",
+      "Si el premio cuesta menos que lo que falta, no es premio."
+    ],
+    "close_question": "¿Cuánto falta para ese premio?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "Cerca del premio, el esfuerzo sube y la cuenta también.",
+    "tags": [
+      "lealtad",
+      "gasto",
+      "dinero"
+    ],
+    "source": "Dinero bank entry 78: gradiente de meta en programas de recompensa",
+    "sources": [
+      {
+        "publisher": "Journal of Marketing Research",
+        "title": "Goal setting and effort: the goal-gradient hypothesis and the illusionary progress in loyalty programs (Kivetz, Urminsky & Zheng)",
+        "year": "2006",
+        "supports": "El esfuerzo por llegar a una recompensa crece a medida que la persona se acerca a la meta, y la sensación de avance empuja compras que no habría hecho sin el programa."
+      }
+    ]
   }
 }
