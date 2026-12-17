@@ -288,5 +288,52 @@
         "supports": "Un plan escrito como cuando pase X voy a hacer Y se cumple mucho más que una intención general de gastar menos."
       }
     ]
+  },
+  {
+    "id": 8,
+    "title": "Tres días antes de comprar",
+    "description_line": "Por qué esperar setenta y dos horas cambia la decisión, y cómo hacerlo sin perder lo que sí querías.",
+    "tags": [
+      "dinero",
+      "compras",
+      "decisiones"
+    ],
+    "visual_queries": [
+      "person holding phone shopping app",
+      "calendar with marked date",
+      "notebook list of purchases",
+      "shop window evening street",
+      "hand putting card back in wallet",
+      "coffee on kitchen table morning"
+    ],
+    "paragraphs": [
+      "La compra grande casi nunca se decide en la tienda. Se decide en los tres días anteriores, cuando ya sabes que la quieres y todavía no has encontrado una razón para no hacerlo. Ese hueco es donde cabe una regla simple: esperar setenta y dos horas antes de pagar algo que no estaba en el plan del mes.",
+      "La preferencia por lo inmediato es real y medible. Valoramos mucho más una recompensa disponible ahora que la misma recompensa dentro de un mes, y esa diferencia no es falta de carácter: es cómo se comporta la decisión cuando el premio está delante. Una espera obligatoria devuelve la decisión a un día en el que no tienes el objeto en la mano.",
+      "Los compromisos funcionan mejor cuando se toman por adelantado y con una restricción clara. En un experimento de campo en Filipinas, quienes abrieron una cuenta de ahorro con restricción para retirar ahorraron bastante más que quienes solo se propusieron ahorrar. La regla no cambia lo que quieres; cambia cuándo puedes actuar sobre ello.",
+      "La versión práctica es una lista en el teléfono con fecha. Si algo cuesta más de lo que gastas en una semana, entra en la lista y no se compra hasta que pasen tres días. Si al tercer día sigues queriéndolo y sabes de qué parte del presupuesto sale, se compra sin culpa. Si ya no te acuerdas de por qué estaba ahí, la lista acaba de ahorrarte el dinero.",
+      "El argumento en contra siempre es la oferta que se acaba. Casi ninguna oferta real termina en setenta y dos horas, y las que terminan son una razón para desconfiar, no para correr. Si el precio sube mientras esperas, casi siempre sigue siendo menos de lo que habrías gastado en algo que no necesitabas.",
+      "La regla no es para todo, es para lo que rompe el mes. Tres días y una lista convierten una decisión de impulso en una decisión con fecha, y eso es lo que hace falta para que la mayoría de las compras grandes se caigan solas.",
+      "Sigue el canal para más hábitos de dinero simples. Contenido educativo, no es asesoría financiera."
+    ],
+    "sources": [
+      {
+        "publisher": "Quarterly Journal of Economics",
+        "title": "Golden Eggs and Hyperbolic Discounting (Laibson)",
+        "year": "1997",
+        "supports": "Valoramos mucho más una recompensa disponible ahora que la misma recompensa después, por eso una espera obligatoria cambia la decisión."
+      },
+      {
+        "publisher": "Quarterly Journal of Economics",
+        "title": "Tying Odysseus to the mast: evidence from a commitment savings product in the Philippines (Ashraf, Karlan & Yin)",
+        "year": "2006",
+        "supports": "Quienes se comprometieron por adelantado a ahorrar, con una restricción para retirar, ahorraron bastante más que quienes solo tenían la intención de ahorrar."
+      },
+      {
+        "publisher": "American Psychologist",
+        "title": "Implementation intentions: strong effects of simple plans (Gollwitzer)",
+        "year": "1999",
+        "supports": "Una regla escrita con un cuándo y un dónde concretos se ejecuta mucho más que una intención general de gastar menos."
+      }
+    ]
   }
 ]
