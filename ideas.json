@@ -613,5 +613,10 @@
     "id": 123,
     "hook": "La tarjeta de sellos premia la distancia a la meta, no tu lealtad.",
     "topic": "El programa de sellos y la meta cercana"
+  },
+  {
+    "id": 124,
+    "hook": "El mejor día para empezar a ahorrar no es hoy.",
+    "topic": "Empezar a ahorrar en un marcador temporal (inicio de mes o día de cobro)"
   }
 ]
