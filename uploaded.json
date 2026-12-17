@@ -612,5 +612,18 @@
     "at": "2026-12-17T05:05:38.718194",
     "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-SOQmKGORX50/SOQmKGORX50.mp4",
     "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-SOQmKGORX50/caption.json"
+  },
+  {
+    "idea": 51,
+    "style": "rainbow_toon",
+    "hook": "Pagar el recibo cuando llega no es orden; es lo que evita que se te olvide lo que cuesta.",
+    "title": "Paga el recibo el d\u00eda que llega",
+    "video_id": "GBFuOqD3HoE",
+    "url": "https://youtube.com/shorts/GBFuOqD3HoE",
+    "format": "three sourced points",
+    "script_hash": "838e8917406da0f5",
+    "at": "2026-12-17T12:06:01.714413",
+    "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-GBFuOqD3HoE/GBFuOqD3HoE.mp4",
+    "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-GBFuOqD3HoE/caption.json"
   }
 ]
