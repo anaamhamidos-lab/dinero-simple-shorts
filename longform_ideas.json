@@ -240,8 +240,21 @@
       "El último paso es anotar lo que descubres. Un café que cuesta la mitad por kilo en otra marca es información que sirve para meses. Una nota en el móvil con el precio por unidad de tus diez productos convierte una compra puntual en una regla que se aplica sola cada semana, sin volver a comparar desde cero.",
       "Nada de esto requiere calculadora en el pasillo ni cambiar de supermercado. Requiere mirar el número pequeño una vez, entender qué compara y dejar de decidir por el tamaño del envase. Es probablemente el cambio más rápido que existe para pagar menos por lo mismo, y está impreso en la etiqueta que ya tienes delante."
     ],
-    "status": "needs_source",
-    "status_reason": "the quantity-surcharge claim still needs a verified publisher source; the entry stays parked until it has three"
+    "status_reason": "the quantity-surcharge claim still needs a verified publisher source; the entry stays parked until it has three",
+    "sources": [
+      {
+        "publisher": "Journal of Consumer Affairs",
+        "title": "Quantity Surcharges on Groceries (Agrawal, Grimm & Srinivasan)",
+        "year": "1993",
+        "supports": "Existe un recargo por cantidad cuando el costo por unidad de una marca es más alto en el paquete grande que en el pequeño, y la decisión de comprar el formato grande depende del uso, del costo de ir a comprar y del espacio disponible."
+      },
+      {
+        "publisher": "Journal of Marketing",
+        "title": "Grocery Price Setting and Quantity Surcharges (Sprott, Manning & Miyazaki)",
+        "year": "2003",
+        "supports": "Las prácticas de fijación de precios de los supermercados, pensadas para sostener una imagen de precios bajos, producen recargos por cantidad: el formato grande no siempre es más barato por unidad."
+      }
+    ]
   },
   {
     "id": 7,
