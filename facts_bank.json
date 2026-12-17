@@ -1782,5 +1782,44 @@
         "supports": "El esfuerzo por llegar a una recompensa crece a medida que la persona se acerca a la meta, y la sensación de avance empuja compras que no habría hecho sin el programa."
       }
     ]
+  },
+  "79": {
+    "hook": "El mejor día para empezar a ahorrar no es hoy.",
+    "title": "El lunes siguiente",
+    "promise": "Tres formas de usar la fecha a tu favor.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "El inicio de mes se siente como una página en blanco.",
+      "Usa ese día para dejar puesta la regla, no para decidirla.",
+      "Marca en el calendario cuánto vas a apartar ese día."
+    ],
+    "objections": [
+      "No necesitas motivación nueva: necesitas una fecha.",
+      "Si esperas al lunes perfecto, nunca llega; usa el próximo cobro.",
+      "Un día marcado se cumple más que una intención."
+    ],
+    "close_question": "¿Cuál es tu próximo comienzo?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "Un día que se siente como comienzo mueve más que un propósito.",
+    "tags": [
+      "ahorro",
+      "habitos",
+      "dinero"
+    ],
+    "source": "Dinero bank entry 79: efecto de comienzo limpio",
+    "sources": [
+      {
+        "publisher": "Management Science",
+        "title": "The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior (Dai, Milkman & Riis)",
+        "year": "2014",
+        "supports": "Las personas son más propensas a perseguir metas aspiracionales justo después de un marcador temporal como el inicio de mes, de semana o el cumpleaños."
+      },
+      {
+        "publisher": "American Psychologist",
+        "title": "Implementation intentions: strong effects of simple plans (Gollwitzer)",
+        "year": "1999",
+        "supports": "Una regla escrita con un cuándo concreto se ejecuta mucho más que una intención general de ahorrar."
+      }
+    ]
   }
 }
