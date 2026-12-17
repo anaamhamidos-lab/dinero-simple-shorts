@@ -623,5 +623,10 @@
     "id": 125,
     "hook": "El dinero que no ahorras es para alguien que aún no conoces.",
     "topic": "Ahorrar pensando en el yo del futuro (continuidad con uno mismo)"
+  },
+  {
+    "id": 126,
+    "hook": "No gastes lo que sobra en cosas: gástalo en tiempo.",
+    "topic": "Gastar en tiempo que ahorra horas en vez de en cosas"
   }
 ]

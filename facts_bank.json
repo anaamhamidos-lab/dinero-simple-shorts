@@ -1854,5 +1854,38 @@
         "supports": "Muchas personas no ahorran lo que van a necesitar porque no se identifican con su yo futuro; ver una versión envejecida de uno mismo aumentó la cantidad asignada al ahorro."
       }
     ]
+  },
+  "81": {
+    "hook": "No gastes lo que sobra en cosas: gástalo en tiempo.",
+    "title": "Compra tiempo, no cosas",
+    "promise": "Tres formas de comprarlo.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Paga por lo que te quita horas cada semana, no por lo que te gusta.",
+      "Empieza por una tarea: lavar, limpiar, mandados.",
+      "Compara ese gasto con lo que cuesta tu hora de trabajo."
+    ],
+    "objections": [
+      "No es pereza: quien compra tiempo reporta más satisfacción.",
+      "La sensación de no tener tiempo pesa más que el dinero ahorrado.",
+      "En un experimento real, esa compra dejó a la gente más feliz."
+    ],
+    "close_question": "¿Qué tarea comprarías si costara la mitad?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "Comprar tiempo con dinero rinde más que comprar cosas.",
+    "tags": [
+      "dinero",
+      "tiempo",
+      "felicidad"
+    ],
+    "source": "Dinero bank entry 81: comprar tiempo",
+    "sources": [
+      {
+        "publisher": "PNAS",
+        "title": "Buying time promotes happiness (Whillans et al.)",
+        "year": "2017",
+        "supports": "En 6.271 personas de cuatro países, quienes gastaban en servicios que ahorran tiempo reportaron mayor satisfacción con la vida, y un experimento de campo mostró más felicidad tras comprar tiempo que tras comprar un bien material."
+      }
+    ]
   }
 }
