@@ -618,5 +618,10 @@
     "id": 124,
     "hook": "El mejor día para empezar a ahorrar no es hoy.",
     "topic": "Empezar a ahorrar en un marcador temporal (inicio de mes o día de cobro)"
+  },
+  {
+    "id": 125,
+    "hook": "El dinero que no ahorras es para alguien que aún no conoces.",
+    "topic": "Ahorrar pensando en el yo del futuro (continuidad con uno mismo)"
   }
 ]

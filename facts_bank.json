@@ -1821,5 +1821,38 @@
         "supports": "Una regla escrita con un cuándo concreto se ejecuta mucho más que una intención general de ahorrar."
       }
     ]
+  },
+  "80": {
+    "hook": "El dinero que no ahorras es para alguien que aún no conoces.",
+    "title": "Tu yo del futuro",
+    "promise": "Tres formas de hacerlo real.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Piensa en cómo serás a los sesenta, no en una cifra abstracta.",
+      "Ponle cara y nombre a esa persona en tu teléfono.",
+      "Aparta hoy una parte para ella, aunque sean cincuenta pesos."
+    ],
+    "objections": [
+      "No es sentimentalismo: quienes se ven mayores ahorran más.",
+      "El futuro lejano se siente ajeno, por eso se posterga.",
+      "Una foto tuya envejecida mueve más que un gráfico."
+    ],
+    "close_question": "¿Qué le dejas a tu yo de sesenta?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "Ahorrar es pagarle a una persona que todavía no conoces.",
+    "tags": [
+      "ahorro",
+      "futuro",
+      "dinero"
+    ],
+    "source": "Dinero bank entry 80: continuidad con el yo futuro",
+    "sources": [
+      {
+        "publisher": "Journal of Marketing Research",
+        "title": "Increasing Saving Behavior Through Age-Progressed Renderings of the Future Self (Hershfield et al.)",
+        "year": "2011",
+        "supports": "Muchas personas no ahorran lo que van a necesitar porque no se identifican con su yo futuro; ver una versión envejecida de uno mismo aumentó la cantidad asignada al ahorro."
+      }
+    ]
   }
 }
