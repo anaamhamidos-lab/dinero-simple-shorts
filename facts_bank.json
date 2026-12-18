@@ -1887,5 +1887,38 @@
         "supports": "En 6.271 personas de cuatro países, quienes gastaban en servicios que ahorran tiempo reportaron mayor satisfacción con la vida, y un experimento de campo mostró más felicidad tras comprar tiempo que tras comprar un bien material."
       }
     ]
+  },
+  "82": {
+    "hook": "La tarifa plana se siente segura, y por eso la pagas de más.",
+    "title": "La tarifa plana que pagas de más",
+    "promise": "Tres formas de comprobarlo.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Suma tu consumo real de los últimos tres meses.",
+      "Compara ese total con lo que pagas de plan.",
+      "Si sobra plan, cambia a lo que de verdad usas."
+    ],
+    "objections": [
+      "No es tonto: la tarifa plana evita la sorpresa del recibo.",
+      "Mucha gente prefiere plan aunque su consumo salga más barato suelto.",
+      "La comodidad se paga, y conviene saber cuánto."
+    ],
+    "close_question": "¿Cuánto pagas de plan que no usas?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "La tarifa plana se elige por calma, no por precio.",
+    "tags": [
+      "suscripciones",
+      "gastos",
+      "dinero"
+    ],
+    "source": "Dinero bank entry 82: sesgo de tarifa plana",
+    "sources": [
+      {
+        "publisher": "Journal of Marketing Research",
+        "title": "Paying Too Much and Being Happy About It: Existence, Causes, and Consequences of Tariff-Choice Biases (Lambrecht & Skiera)",
+        "year": "2006",
+        "supports": "Hay evidencia de que muchos usuarios prefieren una tarifa plana aunque su factura sería menor con pago por uso, y que el recibo constante explica parte de esa preferencia."
+      }
+    ]
   }
 }
