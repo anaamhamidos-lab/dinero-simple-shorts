@@ -633,5 +633,10 @@
     "id": 127,
     "hook": "La tarifa plana se siente segura, y por eso la pagas de más.",
     "topic": "Sesgo de tarifa plana: pagar de más por un recibo fijo"
+  },
+  {
+    "id": 128,
+    "hook": "Cansado, esperas premios y dejas de temer las pérdidas.",
+    "topic": "Decidir dinero con sueño: riesgo y pérdidas"
   }
 ]

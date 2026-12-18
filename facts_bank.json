@@ -1920,5 +1920,38 @@
         "supports": "Hay evidencia de que muchos usuarios prefieren una tarifa plana aunque su factura sería menor con pago por uso, y que el recibo constante explica parte de esa preferencia."
       }
     ]
+  },
+  "83": {
+    "hook": "Cansado, esperas premios y dejas de temer las pérdidas.",
+    "title": "Decide el dinero descansado",
+    "promise": "Tres reglas para decidir con dinero.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "No firmes ni compres nada grande después de dormir mal.",
+      "Deja la decisión para la mañana siguiente, con la misma información.",
+      "Anota las pérdidas posibles antes de mirar la ganancia."
+    ],
+    "objections": [
+      "No es flojera: la falta de sueño cambia cómo valoras el riesgo.",
+      "Tras 24 horas sin dormir, la expectativa de premio sube.",
+      "Y la respuesta a las pérdidas baja."
+    ],
+    "close_question": "¿Qué decisión de dinero tomaste con sueño?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "Dormir mal cambia cómo pesas ganancias y pérdidas.",
+    "tags": [
+      "decisiones",
+      "sueño",
+      "dinero"
+    ],
+    "source": "Dinero bank entry 83: sueño y riesgo",
+    "sources": [
+      {
+        "publisher": "SLEEP",
+        "title": "Sleep Deprivation Elevates Expectation of Gains and Attenuates Response to Losses Following Risky Decisions (Venkatraman et al.)",
+        "year": "2007",
+        "supports": "Tras 24 horas de privación de sueño, las decisiones con más riesgo mostraron una mayor expectativa de recompensa y una respuesta reducida a las pérdidas."
+      }
+    ]
   }
 }
