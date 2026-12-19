@@ -1,5 +1,55 @@
 [
   {
+    "id": 211,
+    "hook": "Pagas cada mes por cosas que ya tienes y no usas.",
+    "topic": "Deja de pagar por cosas que ya tienes"
+  },
+  {
+    "id": 212,
+    "hook": "Dejé de comprar doce cosas y no extraño ninguna.",
+    "topic": "12 cosas que dejé de comprar y no extraño"
+  },
+  {
+    "id": 213,
+    "hook": "Ganar menos no siempre significa ahorrar menos.",
+    "topic": "Por qué la gente que gana poco a veces ahorra más"
+  },
+  {
+    "id": 214,
+    "hook": "La tarjeta no te salva a fin de mes: lo alarga.",
+    "topic": "Cómo sobrevivir a fin de mes sin tarjeta"
+  },
+  {
+    "id": 215,
+    "hook": "Enséñale a esperar antes de comprar y no te pedirá dinero.",
+    "topic": "Enséñale esto a tus hijos y nunca te pedirán dinero"
+  },
+  {
+    "id": 216,
+    "hook": "Un presupuesto útil se hace en diez minutos y sin app.",
+    "topic": "Presupuesto en 10 minutos al mes (sin apps)"
+  },
+  {
+    "id": 217,
+    "hook": "Poder pagarlo no significa que puedas permitírtelo.",
+    "topic": "Cómo saber si puedes permitirte algo"
+  },
+  {
+    "id": 218,
+    "hook": "Cuando sube tu sueldo, cuatro gastos suben primero.",
+    "topic": "Los 4 gastos que más crecen cuando sube tu sueldo"
+  },
+  {
+    "id": 219,
+    "hook": "Comparar precios en todas partes te deja gastando más.",
+    "topic": "Por qué comparar precios te hace gastar más"
+  },
+  {
+    "id": 220,
+    "hook": "Una pregunta antes de pagar cambia lo que compras.",
+    "topic": "La pregunta que te frena antes de comprar"
+  },
+  {
     "id": 201,
     "hook": "La regla de las 24 horas funciona, pero no por la razón que crees.",
     "topic": "La regla de las 24 horas antes de comprar"

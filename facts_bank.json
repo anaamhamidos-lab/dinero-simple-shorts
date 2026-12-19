@@ -2405,5 +2405,395 @@
       }
     ],
     "cta": "Sigue para más hábitos de dinero."
+  },
+  "211": {
+    "hook": "Pagas cada mes por cosas que ya tienes y no usas.",
+    "title": "Deja de pagar por cosas que ya tienes",
+    "promise": "Tres formas de encontrarlas este mes.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "La suscripción sigue activa porque nadie la canceló.",
+      "El plan viejo se queda porque cambiarlo cuesta una llamada.",
+      "El seguro duplicado se paga dos veces sin que lo notes."
+    ],
+    "objections": [
+      "No es olvido: quedarse quieto es la opción por defecto.",
+      "Revisar la lista cuesta diez minutos al año.",
+      "Lo que ya tienes también cuenta como gasto."
+    ],
+    "close_question": "¿Cuántas suscripciones activas tienes ahora mismo?",
+    "description_line": "Lo que ya tienes se sigue cobrando hasta que alguien lo cancela.",
+    "tags": [
+      "suscripciones",
+      "gasto"
+    ],
+    "language": "es",
+    "source": "Sesgo de statu quo y tarifa plana (Samuelson & Zeckhauser, 1988; Thaler, 1999)",
+    "sources": [
+      {
+        "publisher": "Journal of Risk and Uncertainty",
+        "title": "Status Quo Bias in Decision Making (Samuelson & Zeckhauser)",
+        "year": "1988",
+        "supports": "Las personas se quedan de forma desproporcionada con la opción por defecto, también en decisiones importantes como planes de salud y de jubilación."
+      },
+      {
+        "publisher": "Journal of Behavioral Decision Making",
+        "title": "Mental accounting matters (Thaler)",
+        "year": "1999",
+        "supports": "Pagar por adelantado separa el pago del consumo y reduce el costo percibido, y los clientes eligen tarifa plana aunque pagando por uso gastarían menos."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
+  },
+  "212": {
+    "hook": "Dejé de comprar doce cosas y no extraño ninguna.",
+    "title": "12 cosas que dejé de comprar y no extraño",
+    "promise": "Tres razones por las que no se extrañan.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "La ropa nueva se adapta en una semana, no en un año.",
+      "El aparato pequeño deja de importar en días.",
+      "La decoración se vuelve invisible en un mes."
+    ],
+    "objections": [
+      "No es fuerza de voluntad: es adaptación.",
+      "Lo que dura es lo que haces, no lo que compras.",
+      "La primera semana cuesta; la tercera ya no."
+    ],
+    "close_question": "¿Qué compra te daría igual no haber hecho?",
+    "description_line": "Las cosas que no compras se olvidan más rápido que las que compras.",
+    "tags": [
+      "compras",
+      "adaptacion"
+    ],
+    "language": "es",
+    "source": "Adaptación hedónica (Sheldon & Lyubomirsky, 2006)",
+    "sources": [
+      {
+        "publisher": "Journal of Happiness Studies",
+        "title": "Achieving Sustainable Gains in Happiness: Change Your Actions, Not Your Circumstances (Sheldon & Lyubomirsky)",
+        "year": "2006",
+        "supports": "Hay menos adaptación hedónica ante cambios de actividad que ante cambios de circunstancias, y solo los cambios de actividad mantienen la ganancia."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
+  },
+  "213": {
+    "hook": "Ganar menos no siempre significa ahorrar menos.",
+    "title": "Por qué la gente que gana poco a veces ahorra más",
+    "promise": "Tres hábitos que lo explican.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Con poco dinero cada pago se siente al instante y se recuerda.",
+      "Quien anota el monto gasta menos la próxima vez.",
+      "Con sueldo alto, el mismo pago pasa sin registro."
+    ],
+    "objections": [
+      "No es virtud: es que el costo llega al instante.",
+      "El efectivo duele hoy; la tarjeta duele el día 30.",
+      "Anotar una compra cuesta segundos y cambia la siguiente."
+    ],
+    "close_question": "¿Recuerdas cuánto gastaste ayer, en número?",
+    "description_line": "No es cuánto entra, es cuánto sientes que sale.",
+    "tags": [
+      "ahorro",
+      "registro"
+    ],
+    "language": "es",
+    "source": "Registro del pago y dolor inmediato (Soman, 2001; Prelec & Simester, 2001)",
+    "sources": [
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments (Soman)",
+        "year": "2001",
+        "supports": "Los pagos anteriores reducen la compra siguiente cuando el consumidor anota el monto y cuando el dinero sale de inmediato, como con efectivo."
+      },
+      {
+        "publisher": "Marketing Letters",
+        "title": "Always Leave Home Without It: A Further Investigation of the Credit-Card Effect on Willingness to Pay (Prelec & Simester)",
+        "year": "2001",
+        "supports": "La disposición a pagar puede aumentar hasta un 100% cuando se pide pagar con tarjeta de crédito en lugar de efectivo."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
+  },
+  "214": {
+    "hook": "La tarjeta no te salva a fin de mes: lo alarga.",
+    "title": "Cómo sobrevivir a fin de mes sin tarjeta",
+    "promise": "Tres pasos para llegar sin ella.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Separa el efectivo de la última semana el día del cobro.",
+      "Deja la tarjeta fuera de casa en esa semana.",
+      "Compra lo fijo primero y lo demás con lo que quede."
+    ],
+    "objections": [
+      "No es castigo: es quitar la opción que más gasta.",
+      "Con tarjeta aceptas pagar más por lo mismo.",
+      "El pago en efectivo se siente hoy, y eso frena."
+    ],
+    "close_question": "¿Qué compras en la última semana que no necesitas?",
+    "description_line": "Fin de mes se arregla el día del cobro, no el día 25.",
+    "tags": [
+      "fin de mes",
+      "tarjeta"
+    ],
+    "language": "es",
+    "source": "Efecto de la tarjeta y dolor del pago (Prelec & Simester, 2001; Soman, 2001)",
+    "sources": [
+      {
+        "publisher": "Marketing Letters",
+        "title": "Always Leave Home Without It: A Further Investigation of the Credit-Card Effect on Willingness to Pay (Prelec & Simester)",
+        "year": "2001",
+        "supports": "La disposición a pagar puede aumentar hasta un 100% cuando se pide pagar con tarjeta de crédito en lugar de efectivo."
+      },
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments (Soman)",
+        "year": "2001",
+        "supports": "Los pagos anteriores reducen la compra siguiente cuando el consumidor anota el monto y cuando el dinero sale de inmediato, como con efectivo."
+      },
+      {
+        "publisher": "NBER Working Paper 9356",
+        "title": "Paycheck Receipt and the Timing of Consumption (Stephens)",
+        "year": "2002",
+        "supports": "El consumo del hogar responde en exceso a la llegada de la nómina, aunque el monto y la fecha se conocen de antemano."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
+  },
+  "215": {
+    "hook": "Enséñale a esperar antes de comprar y no te pedirá dinero.",
+    "title": "Enséñale esto a tus hijos y nunca te pedirán dinero",
+    "promise": "Tres cosas que se enseñan en casa.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Que pague en efectivo y vea salir el dinero.",
+      "Que anote el monto antes de decidir.",
+      "Que espere un día y vuelva a preguntarse si lo quiere."
+    ],
+    "objections": [
+      "No hace falta hablar de dinero: hace falta verlo.",
+      "Anotar el precio cambia la decisión del adulto también.",
+      "Una regla de la casa vale más que una charla."
+    ],
+    "close_question": "¿A qué edad le diste su primer billete?",
+    "description_line": "Un niño que ve salir el dinero aprende antes que uno que no lo toca.",
+    "tags": [
+      "hijos",
+      "dinero"
+    ],
+    "language": "es",
+    "source": "Efecto del efectivo y reglas de autocontrol (Soman, 2001; Thaler, 1999)",
+    "sources": [
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments (Soman)",
+        "year": "2001",
+        "supports": "Los pagos anteriores reducen la compra siguiente cuando el consumidor anota el monto y cuando el dinero sale de inmediato, como con efectivo."
+      },
+      {
+        "publisher": "Journal of Behavioral Decision Making",
+        "title": "Mental accounting matters (Thaler)",
+        "year": "1999",
+        "supports": "El sistema de cuentas mentales funciona como dispositivo de autocontrol: presupuestos por categoría y reglas fijadas de antemano limitan el gasto del hogar."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
+  },
+  "216": {
+    "hook": "Un presupuesto útil se hace en diez minutos y sin app.",
+    "title": "Presupuesto en 10 minutos al mes (sin apps)",
+    "promise": "Tres pasos, una vez al mes.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Escribe tres categorías, no veinte.",
+      "Pon un número a cada una antes de gastar.",
+      "Al final del mes compara el número con lo gastado."
+    ],
+    "objections": [
+      "Más categorías no es más control, es más abandono.",
+      "Sin número, la categoría es solo un deseo.",
+      "Diez minutos hoy valen más que una app que no abres."
+    ],
+    "close_question": "¿Cuáles son tus tres categorías más grandes?",
+    "description_line": "Tres categorías con número hacen más que veinte sin cifra.",
+    "tags": [
+      "presupuesto",
+      "metodo"
+    ],
+    "language": "es",
+    "source": "Presupuestos por categoría (Thaler, 1999)",
+    "sources": [
+      {
+        "publisher": "Journal of Behavioral Decision Making",
+        "title": "Mental accounting matters (Thaler)",
+        "year": "1999",
+        "supports": "El sistema de cuentas mentales funciona como dispositivo de autocontrol: presupuestos por categoría y reglas fijadas de antemano limitan el gasto del hogar."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
+  },
+  "217": {
+    "hook": "Poder pagarlo no significa que puedas permitírtelo.",
+    "title": "Cómo saber si puedes permitirte algo",
+    "promise": "Tres preguntas antes de decidir.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "¿Sale de la categoría que le toca?",
+      "¿Cuánto cuesta cada vez que lo usas?",
+      "¿Lo pagarías igual en efectivo hoy?"
+    ],
+    "objections": [
+      "Mirar el saldo no dice si te lo puedes permitir.",
+      "El costo por uso importa más que la etiqueta.",
+      "Con efectivo la respuesta cambia más de lo que crees."
+    ],
+    "close_question": "¿Qué compra aprobarías si la pagaras en efectivo?",
+    "description_line": "El saldo dice si puedes pagar; el presupuesto dice si te toca.",
+    "tags": [
+      "decisiones",
+      "presupuesto"
+    ],
+    "language": "es",
+    "source": "Cuentas mentales y efectivo frente a tarjeta (Thaler, 1999; Prelec & Simester, 2001)",
+    "sources": [
+      {
+        "publisher": "Journal of Behavioral Decision Making",
+        "title": "Mental accounting matters (Thaler)",
+        "year": "1999",
+        "supports": "El sistema de cuentas mentales funciona como dispositivo de autocontrol: presupuestos por categoría y reglas fijadas de antemano limitan el gasto del hogar."
+      },
+      {
+        "publisher": "Marketing Letters",
+        "title": "Always Leave Home Without It: A Further Investigation of the Credit-Card Effect on Willingness to Pay (Prelec & Simester)",
+        "year": "2001",
+        "supports": "La disposición a pagar puede aumentar hasta un 100% cuando se pide pagar con tarjeta de crédito en lugar de efectivo."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
+  },
+  "218": {
+    "hook": "Cuando sube tu sueldo, cuatro gastos suben primero.",
+    "title": "Los 4 gastos que más crecen cuando sube tu sueldo",
+    "promise": "Tres grupos donde se va el aumento.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "La casa: una mudanza o una cuota más alta.",
+      "El transporte: coche, seguro y gasolina.",
+      "Salir a comer y las suscripciones que aparecen solas."
+    ],
+    "objections": [
+      "No es que ganes más: es que el gasto sube contigo.",
+      "Lo que compras con el aumento se adapta en semanas.",
+      "Subir el ahorro el mismo día del aumento evita el ajuste."
+    ],
+    "close_question": "¿En qué se fue tu último aumento?",
+    "description_line": "El aumento se va solo si no le dices a dónde ir.",
+    "tags": [
+      "sueldo",
+      "gasto"
+    ],
+    "language": "es",
+    "source": "Consumo y subida de ingreso, y adaptación (Stephens, 2002; Sheldon & Lyubomirsky, 2006)",
+    "sources": [
+      {
+        "publisher": "NBER Working Paper 9356",
+        "title": "Paycheck Receipt and the Timing of Consumption (Stephens)",
+        "year": "2002",
+        "supports": "El consumo del hogar responde en exceso a la llegada de la nómina, aunque el monto y la fecha se conocen de antemano."
+      },
+      {
+        "publisher": "Journal of Happiness Studies",
+        "title": "Achieving Sustainable Gains in Happiness: Change Your Actions, Not Your Circumstances (Sheldon & Lyubomirsky)",
+        "year": "2006",
+        "supports": "Hay menos adaptación hedónica ante cambios de actividad que ante cambios de circunstancias, y solo los cambios de actividad mantienen la ganancia."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
+  },
+  "219": {
+    "hook": "Comparar precios en todas partes te deja gastando más.",
+    "title": "Por qué comparar precios te hace gastar más",
+    "promise": "Tres cosas que pasa al comparar.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Con demasiadas opciones eliges peor y compras menos.",
+      "Comparas la etiqueta y no el costo por uso.",
+      "El tiempo comparando también cuesta y no lo cuentas."
+    ],
+    "objections": [
+      "No es ser exigente: es que veinte opciones paralizan.",
+      "Con seis opciones se compra más y mejor que con veinticuatro.",
+      "Dos tiendas bastan; la tercera no cambia la decisión."
+    ],
+    "close_question": "¿Cuánto tiempo gastaste comparando la última compra?",
+    "description_line": "Más opciones no es más ahorro: es más duda y peor elección.",
+    "tags": [
+      "compras",
+      "decisiones"
+    ],
+    "language": "es",
+    "source": "Exceso de opciones y costo por uso (Iyengar & Lepper, 2000; Thaler, 1999)",
+    "sources": [
+      {
+        "publisher": "Journal of Personality and Social Psychology",
+        "title": "When Choice is Demotivating: Can One Desire Too Much of a Good Thing? (Iyengar & Lepper)",
+        "year": "2000",
+        "supports": "Con 24 opciones se compró mucho menos que con 6: casi el 30% compró en la mesa pequeña y solo el 3% en la grande."
+      },
+      {
+        "publisher": "Journal of Behavioral Decision Making",
+        "title": "Mental accounting matters (Thaler)",
+        "year": "1999",
+        "supports": "El sistema de cuentas mentales funciona como dispositivo de autocontrol: presupuestos por categoría y reglas fijadas de antemano limitan el gasto del hogar."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
+  },
+  "220": {
+    "hook": "Una pregunta antes de pagar cambia lo que compras.",
+    "title": "La pregunta que te frena antes de comprar",
+    "promise": "Tres preguntas cortas que frenan el gasto.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Pregunta cuánto cuesta cada vez que lo vas a usar.",
+      "Pregunta si lo pagarías en efectivo ahora mismo.",
+      "Pregunta de qué categoría sale ese dinero."
+    ],
+    "objections": [
+      "No es indecisión: es hacer visible el costo.",
+      "Anotar el monto antes de pagar reduce la compra.",
+      "En efectivo la respuesta duele y te frena."
+    ],
+    "close_question": "¿Cuál es la pregunta que te funciona a ti?",
+    "description_line": "Una pregunta concreta frena más que diez propósitos.",
+    "tags": [
+      "compras",
+      "autocontrol"
+    ],
+    "language": "es",
+    "source": "Registro del monto, efectivo y presupuesto (Soman, 2001; Prelec & Simester, 2001; Thaler, 1999)",
+    "sources": [
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments (Soman)",
+        "year": "2001",
+        "supports": "Los pagos anteriores reducen la compra siguiente cuando el consumidor anota el monto y cuando el dinero sale de inmediato, como con efectivo."
+      },
+      {
+        "publisher": "Marketing Letters",
+        "title": "Always Leave Home Without It: A Further Investigation of the Credit-Card Effect on Willingness to Pay (Prelec & Simester)",
+        "year": "2001",
+        "supports": "La disposición a pagar puede aumentar hasta un 100% cuando se pide pagar con tarjeta de crédito en lugar de efectivo."
+      },
+      {
+        "publisher": "Journal of Behavioral Decision Making",
+        "title": "Mental accounting matters (Thaler)",
+        "year": "1999",
+        "supports": "El sistema de cuentas mentales funciona como dispositivo de autocontrol: presupuestos por categoría y reglas fijadas de antemano limitan el gasto del hogar."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
   }
 }
