@@ -1987,5 +1987,39 @@
         "supports": "En 4.574 parejas, los desacuerdos sobre dinero fueron el tipo de conflicto que más predijo el divorcio, y el bienestar económico dejó de estar asociado cuando esos desacuerdos entraban en el modelo."
       }
     ]
+  },
+  "85": {
+    "hook": "La falta de dinero no solo te quita opciones: te quita cabeza.",
+    "title": "Cuando falta, piensas peor",
+    "promise": "Tres cosas que puedes hacer hoy.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "No decidas lo grande el día que no alcanza.",
+      "Deja las cuentas escritas para no cargarlas en la cabeza.",
+      "Resuelve primero la urgencia que te ocupa la mente."
+    ],
+    "objections": [
+      "No es falta de inteligencia: la escasez ocupa la memoria.",
+      "Los mismos agricultores rendían menos antes de cobrar.",
+      "Ni el tiempo ni el esfuerzo explicaban la diferencia."
+    ],
+    "close_question": "¿Qué decisión tomaste el día que no te alcanzaba?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "La escasez de dinero reduce tu capacidad de decidir.",
+    "tags": [
+      "dinero",
+      "decisiones",
+      "mente"
+    ],
+    "language": "es",
+    "source": "Dinero bank entry 85: escasez y cognición",
+    "sources": [
+      {
+        "publisher": "Science",
+        "title": "Poverty Impedes Cognitive Function (Mani, Mullainathan, Shafir & Zhao)",
+        "year": "2013",
+        "supports": "Pensar en finanzas redujo el rendimiento cognitivo en personas con poco dinero pero no en las acomodadas, y los mismos agricultores rindieron menos antes de la cosecha, cuando tenían menos, que después."
+      }
+    ]
   }
 }

@@ -643,5 +643,10 @@
     "id": 129,
     "hook": "No es cuánto dinero tienes: es cuánto discuten de dinero.",
     "topic": "Desacuerdos de dinero en pareja y divorcio"
+  },
+  {
+    "id": 130,
+    "hook": "La falta de dinero no solo te quita opciones: te quita cabeza.",
+    "topic": "Escasez de dinero y capacidad de decidir"
   }
 ]
