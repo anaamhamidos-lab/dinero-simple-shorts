@@ -638,5 +638,10 @@
     "id": 128,
     "hook": "Cansado, esperas premios y dejas de temer las pérdidas.",
     "topic": "Decidir dinero con sueño: riesgo y pérdidas"
+  },
+  {
+    "id": 129,
+    "hook": "No es cuánto dinero tienes: es cuánto discuten de dinero.",
+    "topic": "Desacuerdos de dinero en pareja y divorcio"
   }
 ]

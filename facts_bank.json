@@ -1953,5 +1953,39 @@
         "supports": "Tras 24 horas de privación de sueño, las decisiones con más riesgo mostraron una mayor expectativa de recompensa y una respuesta reducida a las pérdidas."
       }
     ]
+  },
+  "84": {
+    "hook": "No es cuánto dinero tienes: es cuánto discuten de dinero.",
+    "title": "Discutir de dinero pesa más",
+    "promise": "Tres reglas para la conversación.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Pongan un día fijo al mes para hablar de dinero.",
+      "Cada uno dice su cifra sin defenderse primero.",
+      "Decidan una regla antes de que llegue el problema."
+    ],
+    "objections": [
+      "No es la falta de dinero: las discusiones pesan más.",
+      "En 4.574 parejas, esas peleas predijeron más el divorcio.",
+      "El bienestar económico dejó de pesar cuando entraba el conflicto."
+    ],
+    "close_question": "¿Cuándo hablaron de dinero sin pelear?",
+    "cta": "Sigue el canal para más dinero simple.",
+    "description_line": "Las discusiones de dinero predicen más que el monto.",
+    "tags": [
+      "pareja",
+      "dinero",
+      "conversación"
+    ],
+    "language": "es",
+    "source": "Dinero bank entry 84: desacuerdos de dinero y divorcio",
+    "sources": [
+      {
+        "publisher": "Family Relations",
+        "title": "Examining the Relationship Between Financial Issues and Divorce (Dew, Britt & Huston)",
+        "year": "2012",
+        "supports": "En 4.574 parejas, los desacuerdos sobre dinero fueron el tipo de conflicto que más predijo el divorcio, y el bienestar económico dejó de estar asociado cuando esos desacuerdos entraban en el modelo."
+      }
+    ]
   }
 }
