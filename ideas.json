@@ -15,6 +15,41 @@
     "topic": "El truco del sobre para no quedarte sin dinero"
   },
   {
+    "id": 204,
+    "hook": "No ganas poco: se te va en gastos que no registras.",
+    "topic": "No es que ganes poco, es que se te va en esto"
+  },
+  {
+    "id": 205,
+    "hook": "Divide el sueldo en tres partes el mismo día que cobras.",
+    "topic": "Cómo dividir tu sueldo en 3 partes al cobrar"
+  },
+  {
+    "id": 206,
+    "hook": "Tu sueldo no se gasta poco a poco: se va en la primera semana.",
+    "topic": "Por qué tu sueldo desaparece en 10 días"
+  },
+  {
+    "id": 207,
+    "hook": "Lo que pagas por adelantado se siente gratis después.",
+    "topic": "La compra que parece barata y sale carísima"
+  },
+  {
+    "id": 208,
+    "hook": "Ahorrar siempre el mismo 10% es una regla que no revisas.",
+    "topic": "El error que cometes al ahorrar solo el 10%"
+  },
+  {
+    "id": 209,
+    "hook": "Ahorras cada mes y el saldo no sube.",
+    "topic": "Por qué ahorras y aun así no avanzas"
+  },
+  {
+    "id": 210,
+    "hook": "Pedir prestado a fin de mes no es falta de sueldo.",
+    "topic": "Cómo salir de fin de mes sin pedir prestado"
+  },
+  {
     "id": 1,
     "hook": "Si ganas poco y no ahorras nada, probablemente cometes este error.",
     "topic": "Págate primero: apartar un porcentaje fijo el día que cobras, con ejemplo numérico"

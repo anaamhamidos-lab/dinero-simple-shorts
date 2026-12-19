@@ -2150,5 +2150,260 @@
       "wallet empty",
       "supermarket checkout"
     ]
+  },
+  "204": {
+    "hook": "No ganas poco: se te va en gastos que no registras.",
+    "title": "No es que ganes poco, es que se te va en esto",
+    "promise": "Tres lugares donde se escapa.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Los pagos pequeños con tarjeta casi no se recuerdan.",
+      "Cada uno parece poco; la suma del mes dice otra cosa.",
+      "El gasto que no anotas no entra en tu presupuesto."
+    ],
+    "objections": [
+      "No es falta de disciplina, es falta de registro.",
+      "Anotar el monto lo vuelve a doler, y eso frena.",
+      "Con efectivo sientes la salida al instante."
+    ],
+    "close_question": "¿Cuál es tu gasto pequeño más repetido?",
+    "description_line": "El sueldo no se va en una compra grande, se va en las pequeñas que no anotas.",
+    "tags": [
+      "gasto",
+      "registro"
+    ],
+    "language": "es",
+    "source": "Registro de pagos y efecto de la tarjeta (Soman, 2001; Thaler, 1999)",
+    "sources": [
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments (Soman)",
+        "year": "2001",
+        "supports": "Los pagos anteriores reducen la compra siguiente cuando el consumidor anota el monto y cuando el dinero sale de inmediato, como con efectivo."
+      },
+      {
+        "publisher": "Journal of Behavioral Decision Making",
+        "title": "Mental accounting matters (Thaler)",
+        "year": "1999",
+        "supports": "El sistema de cuentas mentales funciona como dispositivo de autocontrol: presupuestos por categoría y reglas fijadas de antemano limitan el gasto del hogar."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
+  },
+  "205": {
+    "hook": "Divide el sueldo en tres partes el mismo día que cobras.",
+    "title": "Cómo dividir tu sueldo en 3 partes al cobrar",
+    "promise": "Tres partes, un solo día.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "La primera parte paga lo fijo: casa, luz, transporte.",
+      "La segunda se guarda antes de que aparezca el gasto.",
+      "La tercera es libre, y tiene fecha de fin."
+    ],
+    "objections": [
+      "No hace falta una app: sirven tres cuentas con nombre.",
+      "Si esperas al día 20, ya no queda nada que dividir.",
+      "El dinero con etiqueta se gasta menos que el suelto."
+    ],
+    "close_question": "¿Cuánto es tu parte fija este mes?",
+    "description_line": "El día del cobro decide el resto del mes.",
+    "tags": [
+      "presupuesto",
+      "sueldo"
+    ],
+    "language": "es",
+    "source": "Presupuestos etiquetados y momento del cobro (Thaler, 1999; Stephens, 2002)",
+    "sources": [
+      {
+        "publisher": "Journal of Behavioral Decision Making",
+        "title": "Mental accounting matters (Thaler)",
+        "year": "1999",
+        "supports": "Los fondos se etiquetan por origen y destino, y cada categoría tiene su propio presupuesto implícito o explícito que limita el gasto."
+      },
+      {
+        "publisher": "NBER Working Paper 9356",
+        "title": "Paycheck Receipt and the Timing of Consumption (Stephens)",
+        "year": "2002",
+        "supports": "El consumo del hogar responde en exceso a la llegada de la nómina, aunque el monto y la fecha se conocen de antemano."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
+  },
+  "206": {
+    "hook": "Tu sueldo no se gasta poco a poco: se va en la primera semana.",
+    "title": "Por qué tu sueldo desaparece en 10 días",
+    "promise": "Tres razones del desplome.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "El día del cobro el dinero se siente abundante.",
+      "Ese pico marca el ritmo de las semanas siguientes.",
+      "Cuando llega el día 20, ya solo quedan compromisos."
+    ],
+    "objections": [
+      "No es que ganes poco: es que gastas todo al principio.",
+      "El gasto responde al ingreso, aunque lo esperaras.",
+      "Separar una parte el día del cobro cambia el mes."
+    ],
+    "close_question": "¿En qué día del mes te quedas corto?",
+    "description_line": "El gasto sube justo cuando entra el dinero, no cuando lo necesitas.",
+    "tags": [
+      "sueldo",
+      "gasto"
+    ],
+    "language": "es",
+    "source": "Consumo y llegada de la nómina (Stephens, 2002)",
+    "sources": [
+      {
+        "publisher": "NBER Working Paper 9356",
+        "title": "Paycheck Receipt and the Timing of Consumption (Stephens)",
+        "year": "2002",
+        "supports": "El consumo del hogar responde en exceso a la llegada de la nómina, aunque el monto y la fecha se conocen de antemano."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
+  },
+  "207": {
+    "hook": "Lo que pagas por adelantado se siente gratis después.",
+    "title": "La compra que parece barata y sale carísima",
+    "promise": "Tres formas de pagar de más sin notarlo.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "La cuota fija se siente mejor que pagar por uso.",
+      "Pagado el precio, cada uso parece no costar nada.",
+      "Por eso usas más y gastas más que pagando suelto."
+    ],
+    "objections": [
+      "No es una ganga: es un costo que ya no ves.",
+      "La tarifa plana gana aunque salga más caro.",
+      "Suma lo pagado al año antes de renovar."
+    ],
+    "close_question": "¿Qué suscripción pagas sin usar?",
+    "description_line": "Pagar por adelantado abarata cada uso en tu cabeza, no en tu cuenta.",
+    "tags": [
+      "suscripciones",
+      "gasto"
+    ],
+    "language": "es",
+    "source": "Desacople del pago y tarifa plana (Thaler, 1999)",
+    "sources": [
+      {
+        "publisher": "Journal of Behavioral Decision Making",
+        "title": "Mental accounting matters (Thaler)",
+        "year": "1999",
+        "supports": "Pagar por adelantado separa el pago del consumo y reduce el costo percibido de la actividad, y los clientes prefieren una tarifa plana aunque pagando por uso gastarían menos."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
+  },
+  "208": {
+    "hook": "Ahorrar siempre el mismo 10% es una regla que no revisas.",
+    "title": "El error que cometes al ahorrar solo el 10%",
+    "promise": "Tres cosas que le faltan.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "El porcentaje se queda quieto aunque suba tu sueldo.",
+      "Un 10% de un sueldo pequeño sigue siendo poco.",
+      "La cantidad fija se decide una vez y se olvida."
+    ],
+    "objections": [
+      "No es que el 10% esté mal; es que no cambia.",
+      "Revisar la cifra cada cobro cuesta un minuto.",
+      "Lo que no se ajusta se convierte en excusa."
+    ],
+    "close_question": "¿Cuándo revisaste tu porcentaje por última vez?",
+    "description_line": "Una regla que nunca se revisa deja de protegerte.",
+    "tags": [
+      "ahorro",
+      "reglas"
+    ],
+    "language": "es",
+    "source": "Reglas de autocontrol y presupuesto (Thaler, 1999)",
+    "sources": [
+      {
+        "publisher": "Journal of Behavioral Decision Making",
+        "title": "Mental accounting matters (Thaler)",
+        "year": "1999",
+        "supports": "El sistema de cuentas mentales funciona como dispositivo de autocontrol: presupuestos por categoría y reglas fijadas de antemano limitan el gasto del hogar."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
+  },
+  "209": {
+    "hook": "Ahorras cada mes y el saldo no sube.",
+    "title": "Por qué ahorras y aun así no avanzas",
+    "promise": "Tres razones que lo explican.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Ahorras en una cuenta y gastas desde otra.",
+      "El pago con tarjeta llega después y borra el avance.",
+      "Sin fecha, el ahorro es lo que sobra, y nunca sobra."
+    ],
+    "objections": [
+      "No es mala suerte: son dos cuentas que no se hablan.",
+      "El ahorro automático el día del cobro no depende de ti.",
+      "Mirar el saldo real una vez por semana lo cambia."
+    ],
+    "close_question": "¿Cuánto ahorraste el mes pasado, en número?",
+    "description_line": "Ahorrar y gastar en cuentas separadas deja el saldo igual.",
+    "tags": [
+      "ahorro",
+      "cuentas"
+    ],
+    "language": "es",
+    "source": "Cuentas mentales y dolor del pago (Thaler, 1999; Prelec & Simester, 2001)",
+    "sources": [
+      {
+        "publisher": "Journal of Behavioral Decision Making",
+        "title": "Mental accounting matters (Thaler)",
+        "year": "1999",
+        "supports": "Los fondos se etiquetan por origen y destino, y cada categoría tiene su propio presupuesto implícito o explícito que limita el gasto."
+      },
+      {
+        "publisher": "Marketing Letters",
+        "title": "Always Leave Home Without It: A Further Investigation of the Credit-Card Effect on Willingness to Pay (Prelec & Simester)",
+        "year": "2001",
+        "supports": "La disposición a pagar puede aumentar hasta un 100% cuando se pide pagar con tarjeta de crédito en lugar de efectivo."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
+  },
+  "210": {
+    "hook": "Pedir prestado a fin de mes no es falta de sueldo.",
+    "title": "Cómo salir de fin de mes sin pedir prestado",
+    "promise": "Tres pasos antes de que llegue el día 25.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Aparta el día del cobro lo que cubre la última semana.",
+      "Deja el gasto libre solo con lo que sobra después.",
+      "Si no alcanza, recorta una categoría antes de endeudarte."
+    ],
+    "objections": [
+      "No es ahorro: es adelantar la parte del mes que duele.",
+      "Con el dinero justo, la atención se gasta en decidir.",
+      "Un préstamo pequeño cuesta más que un mes ajustado."
+    ],
+    "close_question": "¿A quién le pediste prestado el mes pasado?",
+    "description_line": "Fin de mes se arregla el día del cobro, no el día 25.",
+    "tags": [
+      "fin de mes",
+      "deudas"
+    ],
+    "language": "es",
+    "source": "Momento del cobro y mecanismos de pago (Stephens, 2002; Soman, 2001)",
+    "sources": [
+      {
+        "publisher": "NBER Working Paper 9356",
+        "title": "Paycheck Receipt and the Timing of Consumption (Stephens)",
+        "year": "2002",
+        "supports": "El consumo del hogar responde en exceso a la llegada de la nómina, aunque el monto y la fecha se conocen de antemano."
+      },
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments (Soman)",
+        "year": "2001",
+        "supports": "Los pagos anteriores reducen la compra siguiente cuando el consumidor anota el monto y cuando el dinero sale de inmediato, como con efectivo."
+      }
+    ],
+    "cta": "Sigue para más hábitos de dinero."
   }
 }
