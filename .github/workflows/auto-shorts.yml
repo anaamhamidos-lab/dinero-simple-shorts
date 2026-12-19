@@ -75,7 +75,7 @@ jobs:
             final.mp4
             thumb.jpg
           if-no-files-found: ignore
-          retention-days: 7
+          retention-days: 1
       - name: Save log (uploaded.json, used ideas)
         if: always()
         run: |
