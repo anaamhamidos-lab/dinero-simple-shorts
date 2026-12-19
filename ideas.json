@@ -1,5 +1,20 @@
 [
   {
+    "id": 201,
+    "hook": "La regla de las 24 horas funciona, pero no por la razón que crees.",
+    "topic": "La regla de las 24 horas antes de comprar"
+  },
+  {
+    "id": 202,
+    "hook": "Con tarjeta gastas más que con efectivo, y no es falta de control.",
+    "topic": "Por qué gastas más cuando pagas con tarjeta"
+  },
+  {
+    "id": 203,
+    "hook": "El sobre de dinero que usaban tus abuelos sigue funcionando.",
+    "topic": "El truco del sobre para no quedarte sin dinero"
+  },
+  {
     "id": 1,
     "hook": "Si ganas poco y no ahorras nada, probablemente cometes este error.",
     "topic": "Págate primero: apartar un porcentaje fijo el día que cobras, con ejemplo numérico"

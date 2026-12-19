@@ -2021,5 +2021,134 @@
         "supports": "Pensar en finanzas redujo el rendimiento cognitivo en personas con poco dinero pero no en las acomodadas, y los mismos agricultores rindieron menos antes de la cosecha, cuando tenían menos, que después."
       }
     ]
+  },
+  "201": {
+    "hook": "La regla de las 24 horas funciona, pero no por la razón que crees.",
+    "title": "La regla de las 24 horas antes de comprar",
+    "promise": "Tres cosas que pasan cuando esperas un día.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "El impulso más fuerte llega con el objeto delante.",
+      "Un día después decides con la cuenta del mes a la vista.",
+      "Si sigue valiendo mañana, lo compras sin culpa."
+    ],
+    "objections": [
+      "No es indecisión: separa el deseo del gasto.",
+      "Una regla decidida antes te frena sin gastar fuerza de voluntad.",
+      "Lo que olvidas en un día no lo necesitabas."
+    ],
+    "close_question": "¿Qué compra agradecerías no haber hecho?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "Esperar un día no es indecisión: es la forma más barata de autocontrol.",
+    "tags": [
+      "compras",
+      "autocontrol"
+    ],
+    "language": "es",
+    "source": "Contabilidad mental y autocontrol (Thaler, 1999)",
+    "sources": [
+      {
+        "publisher": "Journal of Behavioral Decision Making",
+        "title": "Mental accounting matters",
+        "year": "1999",
+        "supports": "El sistema de cuentas mentales actúa como dispositivo de autocontrol: presupuestos y reglas fijados de antemano limitan el gasto del hogar."
+      }
+    ],
+    "visual_queries": [
+      "person holding product",
+      "shop window night",
+      "hands counting money",
+      "phone shopping",
+      "wallet on table",
+      "empty shopping bag"
+    ]
+  },
+  "202": {
+    "hook": "Con tarjeta gastas más que con efectivo, y no es falta de control.",
+    "title": "Por qué gastas más cuando pagas con tarjeta",
+    "promise": "Tres razones medidas en estudios.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Pagar con tarjeta sube lo que aceptas pagar.",
+      "El efectivo duele ahora; la tarjeta, después.",
+      "Si no recuerdas el monto, no frenas el siguiente gasto."
+    ],
+    "objections": [
+      "No es imaginación: en compras reales llegó al doble.",
+      "El problema no es la tarjeta, es que el costo llega tarde.",
+      "Anotar el gasto lo vuelve a doler, y eso frena."
+    ],
+    "close_question": "¿Cuánto gastaste esta semana sin mirar?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "La misma compra cuesta más cuando la pagas con tarjeta.",
+    "tags": [
+      "tarjeta",
+      "gasto"
+    ],
+    "language": "es",
+    "source": "Efecto de la tarjeta de crédito (Prelec & Simester, 2001) y mecanismos de pago (Soman, 2001)",
+    "sources": [
+      {
+        "publisher": "Marketing Letters",
+        "title": "Always Leave Home Without It: A Further Investigation of the Credit-Card Effect on Willingness to Pay",
+        "year": "2001",
+        "supports": "La disposición a pagar puede aumentar hasta un 100% cuando se pide al cliente pagar con tarjeta de crédito en lugar de efectivo."
+      },
+      {
+        "publisher": "Journal of Consumer Research",
+        "title": "Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments",
+        "year": "2001",
+        "supports": "Los pagos anteriores reducen la compra siguiente cuando el consumidor anota el monto y cuando el dinero sale de inmediato, como con efectivo."
+      }
+    ],
+    "visual_queries": [
+      "credit card payment",
+      "cash in hand",
+      "card terminal",
+      "person shopping",
+      "receipt paper",
+      "wallet cards"
+    ]
+  },
+  "203": {
+    "hook": "El sobre de dinero que usaban tus abuelos sigue funcionando.",
+    "title": "El truco del sobre para no quedarte sin dinero",
+    "promise": "Tres pasos para usarlo este mes.",
+    "save_prompt": "Guárdalo.",
+    "points": [
+      "Reparte el efectivo del mes en sobres con nombre.",
+      "Cada sobre es un límite, no una sugerencia.",
+      "Cuando un sobre se vacía, esa categoría se detiene."
+    ],
+    "objections": [
+      "No necesitas sobres: sirve una cuenta separada con nombre.",
+      "No es anticuado; es un presupuesto que puedes ver.",
+      "Si se acaba la comida, sabes dónde mirar."
+    ],
+    "close_question": "¿Cuál de tus gastos se te escapa sin que lo veas?",
+    "cta": "Sigue para más hábitos de dinero.",
+    "description_line": "Un límite visible gasta menos que uno que solo existe en tu cabeza.",
+    "tags": [
+      "presupuesto",
+      "sobres"
+    ],
+    "language": "es",
+    "source": "Presupuestos por categorías y sobres de efectivo (Thaler, 1999)",
+    "sources": [
+      {
+        "publisher": "Journal of Behavioral Decision Making",
+        "title": "Mental accounting matters",
+        "year": "1999",
+        "supports": "Muchos hogares usaban un sistema explícito de sobres de efectivo etiquetados por categoría de gasto, y los presupuestos limitan el gasto aunque haya dinero disponible."
+      }
+    ],
+    "visual_queries": [
+      "envelopes with cash",
+      "money on table",
+      "hands sorting bills",
+      "budget notebook",
+      "wallet empty",
+      "supermarket checkout"
+    ]
   }
 }
