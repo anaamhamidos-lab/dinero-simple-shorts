@@ -44,7 +44,7 @@ jobs:
             final.mp4
             thumb.jpg
           if-no-files-found: ignore
-          retention-days: 7
+          retention-days: 1
       - name: Save log (longform_uploaded.json)
         if: always()
         run: |
@@ -53,4 +53,5 @@ jobs:
           git add -f longform_uploaded.json
           [ -f errors.log ] && git add -f errors.log || true
           git diff --cached --quiet || (git commit -m "log: update longform uploads" && git pull --rebase && git push)
+
 
