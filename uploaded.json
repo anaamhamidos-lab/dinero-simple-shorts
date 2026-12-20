@@ -781,5 +781,18 @@
     "at": "2026-12-20T12:13:35.576934",
     "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-pBFGnG3UAH4/pBFGnG3UAH4.mp4",
     "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-pBFGnG3UAH4/caption.json"
+  },
+  {
+    "idea": 104,
+    "style": "flat_shapes",
+    "hook": "No ganas poco: se te va en gastos que no registras.",
+    "title": "No es que ganes poco, es que se te va en esto",
+    "video_id": "P8eQqA2kF2U",
+    "url": "https://youtube.com/shorts/P8eQqA2kF2U",
+    "format": "three sourced points",
+    "script_hash": "7dc7dc003e9135bd",
+    "at": "2026-12-20T18:28:33.413633",
+    "package": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-P8eQqA2kF2U/P8eQqA2kF2U.mp4",
+    "caption": "https://github.com/anaamhamidos-lab/dinero-simple-shorts/releases/download/v-P8eQqA2kF2U/caption.json"
   }
 ]
