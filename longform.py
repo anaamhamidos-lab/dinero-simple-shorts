@@ -89,7 +89,7 @@ def main():
          "-c:a", "aac", "-b:a", "160k", "final.mp4"])
     run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1", "-i", clips[0], "-frames:v", "1",
          "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}", "thumb_frame.jpg"])
-    thumb_from("thumb_frame.jpg", idea["title"])
+    thumb_from("thumb_frame.jpg", idea.get("thumb_line") or idea["title"])  # short burned-in line, chosen before the render
     if dry:
         print("DRY RUN done: final.mp4 thumb.jpg")
         return 0
@@ -129,4 +129,5 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
 

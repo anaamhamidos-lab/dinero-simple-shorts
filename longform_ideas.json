@@ -209,7 +209,7 @@
   },
   {
     "id": 6,
-    "title": "El precio por unidad: la etiqueta que casi nadie mira",
+    "title": "Precio por unidad: el número que casi nadie mira en el súper",
     "description_line": "Cómo usar el precio por unidad para comparar tamaños en el súper sin calculadora.",
     "tags": [
       "precio por unidad",
@@ -231,7 +231,7 @@
       "checkout counter groceries"
     ],
     "paragraphs": [
-      "En casi todos los supermercados hay un número pequeño debajo del precio grande, y casi nadie lo lee: el precio por unidad. Dice cuánto cuesta el kilo, el litro o la unidad de lo que estás comprando. Es la única cifra que permite comparar dos tamaños distintos sin hacer cuentas en el pasillo.",
+      "El paquete grande no siempre es más barato, y la prueba ya está impresa en la etiqueta. Se llama precio por unidad: dice cuánto cuesta el kilo o el litro, y solo el 46% de los compradores lo mira. Con ese número puedes comparar dos tamaños en tres segundos, sin calculadora y sin cambiar de supermercado. Te voy a mostrar dónde está, cuándo miente y cómo usarlo en diez productos.",
       "La trampa es conocida y funciona muy bien. El paquete grande parece la opción de la gente lista, pero no siempre es la más barata por unidad. A veces el formato mediano tiene mejor precio por kilo, y a veces una marca menos conocida gana por mucho. Sin ese número, la decisión se toma por el tamaño del envase y por la sensación de estar ahorrando.",
       "El segundo truco es la unidad que cambia. Un producto puede venir en gramos y otro en mililitros, o uno por piezas y otro por peso. Ahí el precio por unidad no se puede comparar directamente, y hay que bajar un paso: pasar todo a la misma medida. Con el móvil es rápido, y con la práctica lo haces de memoria en segundos.",
       "Hay un tercer detalle que casi nunca se considera: el desperdicio. El paquete enorme es más barato por unidad, sí, pero solo si se consume entero. Si la mitad se echa a perder, el precio real por unidad sube y puede superar al del paquete pequeño. El cálculo honesto incluye lo que termina en la basura.",
@@ -240,21 +240,27 @@
       "El último paso es anotar lo que descubres. Un café que cuesta la mitad por kilo en otra marca es información que sirve para meses. Una nota en el móvil con el precio por unidad de tus diez productos convierte una compra puntual en una regla que se aplica sola cada semana, sin volver a comparar desde cero.",
       "Nada de esto requiere calculadora en el pasillo ni cambiar de supermercado. Requiere mirar el número pequeño una vez, entender qué compara y dejar de decidir por el tamaño del envase. Es probablemente el cambio más rápido que existe para pagar menos por lo mismo, y está impreso en la etiqueta que ya tienes delante."
     ],
-    "status_reason": "the quantity-surcharge claim still needs a verified publisher source; the entry stays parked until it has three",
     "sources": [
       {
         "publisher": "Journal of Consumer Affairs",
         "title": "Quantity Surcharges on Groceries (Agrawal, Grimm & Srinivasan)",
         "year": "1993",
-        "supports": "Existe un recargo por cantidad cuando el costo por unidad de una marca es más alto en el paquete grande que en el pequeño, y la decisión de comprar el formato grande depende del uso, del costo de ir a comprar y del espacio disponible."
+        "supports": "Existe un recargo por cantidad cuando el costo por unidad de una marca es más alto en el paquete grande que en el pequeño, y comprar el formato grande depende del uso, del costo de ir a comprar y del espacio disponible."
       },
       {
         "publisher": "Journal of Marketing",
         "title": "Grocery Price Setting and Quantity Surcharges (Sprott, Manning & Miyazaki)",
         "year": "2003",
-        "supports": "Las prácticas de fijación de precios de los supermercados, pensadas para sostener una imagen de precios bajos, producen recargos por cantidad: el formato grande no siempre es más barato por unidad."
+        "supports": "Las prácticas de fijación de precios pensadas para sostener una imagen de precios bajos producen recargos por cantidad: el formato grande no siempre es más barato por unidad."
+      },
+      {
+        "publisher": "UK Department for Business and Trade",
+        "title": "Unit pricing analysis and consumer research: report of findings (Savanta)",
+        "year": "2024",
+        "supports": "El precio total lo considera el 77% de los compradores al elegir un producto, mientras que el precio por unidad lo considera el 46%, y solo el 30% de los menores de 25 años."
       }
-    ]
+    ],
+    "thumb_line": "EL PRECIO REAL"
   },
   {
     "id": 7,
