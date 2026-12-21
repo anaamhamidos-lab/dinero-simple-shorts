@@ -5,8 +5,10 @@ name: pump
 # wake, never while another run is queued or running, and never sooner than an hour after
 # the last attempt.
 on:
-  schedule:
-    - cron: "*/10 * * * *"   # every 10 minutes: GitHub drops most scheduled runs on this account, so ask often and let the pace check decide
+  # PAUSED 21 Dec 2026 by owner order: this channel is on the failing list, publishing stops,
+  # the channel stays live and untouched. No scheduled runs while paused. To resume, restore:
+  #   schedule:
+  #     - cron: "*/10 * * * *"
   workflow_dispatch:
 permissions:
   contents: read
@@ -47,3 +49,4 @@ jobs:
           fi
           gh workflow run auto-shorts.yml
           echo "dispatched auto-shorts"
+
